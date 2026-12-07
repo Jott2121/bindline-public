@@ -4,7 +4,7 @@ These are the stated limits. Each has its source. None is new here. `WRITEUP.md`
 
 ## What the gate does not do
 
-- **It does not check the measurement behind a card.** A live LAB or FIELD card of the claim's task class clears the evidence block (G-02) whatever its measured values are. The gate never compares a card's measured effect with the size of the claim it supports, so sizing a claim against its card is the reviewer's job. Source: `WRITEUP.md`, Tool card, "What it does not check"; `README.md`, the paragraph that starts "The gate checks a card's form".
+- **It does not check the measurement behind a card.** A live LAB or FIELD card of the claim's task class clears the evidence block (G-02) whatever its measured values are. The gate never compares a card's measured effect with the size of the claim it supports, so sizing a claim against its card is the reviewer's job. Source: `WRITEUP.md`, Tool card, "What it does not check"; [concepts.md](concepts.md), "What the gate does not check".
 - **It does not authenticate a signature.** A signature is recorded, not authenticated. Its signer and role are whatever the card says. Source: `WRITEUP.md`, same entry.
 - **It is not a layoff calculator, and it decides nothing about a person or a vacancy.** It reads aggregate cells only, with a closed set of columns and none for a person. Source: `WRITEUP.md`, Tool card, "Out of scope".
 - **It gives no legal assurance.** Nothing here says a law or regulation is met or covered. Source: `WRITEUP.md`, Tool card, "Not legal advice".
@@ -13,7 +13,7 @@ These are the stated limits. Each has its source. None is new here. `WRITEUP.md`
 ## Limits a plan's author can use
 
 - **The as-of date is chosen by the caller (R-9).** Moving `--as-of` earlier removes an expired-card block. The gate cannot tell a true date from a chosen one. Source: `WRITEUP.md`, Known limits.
-- **Baseline and headcount are the author's own figures.** A claim is held to its cell's baseline and, in FTE, its headcount, so the author can raise them to pass. Source: `WRITEUP.md`, Known limits; `README.md`.
+- **Baseline and headcount are the author's own figures.** A claim is held to its cell's baseline and, in FTE, its headcount, so the author can raise them to pass. Source: `WRITEUP.md`, Known limits; [concepts.md](concepts.md), "What the gate does not check".
 - **Cell codes can name a person (R-11).** A cell coded `J.Smith` is accepted. The closed columns keep identity out, and the gate does not detect it. Source: `WRITEUP.md`, Known limits.
 - **It catches only crude placeholder hashes (V-17).** A made-up hash that looks random passes on a card that is not synthetic. Source: `WRITEUP.md`, Known limits.
 - **A second role can be declared for the same people.** A claim's owner can then sign its own evidence. Source: `WRITEUP.md`, Known limits.
@@ -48,9 +48,9 @@ T3(0), T4 and T6(i) are checks, not evidence. T4 checks that the quickstart runs
 ## The sample and quickstart data are synthetic
 
 - Every committed card is synthetic, including the four in the quickstart (ADR-0034). No measured LAB or FIELD-OSS card exists. Source: `WRITEUP.md`, Cards.
-- A synthetic card still clears the evidence block (G-02). The output labels such a claim "Supported only by synthetic cards". Only the check G-12 blocks or flags it, and the quickstart's rules do not carry G-12. Source: `WRITEUP.md`, Cards; `README.md`.
+- A synthetic card still clears the evidence block (G-02). The output labels such a claim "Supported only by synthetic cards". Only the check G-12 blocks or flags it, and the quickstart's rules do not carry G-12. Source: `WRITEUP.md`, Cards; [concepts.md](concepts.md), "Evidence grades".
 - The sample plans in `examples/sample` are made by a program from a seed. No real organization, person or measurement is in them. Source: `examples/sample/DATA_CARD.md`, "Synthetic only".
-- The quickstart's eight claims are synthetic, so its result says nothing about any real plan. Source: `README.md`, Quickstart; `WRITEUP.md`, line 38.
+- The quickstart's eight claims are synthetic, so its result says nothing about any real plan. Source: [quickstart.md](quickstart.md); `WRITEUP.md`, line 38.
 - **Synthetic cards place pools.** This matters only for the queue checks G-04 and G-08, which neither the quickstart rules nor `templates/rules/` carry. Source: `WRITEUP.md`, Known limits, line 65.
 
 ## Nothing here has been piloted

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="428" viewBox="0 0 1200 428" role="img" aria-labelledby="title desc">
+<title id="title">Evidence grades</title>
+<desc id="desc">Four grades. FIELD (the organisation's own work, lives at most 180 days) and LAB (a controlled run, 90 days) can support a claim. FIELD-OSS (public open-source work, shape not level) and PRIOR (an assumption or a vendor figure) cannot. Expired cards don't count. Synthetic cards are labelled.</desc>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1f2328}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}.mut{fill:#59636e}.fnt{fill:#8c959f}.acc{fill:#2f4fd6}</style>
+
+<rect x="0.5" y="0.5" width="1199" height="427" rx="16" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="72" y="46" font-size="13.5" font-weight="600" class="mut">Grade</text>
+<text x="214" y="46" font-size="13.5" font-weight="600" class="mut">Measured on</text>
+<text x="560" y="46" font-size="13.5" font-weight="600" class="mut">Lives at most</text>
+<text x="668" y="46" font-size="13.5" font-weight="600" class="mut">Supports a claim</text>
+<line x1="72" x2="790" y1="60" y2="60" stroke="#d1d9e0"/>
+<path d="M40 362V92" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round"/><path d="M34 100L40 90L46 100" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="0" font-size="12.5" class="mut" transform="translate(30 300) rotate(-90)">stronger</text>
+<rect x="72.5" y="84.5" width="70" height="31" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="83" y="105.5" font-size="16" font-weight="700" class="m">FIELD</text>
+<text x="214" y="105.5" font-size="15.5">the organisation's own work</text>
+<text x="560" y="105.5" font-size="15.5" class="m">180 days</text>
+<circle cx="678" cy="100" r="10" fill="#eaf4eb" stroke="#2e7d32" stroke-width="1.5"/><path d="M673.5 100.5L676.8 103.8L682.8 96.8" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="696" y="105.5" font-size="15.5">yes, if live</text>
+<line x1="72" x2="790" y1="130" y2="130" stroke="#e3e8ed"/>
+<rect x="72.5" y="144.5" width="51" height="31" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="83" y="165.5" font-size="16" font-weight="700" class="m">LAB</text>
+<text x="214" y="165.5" font-size="15.5">a controlled run, done the same way each time</text>
+<text x="560" y="165.5" font-size="15.5" class="m">90 days</text>
+<circle cx="678" cy="160" r="10" fill="#eaf4eb" stroke="#2e7d32" stroke-width="1.5"/><path d="M673.5 160.5L676.8 163.8L682.8 156.8" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="696" y="165.5" font-size="15.5">yes, if live</text>
+<rect x="72.5" y="246.5" width="108" height="31" rx="8" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="83" y="267.5" font-size="16" font-weight="700" class="m mut">FIELD-OSS</text>
+<text x="214" y="267.5" font-size="15.5" class="mut">public open-source work: shape, not level</text>
+<text x="560" y="267.5" font-size="15.5" class="m mut">365 days</text>
+<circle cx="678" cy="262" r="10" fill="#f3f3f3" stroke="#9e9e9e" stroke-width="1.5"/><path d="M674.5 258.5L681.5 265.5M681.5 258.5L674.5 265.5" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linecap="round"/>
+<text x="696" y="267.5" font-size="15.5" class="mut">no</text>
+<line x1="72" x2="790" y1="292" y2="292" stroke="#e3e8ed"/>
+<rect x="72.5" y="306.5" width="70" height="31" rx="8" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="83" y="327.5" font-size="16" font-weight="700" class="m mut">PRIOR</text>
+<text x="214" y="327.5" font-size="15.5" class="mut">an assumption or a vendor figure</text>
+<text x="560" y="327.5" font-size="15.5" class="m mut">365 days</text>
+<circle cx="678" cy="322" r="10" fill="#f3f3f3" stroke="#9e9e9e" stroke-width="1.5"/><path d="M674.5 318.5L681.5 325.5M681.5 318.5L674.5 325.5" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linecap="round"/>
+<text x="696" y="327.5" font-size="15.5" class="mut">no</text>
+<rect x="72" y="209" width="718" height="4" rx="2" fill="#2f4fd6"/>
+<rect x="240" y="196" width="382" height="30" rx="8" fill="#f6f8fa" stroke="#2f4fd6" stroke-width="1.5"/>
+<text x="431" y="216" font-size="14.5" font-weight="600" text-anchor="middle" class="acc">Only a live LAB or FIELD card supports a claim</text>
+<rect x="830.5" y="32.5" width="337" height="160" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="864" cy="70" r="13" fill="#fdeeee" stroke="#c62828" stroke-width="1.5"/><path d="M864 63V70L869 74" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="888" y="76" font-size="17" font-weight="700">Expired cards don't count</text>
+<text x="852" y="120" font-size="15" class="mut">A card past its expiry on the --as-of date</text>
+<text x="852" y="142" font-size="15" class="mut">is not live and supports nothing. In the</text>
+<text x="852" y="164" font-size="15" class="mut">quickstart, C-0004 expired on 2026-11-01.</text>
+<rect x="830.5" y="204.5" width="337" height="160" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="864" cy="242" r="13" fill="#f3faf3" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="3 2.5"/><circle cx="864" cy="242" r="4.5" fill="#a5d6a7" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="888" y="248" font-size="17" font-weight="700">Synthetic cards are labelled</text>
+<text x="852" y="292" font-size="15" class="mut">A claim whose support is all synthetic</text>
+<text x="852" y="314" font-size="15" class="mut">shows as “Supported only by synthetic</text>
+<text x="852" y="336" font-size="15" class="mut">cards”; receipt.json lists each one.</text>
+<text x="72" y="400" font-size="13.5" class="mut">Lifetimes are the most a card may be valid; each card states its own expiry. A claim that is not load-bearing may pass with no card.</text>
+</svg>

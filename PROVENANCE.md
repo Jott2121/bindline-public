@@ -1,13 +1,14 @@
 # Provenance
 
-This repository is a one-commit export of a private repository, which stays the record of
-provenance. `tools/release/export_public.py` made it (ADR-0039). This file also marks the export:
+This repository is an export of a private repository, which stays the record of provenance.
+Each commit on `main` is one export, made by `tools/release/export_public.py` (ADR-0039,
+ADR-0041), and this file describes the latest. It also marks the export:
 `tools/prereg_freeze.py verify` runs in provenance mode, and tests marked `history` skip.
 
 ## Export
 
-- Private export commit: `5b41fd47c1501d0066a9505a8160eb669880839f`
-- Its tree: `00b590d654fc002e03c33e23be6b073c7ec9c787`
+- Private export commit: `e0e24f5837948fd29063d11bbce26e522825da89`
+- Its tree: `69152e567e6b7e0e5675e2c87736c67c75cddb01`
 - SHA-256 of `prereg/MANIFEST.sha256`: `873d4d589f9db1582a6b0f548bd241304cce0b9d5c7b96192e1f881147924e0a`
 
 ## Pre-registration tags

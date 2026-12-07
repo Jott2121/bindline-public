@@ -6,9 +6,9 @@ This guide runs `bindline check` on your own plan, cards and rules. Install firs
 
 `bindline check` takes one plan and two folders.
 
-- The plan is a CSV with the gate's closed set of columns. None is for a person or a vacancy. If your plan is in a workbook, `README.md` shows how to map it onto those columns with `bindline import` and `templates/plan-map.toml`.
+- The plan is a CSV with the gate's closed set of columns. None is for a person or a vacancy. If your plan is in a workbook, [quickstart.md](quickstart.md), "Try your own plan", shows how to map it onto those columns with `bindline import` and `templates/plan-map.toml`.
 - The card folder holds your evidence cards and one `events.csv`. A sample is in `examples/quickstart/cards`.
-- The rules folder holds one or more `*.toml` rule files at the top of the rules folder, for example `<owner>.toml`, and `task_classes.toml`. Start from `templates/rules/`, which carries every check except the queue checks G-04 and G-08 (`README.md`). The rules folder is yours: the gate has no built-in rules.
+- The rules folder holds one or more `*.toml` rule files at the top of the rules folder, for example `<owner>.toml`, and `task_classes.toml`. Start from `templates/rules/`, which carries every check except the queue checks G-04 and G-08 ([concepts.md](concepts.md)). The rules folder is yours: the gate has no built-in rules.
 
 The schemas are in `docs/gate/design.md`. Cards come from the evidence-card kit in `docs/kit/README.md`.
 

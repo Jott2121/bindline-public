@@ -1,6 +1,7 @@
 # ADR-0008: Blocked-terms scan with keyed digests and a trusted-ref scanner
 
 - Status: Accepted
+- 2026-12-07: the key was rotated again and the stage 17 export scan was run by the lead on Jeff's word (#293, ADR-0040).
 - Date (UTC): 2026-10-18 · Deciders: Jeff (approver, via the PR-03 merge Y) · Proposer: Engineer
 - Item / step: M1 · W1-09a, W1-09b · Sources: plan §1.6, §1.7, §1.9
 

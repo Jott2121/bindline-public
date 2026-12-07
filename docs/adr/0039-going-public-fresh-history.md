@@ -1,11 +1,12 @@
 # ADR-0039: Going public with a fresh history (stage 17)
 
-- Status: Proposed. It merges on Jeff's Y A-116 on this PR's head.
+- Status: Accepted (proposed for Jeff's Y A-116 and merged on it as #286). Stage 17 exited on 2026-12-07 (ADR-0040).
   - That Y approves this plan, its two preparation PRs and the defaults under "For Jeff" below.
   - It approves no change to this repository's `.github/` and makes nothing public.
   - Going public needs a second Y from Jeff, naming the exact public commit id (step 6). Stage 17's Y is never delegated (roadmap stage 17).
 - Accepted on Jeff's Y A-116 (#286, 2026-12-07).
 - 2026-12-07: Jeff, "Fix and re-export": the export also removes the local time zone outside the frozen files, ADR-0005's Context paragraph, the key-file locations and SECURITY.md's private inventory (tools/release/export_public.py).
+- 2026-12-07: updates land as a new commit on top, so "its one commit" below describes the first export only (ADR-0041).
 - Date (UTC): 2026-12-06 · Deciders: Jeff (approver) · Proposer: build lead (Opus)
 - Item / step: C (outside the Must budget) · stage 17
 - Sources:

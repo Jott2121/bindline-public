@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">How bindline works</title>
+<desc id="desc">bindline check reads a plan of aggregate cells, evidence cards with grades, and your rules, and writes blocked_claims.html, blocked_claims.csv, receipt.json and an exit code. After the quarter, bindline realized reads plan.csv and actuals.csv and writes realized.csv and realized_summary.csv, comparing claimed with realized savings.</desc>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1f2328}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}.mut{fill:#59636e}.fnt{fill:#8c959f}.acc{fill:#2f4fd6}</style>
+
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#8c959f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2f4fd6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0.5" y="0.5" width="1199" height="639" rx="16" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="32" y="38" font-size="14" class="mut">In</text>
+<text x="454" y="38" font-size="14" class="mut">The gate</text>
+<text x="844" y="38" font-size="14" class="mut">Out</text>
+<rect x="32.5" y="56.5" width="329" height="111" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="50" y="86" font-size="16" font-weight="600" class="m">plan.csv</text>
+<text x="50" y="110" font-size="14" class="mut">Aggregate cells: BU, region, work stream,</text>
+<text x="50" y="129" font-size="14" class="mut">job family and quarter, each with its claim.</text>
+<text x="50" y="148" font-size="14" class="mut">No column for a person or a vacancy.</text>
+<rect x="32.5" y="184.5" width="329" height="111" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="50" y="214" font-size="16" font-weight="600" class="m">cards/</text>
+<text x="50" y="238" font-size="14" class="mut">Evidence for one task class each, with a</text>
+<text x="50" y="257" font-size="14" class="mut">grade, an expiry and who signed it.</text>
+<rect x="32.5" y="312.5" width="329" height="111" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="50" y="342" font-size="16" font-weight="600" class="m">rules/</text>
+<text x="50" y="366" font-size="14" class="mut">Your checks, each citing its owner and</text>
+<text x="50" y="385" font-size="14" class="mut">policy, and your work streams mapped</text>
+<text x="50" y="404" font-size="14" class="mut">to task classes.</text>
+<rect x="50.5" y="266.5" width="55" height="20" rx="6" fill="#ffffff" stroke="#2e7d32"/>
+<text x="58" y="280.5" font-size="12" class="m">FIELD</text>
+<rect x="113.5" y="266.5" width="39" height="20" rx="6" fill="#ffffff" stroke="#2e7d32"/>
+<text x="121.0" y="280.5" font-size="12" class="m">LAB</text>
+<rect x="160.9" y="266.5" width="86" height="20" rx="6" fill="#ffffff" stroke="#8c959f" stroke-dasharray="3 3"/>
+<text x="168.4" y="280.5" font-size="12" class="m">FIELD-OSS</text>
+<rect x="255.10000000000002" y="266.5" width="55" height="20" rx="6" fill="#ffffff" stroke="#8c959f" stroke-dasharray="3 3"/>
+<text x="262.6" y="280.5" font-size="12" class="m">PRIOR</text>
+<rect x="454.5" y="56.5" width="299" height="367" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="747" y="56" width="7" height="368" rx="3.5" fill="#2f4fd6"/>
+<text x="474" y="88" font-size="17" font-weight="700" class="m acc">bindline check</text>
+<text x="474" y="112" font-size="13.5" class="mut">For each claim, as of the date you give:</text>
+<rect x="474" y="134" width="3" height="34" rx="1.5" fill="#2f4fd6"/>
+<text x="488" y="148" font-size="14.5" font-weight="600">Grade</text>
+<text x="488" y="166" font-size="14" class="mut">a live LAB or FIELD card</text>
+<rect x="474" y="172" width="3" height="34" rx="1.5" fill="#2f4fd6"/>
+<text x="488" y="186" font-size="14.5" font-weight="600">Expiry</text>
+<text x="488" y="204" font-size="14" class="mut">no cited card past its expiry</text>
+<rect x="474" y="210" width="3" height="34" rx="1.5" fill="#2f4fd6"/>
+<text x="488" y="224" font-size="14.5" font-weight="600">Signature</text>
+<text x="488" y="242" font-size="14" class="mut">present, not in the owner's role</text>
+<rect x="474" y="248" width="3" height="34" rx="1.5" fill="#2f4fd6"/>
+<text x="488" y="262" font-size="14.5" font-weight="600">Cell size</text>
+<text x="488" y="280" font-size="14" class="mut">at least the minimum</text>
+<rect x="474" y="286" width="3" height="34" rx="1.5" fill="#2f4fd6"/>
+<text x="488" y="300" font-size="14.5" font-weight="600">Double count</text>
+<text x="488" y="318" font-size="14" class="mut">one claim per cell</text>
+<rect x="474" y="324" width="3" height="34" rx="1.5" fill="#2f4fd6"/>
+<text x="488" y="338" font-size="14.5" font-weight="600">Demand basis</text>
+<text x="488" y="356" font-size="14" class="mut">for FTE claims</text>
+<line x1="474" x2="727" y1="370" y2="370" stroke="#e3e8ed"/>
+<text x="474" y="393" font-size="13" class="mut">Checks run only as your rules name them.</text>
+<text x="474" y="412" font-size="13" class="mut">Same inputs, same bytes.</text>
+<rect x="844.5" y="56.5" width="323" height="75" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="862" y="83" font-size="15" font-weight="600" class="m">blocked_claims.html</text>
+<text x="862" y="104" font-size="14" class="mut">One page by quarter, BU and owner, then</text>
+<text x="862" y="122" font-size="14" class="mut">each block and what would clear it.</text>
+<rect x="844.5" y="140.5" width="323" height="75" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="862" y="167" font-size="15" font-weight="600" class="m">blocked_claims.csv</text>
+<text x="862" y="188" font-size="14" class="mut">One line per rule and cited row: rule, card,</text>
+<text x="862" y="206" font-size="14" class="mut">grade, expiry, reason, to clear.</text>
+<rect x="844.5" y="224.5" width="323" height="75" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="862" y="251" font-size="15" font-weight="600" class="m">receipt.json</text>
+<text x="862" y="272" font-size="14" class="mut">SHA-256 of every input and output, the</text>
+<text x="862" y="290" font-size="14" class="mut">as-of date and every synthetic card.</text>
+<rect x="844.5" y="308.5" width="323" height="115" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="862" y="336" font-size="15" font-weight="600" class="m">exit code</text>
+<circle cx="866" cy="357.5" r="4" fill="#2e7d32"/>
+<text x="878" y="362" font-size="13.5"><tspan class="m" font-weight="600">0</tspan><tspan dx="6" class="mut">clean</tspan></text>
+<circle cx="1016" cy="357.5" r="4" fill="#e0a100"/>
+<text x="1028" y="362" font-size="13.5"><tspan class="m" font-weight="600">10</tspan><tspan dx="6" class="mut">flagged</tspan></text>
+<circle cx="866" cy="379.5" r="4" fill="#c62828"/>
+<text x="878" y="384" font-size="13.5"><tspan class="m" font-weight="600">20</tspan><tspan dx="6" class="mut">blocked</tspan></text>
+<circle cx="1016" cy="379.5" r="4" fill="#9e9e9e"/>
+<text x="1028" y="384" font-size="13.5"><tspan class="m" font-weight="600">30</tspan><tspan dx="6" class="mut">refused</tspan></text>
+<circle cx="866" cy="401.5" r="3.4" fill="none" stroke="#8c959f" stroke-width="1.3"/>
+<text x="878" y="406" font-size="13.5"><tspan class="m" font-weight="600">2</tspan><tspan dx="6" class="mut">usage error</tspan></text>
+<g fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round">
+<path d="M368 112.0C412 112.0 404 200 448 200" marker-end="url(#a)"/>
+<path d="M368 240.0C412 240.0 404 240 448 240" marker-end="url(#a)"/>
+<path d="M368 368.0C412 368.0 404 280 448 280" marker-end="url(#a)"/>
+<path d="M760 203.5C800 203.5 798 94.0 838 94.0" marker-end="url(#a)"/>
+<path d="M760 224.5C800 224.5 798 178.0 838 178.0" marker-end="url(#a)"/>
+<path d="M760 245.5C800 245.5 798 262.0 838 262.0" marker-end="url(#a)"/>
+<path d="M760 271.5C800 271.5 798 366.0 838 366.0" marker-end="url(#a)"/>
+</g>
+<line x1="32" x2="1168" y1="446" y2="446" stroke="#d1d9e0"/>
+<text x="32" y="472" font-size="14" class="mut">After the quarter</text>
+<rect x="32.5" y="486.5" width="329" height="99" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="50" y="516" font-size="16" font-weight="600" class="m">actuals.csv</text>
+<text x="50" y="540" font-size="14" class="mut">What was actually saved, per cell and</text>
+<text x="50" y="559" font-size="14" class="mut">quarter, in the plan's unit.</text>
+<rect x="454.5" y="486.5" width="299" height="99" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="747" y="486" width="7" height="100" rx="3.5" fill="#2f4fd6"/>
+<text x="474" y="518" font-size="17" font-weight="700" class="m acc">bindline realized</text>
+<text x="474" y="542" font-size="14" class="mut">Compares each claim in the plan</text>
+<text x="474" y="561" font-size="14" class="mut">with what was actually saved.</text>
+<rect x="844.5" y="486.5" width="323" height="99" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="862" y="513" font-size="15" font-weight="600" class="m">realized.csv</text>
+<text x="862" y="532" font-size="13.5" class="mut">Each claim met, short, missing or ambiguous.</text>
+<text x="862" y="557" font-size="15" font-weight="600" class="m">realized_summary.csv</text>
+<text x="862" y="576" font-size="13.5" class="mut">Claimed vs realized by quarter, BU, owner.</text>
+<g fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round">
+<path d="M368 536.0H448" marker-end="url(#a)"/>
+<path d="M760 536.0H838" marker-end="url(#a)"/>
+</g>
+<path d="M30 112.0H26Q16 112.0 16 122.0V606Q16 616 26 616H594.0Q604.0 616 604.0 606V592" fill="none" stroke="#2f4fd6" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round" marker-end="url(#b)"/>
+<text x="586.0" y="609" font-size="13" text-anchor="end" class="mut">reads <tspan class="m acc">plan.csv</tspan> too</text>
+</svg>

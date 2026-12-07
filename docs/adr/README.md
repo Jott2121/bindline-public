@@ -44,7 +44,9 @@ The kill-log is this ADR series plus the hour log in `../killlog/hours/`. Every 
 | [0036](0036-t6i-run-2-inputs-frozen.md) | T6(i) run 2's inputs are frozen by hash | Accepted | #262 (merged on Y A-111); run 2 passed (#263, Y A-112) |
 | [0037](0037-freeze.md) | The demo is frozen; T4 re-runs at the freeze commit | Accepted | #264 (merged on Y A-113); T4 re-run passed (#265, Y A-114); K7 cleared, stage 15 exits (`docs/killlog/k7-name-checks.md`) |
 | [0038](0038-stage-16-scope.md) | Stage 16's scope and hour estimate (open-source release candidate) | Accepted | #270 (merged on Y A-115); stage 16 exited at `f68be6b` |
-| [0039](0039-going-public-fresh-history.md) | Going public with a fresh history (stage 17) | Proposed | this PR (on Y A-116) |
+| [0039](0039-going-public-fresh-history.md) | Going public with a fresh history (stage 17) | Accepted | #286 (merged on Y A-116); stage 17 exited (ADR-0040) |
+| [0040](0040-stage-17-exit-public.md) | Stage 17 exits; the public repository is live | Accepted | this PR; public commit `a14986b` on Y A-117 |
+| [0041](0041-public-updates-on-top.md) | Public updates land as a new commit on top | Accepted | this PR |
 
 ADRs 0001–0004 are the four that roadmap item A2 requires.
 

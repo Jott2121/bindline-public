@@ -76,7 +76,7 @@ Narration:
 
 ### 8. The limits (2:38 to 2:55)
 
-On screen: the para that starts "The gate checks a card's form" in `README.md`, then "Known limits" in `WRITEUP.md`.
+On screen: the para that starts "The gate checks a card's form" in `docs/guide/concepts.md`, then "Known limits" in `WRITEUP.md`.
 
 Narration:
 
@@ -98,18 +98,18 @@ The scene times add up to 3:12. If the recording must stay under 3:00, trim the 
 
 Every number and claim above comes from one of these files or from the gate's own output when run as shown.
 
-- Exit codes 0, 10, 20 and 30, and "refused": `docs/product-direction.md` (the enterprise items table, "Pipeline use"); exit 20 for the quickstart: `WRITEUP.md`, "Reproduce". Exit codes are also in `docs/gate/design.md`, G-4 ("Exit codes"), and `README.md`, "Quickstart".
-- One line of eight findings, 17 claimed, 13 blocked, 2 flagged, 2 supported only by synthetic cards, the four synthetic cards, `R-EVID-01`, `C-0002` and FIELD-OSS: the output of the quickstart run, `out/blocked_claims.html`, `out/blocked_claims.csv` and `out/receipt.json`; the eight findings and the synthetic-only claim also in `README.md`, "Quickstart".
+- Exit codes 0, 10, 20 and 30, and "refused": `docs/product-direction.md` (the enterprise items table, "Pipeline use"); exit 20 for the quickstart: `WRITEUP.md`, "Reproduce". Exit codes are also in `docs/gate/design.md`, G-4 ("Exit codes"), and `README.md`, "What you get".
+- One line of eight findings, 17 claimed, 13 blocked, 2 flagged, 2 supported only by synthetic cards, the four synthetic cards, `R-EVID-01`, `C-0002` and FIELD-OSS: the output of the quickstart run, `out/blocked_claims.html`, `out/blocked_claims.csv` and `out/receipt.json`; the eight findings and the synthetic-only claim also in `docs/guide/quickstart.md`, "The eight claims".
 - Every committed card is synthetic: `WRITEUP.md`, "Cards".
-- FIELD-OSS shows shape, not level: `README.md`, "Terms".
-- The receipt hashes inputs and outputs: `README.md`, "Quickstart"; internal audit checks the hashes: `WRITEUP.md`, "How an organization would adopt it".
-- 0.12 FTE claims, 0.36, 10.8 percent and the cap of 10 percent: the output of the G-11 run on `templates/rules/fixtures/unevidenced-fail.csv`; the rule `R-UNEV-01` in `templates/rules/rules.toml`; G-11 and its purpose: `docs/gate/design.md`. The example rules carry no G-11 or G-12 and the production folder does: `WRITEUP.md`, "Cards"; `README.md`, "Terms". The five findings and the three flags: the output of the two G-11 runs. 0.36 of 3.36 is 10.7 percent; the gate rounds up to 10.8, so the script says "just under eleven percent".
+- FIELD-OSS shows shape, not level: `docs/guide/concepts.md`, "Evidence grades".
+- The receipt hashes inputs and outputs: `README.md`, "What you get"; internal audit checks the hashes: `WRITEUP.md`, "How an organization would adopt it".
+- 0.12 FTE claims, 0.36, 10.8 percent and the cap of 10 percent: the output of the G-11 run on `templates/rules/fixtures/unevidenced-fail.csv`; the rule `R-UNEV-01` in `templates/rules/rules.toml`; G-11 and its purpose: `docs/gate/design.md`. The example rules carry no G-11 or G-12 and the production folder does: `WRITEUP.md`, "Cards"; `docs/guide/concepts.md`, "Terms". The five findings and the three flags: the output of the two G-11 runs. 0.36 of 3.36 is 10.7 percent; the gate rounds up to 10.8, so the script says "just under eleven percent".
 - The capacity model's error was higher than the additive baseline's on both measures, and the merges interval includes zero: `README.md`, "Why sizing uses the additive baseline"; `RESULTS.md`, T1 row.
 - T3(1) and T3(2) failed: `RESULTS.md`; `WRITEUP.md`, "What was tested and what happened".
 - Three checks passed (T3(0), T4, T6(i)), 40 of 40 planted defects caught, and "checks, not evidence": `RESULTS.md`, T3(0), T6(i) and T4 rows; `WRITEUP.md`, "What was tested and what happened".
-- The gate checks form, not measurement; a live LAB or FIELD card of the claim's task class clears the block whatever its values; sizing is the reviewer's job: `README.md`, the para that starts "The gate checks a card's form".
+- The gate checks form, not measurement; a live LAB or FIELD card of the claim's task class clears the block whatever its values; sizing is the reviewer's job: `docs/guide/concepts.md`, the para that starts "The gate checks a card's form".
 - Sizing through a shock is out of scope: `README.md`, "Why sizing uses the additive baseline" (ADR-0024).
 - The caller chooses the as-of date: `WRITEUP.md`, "Known limits", R-9.
-- The kit: a protocol template, a trial log and the command that writes the card: `README.md`, "Quickstart"; `docs/kit/README.md`. The canonical-form hash of the plan: `docs/kit/receipt-check.md`.
-- Private and pre-release: `README.md`, first para; nothing has been piloted: `WRITEUP.md`, "How an organization would adopt it".
-- Reads aggregate cells only, no column for a person: `README.md`, first para.
+- The kit: a protocol template, a trial log and the command that writes the card: `README.md`, "How it works"; `docs/kit/README.md`. The canonical-form hash of the plan: `docs/kit/receipt-check.md`.
+- Private and pre-release: `README.md`, "Status and provenance"; nothing has been piloted: `WRITEUP.md`, "How an organization would adopt it".
+- Reads aggregate cells only, no column for a person: `README.md`, "Built to be trusted".

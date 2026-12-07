@@ -4,8 +4,8 @@
 
 Writes into DIR the tree of SHA in the source repository (`--repo`, default this one), less the
 exclusions, with the `ci.yml` variant, the wording rewrites and the scrubs applied, plus a
-generated `PROVENANCE.md`. It writes nothing outside DIR; the lead makes the one public commit
-(ADR-0039 step 6). In order:
+generated `PROVENANCE.md`. It writes nothing outside DIR; the lead makes the public commit
+(ADR-0039 step 6), on top of the last public commit for an update (ADR-0041). In order:
 
 1. Refusals on the inputs: DIR exists and is not an empty folder, or lies inside the source; the
    source working tree is dirty (untracked files count); SHA names no commit, or not HEAD, so the
@@ -658,8 +658,9 @@ def scan(out: Path, owner: Owner) -> list[str]:
 PROVENANCE_TEMPLATE = """\
 # Provenance
 
-This repository is a one-commit export of a private repository, which stays the record of
-provenance. `tools/release/export_public.py` made it (ADR-0039). This file also marks the export:
+This repository is an export of a private repository, which stays the record of provenance.
+Each commit on `main` is one export, made by `tools/release/export_public.py` (ADR-0039,
+ADR-0041), and this file describes the latest. It also marks the export:
 `tools/prereg_freeze.py verify` runs in provenance mode, and tests marked `history` skip.
 
 ## Export

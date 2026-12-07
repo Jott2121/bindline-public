@@ -13,7 +13,7 @@ Format after Mitchell et al., "Model Cards for Model Reporting".
   - It is not a layoff calculator.
   - It makes no decision about an individual or a vacancy. It reads aggregate cells only, with a closed set of columns and none for a person (`README.md`).
 - **What the gate checks.** G-02 is the check that blocks a load-bearing claim with no live LAB or FIELD card. Overall it checks a card's form, dates, grade, signature and task class. It checks that a signature is present, dated and not in the claim owner's role.
-- **What it does not check.** The measurement behind a card. A live LAB or FIELD card of the claim's task class clears the evidence block (G-02) whatever its measured values are: the gate never compares a card's measured effect with the size of the claim it supports, so sizing a claim against its card is the reviewer's job. A signature is recorded, not authenticated: its signer and role are whatever the card says (`README.md`, the para that starts "The gate checks a card's form").
+- **What it does not check.** The measurement behind a card. A live LAB or FIELD card of the claim's task class clears the evidence block (G-02) whatever its measured values are: the gate never compares a card's measured effect with the size of the claim it supports, so sizing a claim against its card is the reviewer's job. A signature is recorded, not authenticated: its signer and role are whatever the card says (`docs/guide/concepts.md`, the para that starts "The gate checks a card's form").
 - **Not legal advice.** Nothing here says a law or regulation is met or covered. The gate makes no claim about any law.
 - **Test results.** In the next section, each with its `RESULTS.md` line and receipt.
 - **Evaluation data.** Synthetic plans and cards, planted defects, and a public open-source field panel for T1. Seeds are as `RESULTS.md` gives them: 0 to 29 for T3(0) and T3(1) [r:t3-t31-20261106t230424z]; 100 to 129 to calibrate and 200 to 229 to score T3(2) [r:t3-t32-scoring-20261108t181221z]; 7101 to 7150 for T6(i) run 1 [r:t6i-20261201t004131z] and 7201 to 7250 for run 2 [r:t6i-20261203t230106z].
@@ -95,4 +95,4 @@ uv run bindline check examples/quickstart/plan.csv --cards examples/quickstart/c
 
 It prints one line and exits with code 20, which means at least one block. The T4 runner receipt of the freeze commit `b0e8ba3` records that exit code [r:t4-runner-20261203t235237z]. The line says "blocked", counts eight findings, and says one claim is supported only by synthetic cards, as `README.md` describes.
 
-Open `out/blocked_claims.html` first. `README.md` explains each of the eight findings.
+Open `out/blocked_claims.html` first. `docs/guide/quickstart.md` explains each of the eight findings.

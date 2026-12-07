@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+<title id="title">bindline</title>
+<desc id="desc">bindline: every AI savings claim, checked against evidence before the plan ships. An evidence gate for FP&amp;A and internal audit. The quickstart's eight claims: six blocked, one flagged, one supported only by a synthetic card.</desc>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#e6edf3}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}.mut{fill:#9198a1}.fnt{fill:#6e7681}.acc{fill:#7f97ff}</style>
+
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#262c34"/></pattern></defs>
+<rect width="1280" height="640" fill="#0d1117"/>
+<rect x="652" y="96" width="560" height="448" rx="12" fill="url(#g)"/>
+<rect x="96" y="150" width="76" height="76" rx="16.5" fill="#7f97ff"/><g stroke="#0d1117" stroke-linecap="round" fill="none"><path d="M137.8 166.46666666666667V209.53333333333333" stroke-width="5.1"/><path d="M112.46666666666667 175.33333333333334H128.93333333333334M112.46666666666667 200.66666666666666H128.93333333333334" stroke-width="3.8" opacity="0.55"/><path d="M112.46666666666667 188.0H155.53333333333333" stroke-width="3.8"/></g>
+<text x="190" y="216" font-size="100" font-weight="700" letter-spacing="-3.5">bindline</text>
+<text x="96" y="318" font-size="40">Every AI savings claim,</text>
+<text x="96" y="368" font-size="40">checked against evidence</text>
+<text x="96" y="418" font-size="40">before the plan ships.</text>
+<text x="96" y="490" font-size="22" class="mut">An evidence gate for FP&amp;A and internal audit</text>
+<g transform="translate(96.6 143.7) scale(0.92)">
+<g fill="none" stroke-linecap="round" stroke-width="2">
+<path d="M650 86H844" stroke="#4b535d"/>
+<path d="M844 86H868" stroke="#f2645b" stroke-width="2.5"/>
+<path d="M892 86C938 86 934 276.75 978 276.75" stroke="#f2645b" stroke-width="1.5" stroke-dasharray="2 5" opacity="0.85"/>
+<path d="M650 118H874" stroke="#4b535d"/>
+<path d="M882 118C938 118 934 100.0 978 100.0" stroke="#9fd3a8" stroke-width="3"/>
+<path d="M650 150H844" stroke="#4b535d"/>
+<path d="M844 150H868" stroke="#f2645b" stroke-width="2.5"/>
+<path d="M892 150C938 150 934 281.25 978 281.25" stroke="#f2645b" stroke-width="1.5" stroke-dasharray="2 5" opacity="0.85"/>
+<path d="M650 182H844" stroke="#4b535d"/>
+<path d="M844 182H868" stroke="#f2645b" stroke-width="2.5"/>
+<path d="M892 182C938 182 934 285.75 978 285.75" stroke="#f2645b" stroke-width="1.5" stroke-dasharray="2 5" opacity="0.85"/>
+<path d="M650 214H844" stroke="#4b535d"/>
+<path d="M844 214H868" stroke="#f2645b" stroke-width="2.5"/>
+<path d="M892 214C938 214 934 290.25 978 290.25" stroke="#f2645b" stroke-width="1.5" stroke-dasharray="2 5" opacity="0.85"/>
+<path d="M650 246H844" stroke="#4b535d"/>
+<path d="M844 246H868" stroke="#f2645b" stroke-width="2.5"/>
+<path d="M892 246C938 246 934 294.75 978 294.75" stroke="#f2645b" stroke-width="1.5" stroke-dasharray="2 5" opacity="0.85"/>
+<path d="M650 278H874" stroke="#4b535d"/>
+<path d="M882 278C938 278 934 196.0 978 196.0" stroke="#e3b341" stroke-width="2"/>
+<path d="M650 310H844" stroke="#4b535d"/>
+<path d="M844 310H868" stroke="#f2645b" stroke-width="2.5"/>
+<path d="M892 310C938 310 934 299.25 978 299.25" stroke="#f2645b" stroke-width="1.5" stroke-dasharray="2 5" opacity="0.85"/>
+</g>
+<circle cx="650" cy="86" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<circle cx="650" cy="118" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<circle cx="650" cy="150" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<circle cx="650" cy="182" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<circle cx="650" cy="214" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<circle cx="650" cy="246" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<circle cx="650" cy="278" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<circle cx="650" cy="310" r="4.5" fill="#151b23" stroke="#6e7681" stroke-width="2"/>
+<path d="M868 79V93" stroke="#f2645b" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M868 143V157" stroke="#f2645b" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M868 175V189" stroke="#f2645b" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M868 207V221" stroke="#f2645b" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M868 239V253" stroke="#f2645b" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M868 303V317" stroke="#f2645b" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="874" y="70" width="8" height="264" rx="4" fill="#7f97ff"/>
+<text x="645" y="52" font-size="13" class="mut">the quickstart’s 8 claims</text>
+<text x="878.0" y="52" font-size="13" class="m acc" text-anchor="middle">bindline check</text>
+<text x="982" y="52" font-size="13" class="mut">verdicts</text>
+<rect x="982" y="84" width="199" height="32" rx="8" fill="#122019" stroke="#46c35b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="999" cy="100" r="5" fill="#9fd3a8" stroke="#46c35b" stroke-width="1.2"/>
+<text x="1012" y="105.5" font-size="16" font-weight="600">synthetic only<tspan dx="10" class="m mut" font-weight="400">1</tspan></text>
+<text x="984" y="138" font-size="13" class="mut">a synthetic LAB card; labelled,</text>
+<text x="984" y="156" font-size="13" class="mut">not counted as live evidence</text>
+<rect x="982" y="180" width="133" height="32" rx="8" fill="#0d1117" stroke="#e3b341" stroke-width="1.5"/>
+<circle cx="999" cy="196" r="5" fill="#e3b341"/>
+<text x="1012" y="201.5" font-size="16" font-weight="600">flagged<tspan dx="10" class="m mut" font-weight="400">1</tspan></text>
+<text x="984" y="234" font-size="13" class="mut">passes; a finding to read</text>
+<rect x="982" y="272" width="133" height="32" rx="8" fill="#0d1117" stroke="#f2645b" stroke-width="1.5"/>
+<circle cx="999" cy="288" r="5" fill="#f2645b"/>
+<text x="1012" y="293.5" font-size="16" font-weight="600">blocked<tspan dx="10" class="m mut" font-weight="400">6</tspan></text>
+<text x="984" y="326" font-size="13" class="mut">each with what would clear it</text>
+</g>
+</svg>
