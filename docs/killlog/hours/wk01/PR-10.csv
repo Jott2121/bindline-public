@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-13,2026-10-18,1,engineer,unattended-agent,M3,W1-15,7,N,PR-10,aidev_pin + D-01..D-08 + manifest schema + deps (23:34-23:41 UTC)
+H-20261019-research-01,2026-10-19,1,research,unattended-agent,M3,W1-04,4,N,PR-10,AIDev commits; footer row counts at 7 revisions; tags; layout (14:40-14:44 UTC)
+H-20261019-engineer-01,2026-10-19,1,engineer,unattended-agent,M3,W1-15,4,N,PR-10,fetch; manifest; LFS cross-check; evidence note; ADR-0013 (14:44-14:48 UTC)

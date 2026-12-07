@@ -1,0 +1,16 @@
+# Coding-agent service accounts (T1 line 61): no dependency or CI bot, no human login.
+# gh_pull.py derive skips lines that start with '#' and matches each other line exactly,
+# case included, against a PR author's login as GitHub's GraphQL API returns it; t1_split.py
+# hashes this file's bytes, comments included.
+# Accounts: the mining queries in the AIDev dataset card (hao-li/AIDev, read 2026-10-21):
+# Copilot (heads copilot/), Devin (devin-ai-integration[bot]), Google Jules
+# (google-labs-jules[bot]), Claude Code (author:app/claude, claude[bot]). Codex and Cursor
+# open PRs under the human's login (heads codex/, cursor/): no entry, AIDev rows only.
+# Forms: Elon read one public PR per agent with `author { login __typename }`, 2026-10-22
+# about 02:10 UTC. Each author is a Bot whose GraphQL login has no `[bot]` suffix. REST
+# shows Copilot's coding agent as `Copilot`; GraphQL returns `copilot-swe-agent`. Under
+# A-0001 Change 3 the PRs' repositories are not named in this file (status flags S34-F7, F8).
+claude
+copilot-swe-agent
+devin-ai-integration
+google-labs-jules

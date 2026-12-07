@@ -1,0 +1,12 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261101-opus-12,2026-11-01,3,opus,bot-attended,M8,W1-40,11,Y,PR-61,Fable B1 m1 m2 on #86 fixed; re-sign recorded; #86 merged (04:56-05:07 UTC)
+H-20261101-fable-08,2026-11-01,3,fable,unattended-agent,M8,W1-40,6,N,PR-61,#86 r1: blocked on B1 (04:51-04:57 UTC)
+H-20261101-fable-09,2026-11-01,3,fable,unattended-agent,M8,W1-40,6,N,PR-61,#86 r2: sign-off (05:00-05:06 UTC)
+H-20261101-opus-13,2026-11-01,3,opus,bot-attended,M7,W1-40,3,Y,PR-62,#87 T2 minors pushed and opened; Fable launched (05:07-05:10 UTC)
+H-20261101-fable-10,2026-11-01,3,fable,unattended-agent,M7,W1-40,5,N,PR-62,#87: sign-off with minors (05:09-05:14 UTC)
+H-20261101-opus-14,2026-11-01,3,opus,bot-attended,M1,W1-08,6,Y,PR-63,week-2 roll-up #88 opened; #87 merged (05:10-05:16 UTC)
+H-20261101-opus-15,2026-11-01,3,opus,bot-attended,M7,W1-40,3,Y,PR-63,#89 opened: smoke.py docstring and G-06 wording (05:16-05:19 UTC)
+H-20261101-fable-11,2026-11-01,3,fable,unattended-agent,M1,W1-08,10,N,PR-63,#88 r1 r2 and #89 r1 r2 by two agents: all sign-off at the end (05:14-05:24 UTC)
+H-20261101-opus-16,2026-11-01,3,opus,bot-attended,M1,W1-08,3,Y,PR-63,Fable's #88 blockers and row fixes; #88 merged (05:19-05:22 UTC)
+H-20261101-opus-17,2026-11-01,3,opus,bot-attended,M7,W1-40,1,Y,PR-63,Fable m-1 to m-3 on #89: exit codes stated exactly (05:22-05:23 UTC)
+H-20261101-opus-18,2026-11-01,3,opus,bot-attended,M1,W1-08,3,Y,PR-64,Nov 1 hour rows after 04:56; #89 merged (05:23-05:26 UTC)

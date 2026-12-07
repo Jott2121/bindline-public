@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261108-jeff-03,2026-11-08,4,jeff,jeff-approval,M6,W1-40,1,Y,PR-91,"""Y A-50"": ADR-0023 buffer freeze (18:10 UTC)"
+H-20261108-opus-08,2026-11-08,4,opus,bot-attended,M6,W1-40,18,Y,PR-91,#120 merged; T3(2) scoring; ADR-0024; Fable fixes (18:10-18:28 UTC)
+H-20261108-opus-23,2026-11-08,4,opus,bot-attended,M6,W1-40,1,Y,PR-91,#121 merged on Y A-51 (18:32-18:33 UTC)

@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-08,2026-10-29,2,opus,bot-attended,M7,W1-40,2,Y,PR-34,opened #55; last four templates (twelve in all); opened #56 (22:41-22:43 UTC)
+H-20261029-opus-15,2026-10-29,2,opus,bot-attended,M7,W1-40,3,Y,PR-34,merged #55's branch; letter_score back; split with opus-16 (23:00-23:03 UTC)
+H-20261029-opus-21,2026-10-29,2,opus,bot-attended,M7,W1-40,1,Y,PR-34,Fable minors on #55: lint as a function; one test per rule (23:24-23:25 UTC)

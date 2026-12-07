@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-13,2026-10-31,2,opus,bot-attended,M1,W1-08,7,Y,PR-45,Jeff Ys logged; outside review answered; gate first; scope (19:16-19:23 UTC)
+H-20261031-opus-17,2026-10-31,2,opus,bot-attended,M1,W1-08,1,Y,PR-45,Fable B-1 to B-3 on #68: stage 10 waits for stage 8; ADR-0019 (19:32-19:33 UTC)

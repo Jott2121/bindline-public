@@ -1,0 +1,162 @@
+# CI for bindline (plan §1.6), the public export's variant (ADR-0039 step 3). The
+# private repository's keyed blocked-terms job is left out, since its key is not
+# shared, and zizmor is not given dependabot.yml, which the export leaves out.
+# Tool-absent checks are step-level no-ops that print a notice. The checks share one
+# job, because Actions bills every job by the rounded-up minute. CI runs on pull
+# requests and on demand; ci-ok is the only required check.
+name: ci
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    shell: bash --noprofile --norc -euo pipefail {0}
+
+jobs:
+  checks:
+    # Every step after setup runs even when an earlier one fails (!cancelled()), so one run
+    # reports every check, as the separate jobs did.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    env:
+      HYPOTHESIS_PROFILE: ci
+      ACTIONLINT_VERSION: "1.7.12"
+      ACTIONLINT_SHA256: "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8"
+      GITLEAKS_VERSION: "8.30.1"
+      GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          fetch-tags: true
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.13.1"
+          checksum: "eadd9d27c134ab5ac1ffd4473b97a741407f3ea238288f03121fc4deddf90220"
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: "lock: uv lock --check"
+        run: uv lock --check
+      - name: "lint: ruff check"
+        if: ${{ !cancelled() }}
+        run: uv run --locked ruff check .
+      - name: "lint: ruff format --check"
+        if: ${{ !cancelled() }}
+        run: uv run --locked ruff format --check .
+      - name: "types: mypy"
+        if: ${{ !cancelled() }}
+        run: uv run --locked mypy
+      - name: "test: pytest"
+        id: pytest
+        if: ${{ !cancelled() }}
+        run: uv run --locked pytest
+      - name: "Gate invariants: example counts (T6)"
+        if: ${{ !cancelled() }}
+        run: uv run --locked pytest --no-cov -q tests/unit/test_gate_invariants.py tests/unit/test_gate_plan.py --hypothesis-show-statistics
+      - name: Coverage floor (src)
+        if: ${{ !cancelled() && steps.pytest.outcome != 'skipped' }}
+        run: uv run --locked coverage report --include='src/*' --fail-under=90
+      - name: Coverage floor (tools)
+        if: ${{ !cancelled() && steps.pytest.outcome != 'skipped' && hashFiles('tools/**/*.py') != '' }}
+        run: uv run --locked coverage report --include='tools/*' --fail-under=70
+      - name: Coverage floor (tools) not active yet
+        if: ${{ !cancelled() && hashFiles('tools/**/*.py') == '' }}
+        run: echo "::notice title=test::tools/ has no Python files yet; tools coverage floor skipped"
+      - name: "workflow-lint: install actionlint (pinned, SHA-256 verified)"
+        if: ${{ !cancelled() }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/tools"
+          cd "$RUNNER_TEMP/tools"
+          curl -fsSL --proto '=https' --proto-redir '=https' --tlsv1.2 --retry 3 -o actionlint.tar.gz \
+            "https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}/actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz"
+          echo "${ACTIONLINT_SHA256}  actionlint.tar.gz" | sha256sum -c -
+          tar -xzf actionlint.tar.gz actionlint
+      - name: "workflow-lint: actionlint"
+        if: ${{ !cancelled() }}
+        run: '"$RUNNER_TEMP/tools/actionlint" -color .github/workflows/*.yml'
+      - name: "workflow-lint: zizmor"
+        if: ${{ !cancelled() }}
+        run: uv run --locked zizmor --offline .github/workflows/
+      - name: "secrets: install gitleaks (pinned, SHA-256 verified)"
+        if: ${{ !cancelled() }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/tools"
+          cd "$RUNNER_TEMP/tools"
+          curl -fsSL --proto '=https' --proto-redir '=https' --tlsv1.2 --retry 3 -o gitleaks.tar.gz \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf gitleaks.tar.gz gitleaks
+      - name: "secrets: gitleaks (PR range on pull_request, full history otherwise)"
+        if: ${{ !cancelled() }}
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ "$EVENT_NAME" = pull_request ]; then
+            "$RUNNER_TEMP/tools/gitleaks" git --no-banner --redact --exit-code 1 \
+              --log-opts="${BASE_SHA}..${HEAD_SHA}" .
+          else
+            "$RUNNER_TEMP/tools/gitleaks" git --no-banner --redact --exit-code 1 .
+          fi
+      - name: "vocab: vocab_lint"
+        if: ${{ !cancelled() && hashFiles('tools/vocab_lint.py') != '' }}
+        run: uv run --locked python tools/vocab_lint.py
+      - name: "vocab: not active yet"
+        if: ${{ !cancelled() && hashFiles('tools/vocab_lint.py') == '' }}
+        run: echo "::notice title=vocab::tools/vocab_lint.py not present yet (lands in PR-04); skipped"
+      - name: "receipts: receipts_check"
+        if: ${{ !cancelled() && hashFiles('tools/receipts_check.py') != '' }}
+        run: uv run --locked python tools/receipts_check.py
+      - name: "receipts: not active yet"
+        if: ${{ !cancelled() && hashFiles('tools/receipts_check.py') == '' }}
+        run: echo "::notice title=receipts::tools/receipts_check.py not present yet (lands in PR-04); skipped"
+      - name: "hours: hours_lint"
+        if: ${{ !cancelled() && hashFiles('tools/hours_lint.py') != '' }}
+        run: uv run --locked python tools/hours_lint.py docs/killlog/hours/
+      - name: "hours: not active yet"
+        if: ${{ !cancelled() && hashFiles('tools/hours_lint.py') == '' }}
+        run: echo "::notice title=hours::tools/hours_lint.py not present yet (lands in PR-05); skipped"
+      - name: "prereg: prereg_freeze verify"
+        if: ${{ !cancelled() && hashFiles('tools/prereg_freeze.py') != '' }}
+        run: uv run --locked python tools/prereg_freeze.py verify
+      - name: "prereg: not active yet"
+        if: ${{ !cancelled() && hashFiles('tools/prereg_freeze.py') == '' }}
+        run: echo "::notice title=prereg::tools/prereg_freeze.py not present yet (lands in PR-06); skipped"
+      - name: "schema: regenerate schemas/card.v0.schema.json and require no diff"
+        if: ${{ !cancelled() && hashFiles('tools/gen_schema.py') != '' }}
+        run: |
+          uv run --locked python tools/gen_schema.py
+          git diff --exit-code -- schemas/card.v0.schema.json
+          test -z "$(git status --porcelain --untracked-files=all -- schemas/)"
+      - name: "schema: not active yet"
+        if: ${{ !cancelled() && hashFiles('tools/gen_schema.py') == '' }}
+        run: echo "::notice title=schema::tools/gen_schema.py not present yet (lands in PR-09a); skipped"
+
+  ci-ok:
+    # The only required check. A skipped, cancelled or failed upstream job fails this gate.
+    needs: [checks]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    permissions:
+      contents: read
+    env:
+      NEEDS_JSON: ${{ toJSON(needs) }}
+    steps:
+      - name: Require success from every job
+        run: |
+          printf '%s' "$NEEDS_JSON" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          printf '%s' "$NEEDS_JSON" | jq -e 'length > 0 and (to_entries | all(.value.result == "success"))' >/dev/null

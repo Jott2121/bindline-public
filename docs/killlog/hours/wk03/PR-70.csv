@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-jeff-01,2026-11-03,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-70,"""Defaults"" on merged-pool refusal and stage-6 pool invariant (00:23 UTC)"
+H-20261103-opus-02,2026-11-03,3,opus,bot-attended,M8,W1-40,2,Y,PR-70,Fable sign-off on #98; #98 merged; two questions to Jeff (00:12-00:14 UTC)
+H-20261103-opus-03,2026-11-03,3,opus,bot-attended,M8,W1-40,3,Y,PR-70,Fable minors on #98 and Jeff defaults into design (00:24-00:27 UTC)

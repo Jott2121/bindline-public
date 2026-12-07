@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-opus-20,2026-11-03,3,opus,bot-attended,M5,W1-40,2,Y,PR-75,#103 merged; status to Jeff (17:01-17:03 UTC)
+H-20261103-jeff-08,2026-11-03,3,jeff,jeff-approval,M6,W1-40,1,Y,PR-75,"""yes, start step 1"": stage 6 T3(0) set-up (17:36 UTC)"
+H-20261103-opus-21,2026-11-03,3,opus,bot-attended,M6,W1-40,6,Y,PR-75,T3 oracle harness: Ciw 3.2.7 station; closed forms; tests (17:36-17:42 UTC)

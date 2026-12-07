@@ -1,0 +1,19 @@
+# Closed vocabulary: task classes (plan §3.2). This file is frozen in the pre-registration
+# manifest, so a change after the freeze is an amendment. src/bindline/cards/model.py repeats the
+# ids and the requires_sampling_protocol flags, and tests/unit/test_vocab_sync.py checks them.
+entries:
+  - id: recon.faulted
+    definition: faulted reconciliation. Reconcile two record sets into which one known fault has been planted, and name the fault (LAB task family 1).
+    requires_sampling_protocol: true
+  - id: testgen.mutant
+    definition: mutant test writing. Write tests for a given function that pass on the original code and fail on a planted mutant (LAB task family 2).
+    requires_sampling_protocol: true
+  - id: oss.pr-review
+    definition: public open-source pull-request review, as measured in the field data (FIELD-OSS shapes).
+    requires_sampling_protocol: true
+  - id: ticket.triage
+    definition: ticket triage (a PRIOR-only demo class).
+    requires_sampling_protocol: false
+  - id: doc.drafting
+    definition: document drafting (a PRIOR-only demo class).
+    requires_sampling_protocol: false

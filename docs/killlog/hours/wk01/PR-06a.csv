@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-09,2026-10-18,1,engineer,unattended-agent,M1,W1-14,7,N,PR-06a,prereg tool + guard + tests + README before the split (21:42-21:49 UTC)
+H-20261018-engineer-10,2026-10-18,1,engineer,unattended-agent,M1,W1-14,7,N,PR-06a,split into 06a/06b: helpers module; moved tests (21:52-21:59 UTC)
+H-20261018-engineer-12,2026-10-18,1,engineer,unattended-agent,M1,W1-14,3,N,PR-06a,F-06 coverage tests after the first CI run (22:00-22:03 UTC)

@@ -1,0 +1,4 @@
+row_type,bu,region,work_stream,job_family,quarter,headcount,unit,baseline,claimed_saving,claim_owner,claim_type,card_ids,saved_in,demand_basis,reviewer_pool,planned_reviewer_fte,agent_volume
+bu_total,BU-A,*,*,*,2027-Q1,40,FTE,40,4,,,,,,,,
+cell,BU-A,EU,recon,analyst,2027-Q1,24,FTE,24,3,FPA,hours-capacity,C-0611,,,P-1,2,5000
+cell,BU-A,EU,recon,lead,2027-Q1,16,FTE,16,1,FPA,hours-capacity,C-0631,,,,,

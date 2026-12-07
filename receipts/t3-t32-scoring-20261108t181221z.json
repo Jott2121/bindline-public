@@ -1,0 +1,6 @@
+{
+  "command": "uv run python tools/t3/shock.py score",
+  "commit": "42320cf58d3cf343efb29d3dfaa5fd4dddae056b",
+  "created_utc": "2026-11-08T18:12:21Z",
+  "output_sha256": "7ed78f2e3854711144767996cf652859e7bc89b9c8afce7701bc3f83c81892d7"
+}

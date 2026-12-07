@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261101-opus-01,2026-11-01,3,opus,bot-attended,M8,W1-40,10,Y,PR-56,Fable B6 B7 m8-m11 on #79; merged into #80 #81; m12-m15 on #81 (00:00-00:10 UTC)
+H-20261101-fable-01,2026-11-01,3,fable,unattended-agent,M8,W1-40,9,N,PR-56,#79 r2 #80 #81 review ends: #79 #81 blocked; #80 sign-off (00:00-00:09 UTC)
+H-20261101-fable-02,2026-11-01,3,fable,unattended-agent,M8,W1-40,10,N,PR-56,#79 #80 #81 round 3: all sign-off (00:10-00:20 UTC)

@@ -1,0 +1,6 @@
+{
+  "command": "uv run --locked python -m tools.t4.run machine --clone ../vm --runner-receipt ../t4-runner.json --receipt ../t4-machine.json (cloud session VM, from a third checkout)",
+  "commit": "053224172769d41d6299143224f06bf7d3eeef60",
+  "created_utc": "2026-12-01T01:07:10Z",
+  "output_sha256": "aee8ec81285bea1ea92db6142aa0f240ddc3b4cc7f7a1f0aff15930543fa1a86"
+}

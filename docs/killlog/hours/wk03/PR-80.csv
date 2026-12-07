@@ -1,0 +1,6 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261106-jeff-41,2026-11-06,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-80,"""Make the CI change"" (16:38 UTC)"
+H-20261106-jeff-42,2026-11-06,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-80,"""run it through a local claude code session"": CLAUDE.md rule (16:39 UTC)"
+H-20261106-engineer-41,2026-11-06,3,engineer,bot-attended,M1,W1-08,6,Y,PR-80,ci.yml one checks job; count once with opus-04 (16:40-16:47 UTC)
+H-20261106-jeff-44,2026-11-06,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-80,"""merge it"" on #109 (16:48 UTC)"
+H-20261106-engineer-43,2026-11-06,3,engineer,bot-attended,M1,W1-08,1,Y,PR-80,#109 merged; count once with opus-05 (16:48-16:50 UTC)

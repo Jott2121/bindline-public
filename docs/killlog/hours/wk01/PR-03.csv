@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-01,2026-10-18,1,engineer,unattended-agent,M1,W1-09b,20,N,PR-03,scanner + tests + ADR-0008 on the closed PR 3 (19:01-19:21 UTC)

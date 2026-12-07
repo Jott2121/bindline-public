@@ -1,0 +1,1046 @@
+{
+  "actions_per_class": {
+    "0": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "1": [
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK"
+    ],
+    "2": [
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK"
+    ],
+    "3": [
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK"
+    ],
+    "4": [
+      "FLAG",
+      "FLAG",
+      "FLAG",
+      "FLAG",
+      "FLAG"
+    ],
+    "5": [
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK"
+    ],
+    "6": [
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK"
+    ],
+    "7": [
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK",
+      "BLOCK"
+    ],
+    "8": [
+      "REFUSE",
+      "REFUSE",
+      "REFUSE",
+      "REFUSE",
+      "REFUSE"
+    ]
+  },
+  "caught": 40,
+  "caught_per_class": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5
+  },
+  "ci": {
+    "commit": "053224172769d41d6299143224f06bf7d3eeef60",
+    "examples": {
+      "tests/unit/test_gate_invariants.py::test_gi01_invariant_i_row_order_leaves_every_output_byte_identical": 200,
+      "tests/unit/test_gate_invariants.py::test_gi02_invariant_iii_a_g01_block_never_disappears_later": 200,
+      "tests/unit/test_gate_invariants.py::test_gi03_invariant_viii_every_line_cites_its_rule_and_a_card_or_a_cell": 200,
+      "tests/unit/test_gate_plan.py::test_gp06_invariant_vii_one_bad_value_refuses_the_whole_plan": 200
+    },
+    "log": "data-manifests/t6/t6i/20261201T004131Z.ci.log",
+    "log_sha256": "afc0a1732e4a7076f71e197eb043cf6e5797dae2fa34b34d3f0f0e4ed95b7fea",
+    "run": "https://github.com/Jott2121/bindline/actions/runs/46546087651/job/142297079100"
+  },
+  "commit": "053224172769d41d6299143224f06bf7d3eeef60",
+  "complete": true,
+  "false_blocks": [],
+  "false_flags": [],
+  "generator_sha256": "700db7cf04650e0576ae55dfade93c46ef1e34230ba2f090f4ddce337831988e",
+  "invariant_mapping_sha256": "dd8b3589ec1e4211656d64a35d42facebf4d26f0b15e9815c8bc69e622eff0ef",
+  "invariants": {
+    "(i)": "tests/unit/test_gate_invariants.py::test_gi01_invariant_i_row_order_leaves_every_output_byte_identical",
+    "(iii)": "tests/unit/test_gate_invariants.py::test_gi02_invariant_iii_a_g01_block_never_disappears_later",
+    "(vii)": "tests/unit/test_gate_plan.py::test_gp06_invariant_vii_one_bad_value_refuses_the_whole_plan",
+    "(viii)": "tests/unit/test_gate_invariants.py::test_gi03_invariant_viii_every_line_cites_its_rule_and_a_card_or_a_cell"
+  },
+  "invariants_green": true,
+  "passed": true,
+  "plans": {
+    "7101": {
+      "console.txt": "9e5ba5f450a0f4909c39e08ca678b694b5e09e881bd52b9dd424bba8b60b20f0",
+      "out/blocked_claims.csv": "14374622212ee0bc8dc3083a699ea705375b97c6ba1f31556b1f16a077a6dacb",
+      "out/blocked_claims.html": "15535321db5ab438dbd5eca73a9bc18edc5b2683acc56852eedca4830af943ab",
+      "out/receipt.json": "29f43f350778b6fad156142749793bbe667061dd49ec9c9f49fbcdb2bceb0a62",
+      "plan.csv": "6c65a9b0c833da1e50a08e3665781b3f27e53138a8288249bc1b980878a7d8be",
+      "truth.json": "0448e2e48086b30dc9c1ec00a07f3295f7eba808f0d65dbf4d7d79bdfefdc8f8"
+    },
+    "7102": {
+      "console.txt": "072e92b3d2cb573a0352ed878522adf4e1410ded58fe6b804a8eb24205ea79f0",
+      "out/blocked_claims.csv": "b4ba2ea1781c93420af67c8f6aa325264137b1c534f930187e9ec999311be6ec",
+      "out/blocked_claims.html": "5c4eac830f7aa9606f152e702a57b59ec2757f9503ba10ae3588f0894eb1e7e6",
+      "out/receipt.json": "d0534b26dcb0ba047f9c6d375b0ca01d1c79a9a92d05e32434333d308cd525cd",
+      "plan.csv": "f2d9b9de309edb6e81d6e790fb99db1e19f2ddab267ed9ed6d33695a2eab4bfa",
+      "truth.json": "a102fd8beaa2cee6b6116d2bdc6f5926c38b925ceed8b22eb776f77fb0075e63"
+    },
+    "7103": {
+      "console.txt": "7d22d9673b252bc32b3c8bc754c195b63a6963d007a3bb72ac751c2d48534a8e",
+      "out/blocked_claims.csv": "01a2ba6e8522e6735ec22cb1fe5f5cc7d433d55d6b3b797399bc848c172b9ed2",
+      "out/blocked_claims.html": "8717d3a6d893bfb374d6c5fba06bdd0aa5f8db880414261059f0c6617421817d",
+      "out/receipt.json": "d8470aeacae2c35d8834001598abbf4cb351303de0cb5d7dc4c69d9ec8175679",
+      "plan.csv": "71abf598a3442a8f945bfdffaea87993913c0215e90ecb8ede1b7c53ceb5c1e8",
+      "truth.json": "b0da06bdd18bf69fee39c42b28f2f8cf0fdd56a680ad8a5818f4d180ffacac6a"
+    },
+    "7104": {
+      "console.txt": "e5e2bd3585cfc90d085faa37851f3ba85ff15565791ccc88c2a891120dd06835",
+      "out/blocked_claims.csv": "f279b90fe0edaa1dda24fe9cd69244cff1a981856a4f5f41544f75bdda98f624",
+      "out/blocked_claims.html": "6a0f233bd1c0c784418cf012405a181abcd5371375b1dba11d7cc6308975f7ce",
+      "out/receipt.json": "e5044322a1a024441588d69219589f861001d8e1a728ede68d5966d6eb3293c7",
+      "plan.csv": "1aa3c54cdaf200128650e5bfaffec22577a53447cf9cb0ac70edca6b4d503cc7",
+      "truth.json": "7d79888407507f40621bf0076278699d420ddf0c9710ba7177a779016202c319"
+    },
+    "7105": {
+      "console.txt": "be83f1e17e2840c66fbd87741eb65ed99a55fa4f31a3f02e9a42bb02d956ad68",
+      "out/blocked_claims.csv": "d8e42a7b63121d3d779e5f89651ba888b5a02c7e55891f375ca25404972a44d5",
+      "out/blocked_claims.html": "5f9055237cb7d2400d9bf011bcad1a5e080f71ef20667a032d5682a1b38c1854",
+      "out/receipt.json": "96e449d4dacd884e4b8dba6911138c80ae067bf143eda9ad86b3dfd47c656ff8",
+      "plan.csv": "7373741950719514780acc8a8de585e86f66af393ad4dda184c68b32b7dad8b2",
+      "truth.json": "3174b1f1146f611ef5f764a5220de3cbe80ec192fde6141eb469ac5d0bdb10ab"
+    },
+    "7106": {
+      "console.txt": "39783187a01ef609774e1f371574415c74dce986689481b35c122136a4d83673",
+      "out/blocked_claims.csv": "bf481c8e6efaed809023e1d6c8fb67c78e45d6347d447d5923dd7aff5fa2d323",
+      "out/blocked_claims.html": "70d2e9941a189768f7f84a9f7ee88894b3bd4e734c7f27b9665256e9bd0e6f0f",
+      "out/receipt.json": "0cedac7f63f003f25b3613826b2d525065a9b31f28b6f2c91ea021b38731d3b7",
+      "plan.csv": "e68b167199a78a71bf30d79f7ee2b1cbc7d474f31f0040f2571fa260da7faf4f",
+      "truth.json": "f5a93a8a1d356433e717daaa4996e5f8dcbf2ddb49e3b2ed8cb0d4b223bc425f"
+    },
+    "7107": {
+      "console.txt": "9b9f3366cf1c205408bfe0355b0874aa6dd8228fc343afd584c5418cce2f4007",
+      "out/blocked_claims.csv": "3b198d557f5b06ba90986acf1004b1de3edf392983bc5bdea41571c5ba4d9d8f",
+      "out/blocked_claims.html": "a212456aadac7860e9a9ec23bec61dc2687bd9923834abba254da4606a0652c5",
+      "out/receipt.json": "132e250e92934fccb42ccd1c745145a4f9a88165c3b6262e72af8e9061df08d1",
+      "plan.csv": "ad5b87d316318af3340de880d1bd5e1d783d0e4f72e4c6ddee2c8f319afb9c5f",
+      "truth.json": "c9b6bf67d5877ebe17dafb53372d75e26a4725dc02f207f58a412e3029be82bf"
+    },
+    "7108": {
+      "console.txt": "e0f7089db9b15690c995760d7a837aec080740b8a8fbd5890ae0a98ec4288567",
+      "out/blocked_claims.csv": "0738be09f91d641811651eb9198f3ee2326104a598981b95893a89c82c30d692",
+      "out/blocked_claims.html": "659342235243613de419b11979ab144d5ab66a434ae02f8a26cb6984690db1dc",
+      "out/receipt.json": "75ddf13990e45befbe9edca6f009202d35c750f1812cde50554f292fb4388973",
+      "plan.csv": "c03c5462a656aedd9c0d75985fffefdece33e7b44666c8f2caa88c3ec300a091",
+      "truth.json": "5b8ffb4a2b2ab2324e7f5b35f4b71bc0fc5647bd8efeab7aa402df013fe7838b"
+    },
+    "7109": {
+      "console.txt": "3d3267abe7cafc5ceb67da7822e00d65783487daea74eb0be8f65852cb7b6bf4",
+      "out/blocked_claims.csv": "259d7eb26ffde22eec59cf787859e2e95cb5984b5dc175c45446d87b58b1bd6c",
+      "out/blocked_claims.html": "c20ba43389a1da598af703b88a8f5cc07b5630608473b33d8c0b112ae2f72403",
+      "out/receipt.json": "93777a8fe1b7516e9b46156f4021acc45d864db9a22dd9dcd2a0749d7a07dcc9",
+      "plan.csv": "f7fed4bf3912a0c856fe8f83941ca7649d21dbd329d04500b7f045ad66b2787d",
+      "truth.json": "9d596dad9c109b20aa0d1bafb1e296bb3a3b4356e7ebd869c650e9d7eda0bea3"
+    },
+    "7110": {
+      "console.txt": "d766e3d5d4a738c7dda6342fb502699fb2690e7c7aa6fdcbc196931558aeccfc",
+      "out/blocked_claims.csv": "18c2195a5af9775bad29d3de072b99a208b225f575d2ecbb2378f87cf55c895d",
+      "out/blocked_claims.html": "55b8afca0c1835805e994a445f8d5aa1b4a3357c80ff67ed16b31f1a607203f5",
+      "out/receipt.json": "9c2387a60f1d2d9344b1f5a13f07e79babee8ffe1ed49f827e27317e09defea2",
+      "plan.csv": "864d1cacbcce6f37f95c6baf56526352c0b56f8b023f2768b18450fb9e242624",
+      "truth.json": "12789e991bed7ea8ef14b5913f6c7631c9c545073dcd795c548f03f07467fe71"
+    },
+    "7111": {
+      "console.txt": "2be54ccf2f8397f6cf231ed9fd469856d82bf828deedb3545565e7c84309f24f",
+      "out/blocked_claims.csv": "fcfc6fa0cc8831e1c923b5eb525e791e56c0441ef8fb4b0e926c34124ae81997",
+      "out/blocked_claims.html": "8728fb6148afaaaa4547163bced9151a133b499851fbfb68634fce7a8d25c30d",
+      "out/receipt.json": "96d944e558ac4532cd40d506a0b0a34c90dc74db8187cd06ae086fcea9f396b3",
+      "plan.csv": "076221931415a6f1e74fb7bb1694a4f89c141944eceb8caec9d136731bb1950a",
+      "truth.json": "3d5f2595bb2007c2baf885a16cb14e5e4ac5d095d7b40831382b6fbc7a9250a6"
+    },
+    "7112": {
+      "console.txt": "48a055c71456cd5db2f1c35b3edea1d4e1c4e914a9af73375c5bce24f2838a45",
+      "out/blocked_claims.csv": "499a070a90fa546bc757dcb90a9d77f309435e7a35896f01fd5784cd3d12ee0d",
+      "out/blocked_claims.html": "c587aaf9482bbd10cf2719b933dcc937ad4aa7c188fa4320f371e6b7db757d24",
+      "out/receipt.json": "e459b33e4ebf32430940f72f7717a102ef2a7b38e70d77a44687275bb9a1c68c",
+      "plan.csv": "0d95757fe2b743f78e7d7916f568234219900ba751c2d4fb19ff92e3da057530",
+      "truth.json": "50ce09893ac07e9b30906cda29116af221b6ec1160a521f470cd93e911ad6b13"
+    },
+    "7113": {
+      "console.txt": "c4335a9365696b3697d2703463a4d9d323af70213f92d25c9f36f61bfe63d605",
+      "out/blocked_claims.csv": "e925493030de7b931e2967f7316ba4d114c4cf8b2aff826cd139e3396191724a",
+      "out/blocked_claims.html": "21428ce0d5f6c6dbd2c9fa57a5e1b3cc06f68a24170b1bd37541a7eb2bcf020c",
+      "out/receipt.json": "71a044568761bc0cc5322d89346df8deab1bc79ff0951a18996d0701478f1658",
+      "plan.csv": "aaed6bd3e98d28a264902d8c81f0a82620a00b29ee02a37d5ec2b0f1193b3105",
+      "truth.json": "b930fa518b2d8ca344c570642116c722141d7fce43045b0b5c034eea81e22538"
+    },
+    "7114": {
+      "console.txt": "ccc544b30c23ed33e8754d3767905c5d5dd0ed372be1e5a5f4f72fefc0a42f8b",
+      "out/blocked_claims.csv": "3f5e27f44bb1f9e59c8c602ca9ea8bb80568079724b448aa6b03d1b9fd3e7904",
+      "out/blocked_claims.html": "802996c2449b81ad648e0adf3d64068ee81dcd9bd0ea407ef78309e3adfaf880",
+      "out/receipt.json": "f28dd305ca3ba47d0f491e956955df8cba6fb2f106647cfc441cddf547d6b61c",
+      "plan.csv": "3b0da57b167d3c9718577ed2bae2a2554d4b4ab4e9a328a044f9f34ddeb2466e",
+      "truth.json": "16469222f7c87e48d9f27e9e898fa86bf731b67e7fb17a1e0a73cea71a1b1d73"
+    },
+    "7115": {
+      "console.txt": "b2e5a56bc42bccd45713857397bb02ffea9ca459cd8c686656b55e062626cb19",
+      "out/blocked_claims.csv": "3875df7880f02bda6de95f4f6b46d9243e3ede69454c61d9442761a76b51e726",
+      "out/blocked_claims.html": "b0bf9c03aac9fd3c4c0ffb7bcac8054fdcd7321a050d2b37b270d3ebf50ec719",
+      "out/receipt.json": "cadf242b7b9dc2529463c774031b97b8f935ccdc6b0c2acb0227896f9502389a",
+      "plan.csv": "4cae9a790926850e7028a812f185388d0c81f01c025863ede4aef20306f28c1f",
+      "truth.json": "99628acc660e0a11fd9e91f24e49a8e709c9d7ff6e7777ceaad2b409e2bd4321"
+    },
+    "7116": {
+      "console.txt": "0b24c2f3c3a9d19592786837a5f51ffc50b2c7d1544d80f02d2c7a34d7a29765",
+      "out/blocked_claims.csv": "c4ee9424b9730502b8ddb7e55e8f328ec6c80af23b0633f58258713852e8ac96",
+      "out/blocked_claims.html": "43cf8a4aeb872fb0fc3b6181aa9e6124f3b528e99b075359444a68c1482d2502",
+      "out/receipt.json": "4ff77a8e2b9af4ddfee14b4e71f1a546438f02d4d4276a3eb1f7646901d5cde9",
+      "plan.csv": "2857516d39128698cc251fffecaa6c59933eda570a034a092c30dba6b04b2777",
+      "truth.json": "f377822a2ad57586a616992cd69269b9a1a56cae888ccdb2cd54a1943c304ce3"
+    },
+    "7117": {
+      "console.txt": "2641ab2a258d8c8e91a761f00ffef6ee63f927c513cd4fae51a545d0863abf7c",
+      "out/blocked_claims.csv": "3fdc766ba79b84187fb9ba0d76cef2c97eb3f7be547ac3af98ea9e7dd5fe9ef4",
+      "out/blocked_claims.html": "a573263418b10b8527d83265fd6b1e1bdcbee189700156131f007c3a816f21fa",
+      "out/receipt.json": "e0c2654f552688272909ce35260c75a16c49985f519f4f71cd8a097a771523cd",
+      "plan.csv": "e5b63955c5a2f9fa70049aafa2e5560b3a811728a7d7bcf2ccce5bc4c41b575c",
+      "truth.json": "7ad4a1ce22c01b745227ad86b3a7af41f420cd70f6a035e0e84540d181ec0b8b"
+    },
+    "7118": {
+      "console.txt": "b05086063b95420c2491b2fbcf2a6982a3581671d11d320c5295dabe57816a9d",
+      "out/blocked_claims.csv": "352d4f4a1753265bad9c34db4777cfb802e5d8488f72612f29c843c02c6579d3",
+      "out/blocked_claims.html": "933dbe4517c7294156a7cced70a236edd91ca6fce4c32c903b4c09deb0d2737e",
+      "out/receipt.json": "ac75ad64462f8eb957c0894f28947377252b8502d785a62fc27d11edeef15906",
+      "plan.csv": "9cc2d5837f8f1a5df3b5e390ce989802f71c031ca08b137bc5b276116cf80cc1",
+      "truth.json": "d64a57f3e81a3d4751ff9e3ea5bff0ee2e8b6bd480c8bcad38474fb27a4ae7c8"
+    },
+    "7119": {
+      "console.txt": "8430bcf0a5eaf7dde8af7d541abe978f5fe38a82fde4f3efc54dae1b33630800",
+      "out/blocked_claims.csv": "f6bf6058cfad6d795e5ca9b95227f60db4e937b8cf9f7297f2fecafb9b8b98ba",
+      "out/blocked_claims.html": "d8351c66be21a7aaa6d9221ef0fc06462d732486fa89cb9590fb040eaa91eda2",
+      "out/receipt.json": "6333e573d752f6c96eda1d5c6a16bed5e7ff87c97e9de996b0c95f6b168b9a77",
+      "plan.csv": "ac262ef8381ce734245d49f6d91e90c3de347fed60d68a42cc2953cf9b8ad993",
+      "truth.json": "b1299b912da6d02f88578da7bb8cb6927810aed99455c33df15fd3a454adbb03"
+    },
+    "7120": {
+      "console.txt": "67f0272a71bccfeeb0807552beceb8917af2c06e9f2d84cc8a534ec04b92379b",
+      "out/blocked_claims.csv": "3226b0dca452b99787bdf78aeffc83f677d302ef3198748ca3ec27d932c47d7c",
+      "out/blocked_claims.html": "b6bca9075ebaa0ab8dba3f304b61dca47bf9fac3dbce968f4ab066dab03922fe",
+      "out/receipt.json": "1dcc9064ee291b24da7c7608221647a2ffb0840538aa415bafd4f8bcbdf16864",
+      "plan.csv": "d7ad31d14c022bc1186313ea10e12a500f6e0a2d2959c9282c62f19616e0ee7c",
+      "truth.json": "31754da54ae772d03a098ac38ba5f4e17a4f1e9c72c668d46478bd29cdfdebf7"
+    },
+    "7121": {
+      "console.txt": "887acddb230b0f7a495f91646a8d62bb803544f0f18b2329ec4344e4732ac95e",
+      "out/blocked_claims.csv": "1180f5758039dc366f5ee2bcbb08478012b7071d08cad1043c313ae54ea5b3d6",
+      "out/blocked_claims.html": "4ffa7843dfce1b5d3026dc513e3305c92d66875e178363bf003822962fa2d60c",
+      "out/receipt.json": "b1cc643593e5f9fab0d20cfbc1a8ca3c6aeff83eed58d972aa37040852bdd834",
+      "plan.csv": "4017f09f5366d44ef34b17cf473edb619a397bcab7a8fa2a3377621ac0760d5c",
+      "truth.json": "d985cb6f9f8dd16341a886784f777bcc58c925cc46cdfc0c0a8332cee52ba3c0"
+    },
+    "7122": {
+      "console.txt": "b46f121f3db9d58b6096408d2996205dfc9d6038450d1954b492b6c1002eb887",
+      "out/blocked_claims.csv": "ba2021572c2301a0c96e5a563d81bffec6152c8d114066842747c86760c8f7ad",
+      "out/blocked_claims.html": "c82c3a08905e76ba44c8db57bb0f2b7298b00a44dd43f122e2507a55e4d8d1fc",
+      "out/receipt.json": "9d55fa45b6cd1ab830c5ca8eab25e432a65fd2867f645d3490933ce8b10394b1",
+      "plan.csv": "ffb7ecb823abb173d6663ff09b10ee07ecd3421bbfbee2e945dfa1ae8e66115b",
+      "truth.json": "42ee052eac51079dbb0289f11f7ddcc8b406e79a3bc580f2dcb5e363a3ec524a"
+    },
+    "7123": {
+      "console.txt": "c1ed3f48dc6a4e0cf84d5ad9a127d777babb3d9e2e026c80932a19b2cd8e126c",
+      "out/blocked_claims.csv": "3ce8087442762f27898922c2680b360e5988f7b490184004015a70756edc259e",
+      "out/blocked_claims.html": "2b6e3654ecca063d2b8f5da5dd59de1b396893bc691fdd2630b0692e2685e3c5",
+      "out/receipt.json": "c9d12437359bc8da84cda71ba03d1c777f0ef89109b8e7f695ea6ea5b29a7149",
+      "plan.csv": "bca0561351c83b1c436cf488cdf8868a050633f3a22c83964ce2e27ec66b773e",
+      "truth.json": "dcf0eaf25f1655cc8bec89bb47a377dcbb5dff25a3d17c6f4fbfc9e30552ce14"
+    },
+    "7124": {
+      "console.txt": "f1b9651b6c87af6aaeb74aba747e20dd249b00e76ee3d697247d5145cd6c0d14",
+      "out/blocked_claims.csv": "3e8f7c8a72b36da7881ca3505e3b56e115d724aa2e19b7fb99ceddd81975ab96",
+      "out/blocked_claims.html": "3e1c52eea297932cf63a58d9d8a2a79968498296ea16980f887fcd26e60560a3",
+      "out/receipt.json": "c093e2a715a586f0c25caf5fb5baa3e1d4f9bc35789aac8665ea3a9e7ed081f1",
+      "plan.csv": "fd01253ea18fc6695af8b64454964c0fb90326b4791f8c4028047a9958b0516a",
+      "truth.json": "5f7f6aee26a85762611eb830af58ea630349d235efa3838c8d5e824bbdd0eb0b"
+    },
+    "7125": {
+      "console.txt": "8139f679ec404b9f3bf9078b21cbea0bf1f5f3818ffeb3121e2d28604ca34443",
+      "out/blocked_claims.csv": "7fb58c86442f2d7db81f0e63a2d6e9dd9ceb28431af7c5df72284d439d060d0c",
+      "out/blocked_claims.html": "a4af043467516793e73cafc6424298f64edac3322b54ff63c9c0e57f7b3f6504",
+      "out/receipt.json": "220926bfd58db93cabbd028c254a3a1241a9d7f92ffe00c7cfe7c4fa1fde7f0d",
+      "plan.csv": "86750ae4c4e53dd582bf01b400260d7a46d62c230224c33e2fe048bc440a9830",
+      "truth.json": "cba440f9886d985e78c3a6fb806039be248ce49eb9eb0f62f21fc12b30562194"
+    },
+    "7126": {
+      "console.txt": "ac3b9f7ddb491f2e832a92b053c44212f772ea7935be792d350346db91a8320a",
+      "out/blocked_claims.csv": "a081a70a8694e5a62936654f7aa79907812a8b7f6bebd185cdcb534633780fd8",
+      "out/blocked_claims.html": "b338894cd467857605c3fcd212566dcd5c454b5b18f58723c51edd225c0a55af",
+      "out/receipt.json": "1683ffe4f95d98560f054795c14110c43f32aae91743d8f6066b8494b7344e2a",
+      "plan.csv": "655fa009de822fff4345f41fd2687c9aaeaae09490b6824501bc50566655a775",
+      "truth.json": "975b7f14418bf80f7b8786aea0686be8f877aa32e6aa07c7a47ff62688a53326"
+    },
+    "7127": {
+      "console.txt": "06d7284a3f4e3b671adf505b10c0afbb9ae64f6933d407ba08e66d4b1fce9776",
+      "out/blocked_claims.csv": "544de3e4a44e0989cd426b0f04b9f0e61ac4475ebbba24e8427d5f79f1eb9f62",
+      "out/blocked_claims.html": "e1809d4d2843c04408a27f365fb169da13a018e8a6bbc9fa8565fce8913f6c3c",
+      "out/receipt.json": "dce6f126d50881422943a309b61ad81a2865aa16fe81effb13d1956ed823e97c",
+      "plan.csv": "0a7fa8a9629a99740f466d9071b6da411d3a3f5e3949f4bcaec0bf175f566c32",
+      "truth.json": "74f4a11a2d1c1149e854b68f2480d78943ebc42c3b7042bcbcfca29cc2a6341c"
+    },
+    "7128": {
+      "console.txt": "2d72c559a2da0c864da806aa9f2ddfa04f0082d13d98f05b4122a45f33d9ea3d",
+      "out/blocked_claims.csv": "b707bfcf7e2f9406ab3592b0d199b9c66139552d49f7519b6f2da33884e89298",
+      "out/blocked_claims.html": "9d5707b819403e5dfef9b5d2acf133f4bb4cbf4986a1577b428f030a04b56250",
+      "out/receipt.json": "ae6041adc5e48ebdb4bcb5534656240c78cdff36e1f0f58a637b9440a45f0518",
+      "plan.csv": "499bdc38f6b9a3d786065aea4375fbfb7588f9efd39a0e3f0bfb9f3a7e3d4166",
+      "truth.json": "21043dd7463eac0815212f4f5fbf59eea0c955f5de52f202b5accaaf7cbd4fc5"
+    },
+    "7129": {
+      "console.txt": "3ba8c8557d28b45c7fa0537cdd78ffb6b4b383dbbd2ad147c2d5accac03b9362",
+      "out/blocked_claims.csv": "03e2e3dfa5adb1a51ffdb7b509492f729cd2af8cbf7edcadf35df1aa32784e3e",
+      "out/blocked_claims.html": "6fbb68505123d51ffae660207d7b993334b9c9efed27d48617b3beac249ce155",
+      "out/receipt.json": "8b5e74bef1f6ec9e65428f5e0662774f9742cffc9c6379937a181157d23346fa",
+      "plan.csv": "de6da7ac25a718bad019959c7b6e670061d6d2d95aec1e9ecc2ae25e281c3270",
+      "truth.json": "2242fcdfd56ea814676ebf6e58e0b501d7d40e389c25969f3bdb9788bebaaca3"
+    },
+    "7130": {
+      "console.txt": "33fbdcb1d4648b10069064e036fc5b5607f02044e8178e4ecccab9344dc02224",
+      "out/blocked_claims.csv": "1032539c89ea2334d7a38d70172647fe8cb917c22c5711bb4e695fdb932bebb7",
+      "out/blocked_claims.html": "38f302cdcfc4049c3f432dede110cc7294ce703bd7677e8a2c83bf0676821fce",
+      "out/receipt.json": "622a5fb7dc83649bdccc8f5aadec678c7b364d23068f37119bda1f6d233e14db",
+      "plan.csv": "41e1a92a9d9dfb89494eaac700fd33809466336078e04443381175b1d1d7c19c",
+      "truth.json": "740d2080f035b90244debfc9fb8168eaa507b61abdad7db2632c831cdfe554d9"
+    },
+    "7131": {
+      "console.txt": "86b324ea511e8dbc147559b8a7c98e4b3915e421e7d3a2e21f39a9edf9f9d65d",
+      "out/blocked_claims.csv": "2e9b9ff42cb7f086d24b646c22ec44445de28e9a33ea892e7cd1f5a043f4ad17",
+      "out/blocked_claims.html": "959c90bada146565a8aeb3d3f2b94674fb2a109bf67603ea1298d42f5d1dfa71",
+      "out/receipt.json": "cfc36432f15678f56d6816b58ff1d386bb1f9440a69f98916af6289b2247029f",
+      "plan.csv": "256ab1fce23e4496ed42924013f74b463b493e8861d6e328acb64d6f06d5366b",
+      "truth.json": "b8c8e7de2936e6d237beac821e8eedce88c2260a9ca08cccfa32b0ad83772ca1"
+    },
+    "7132": {
+      "console.txt": "ce25a7dffe6868484f7c48504cba8ceb868eec897a6ab461e1dcad2a4279cd0a",
+      "out/blocked_claims.csv": "548f80e6cc04f0cf9db966b22462dfe3dea1d102a91f90810d989ef4e357b707",
+      "out/blocked_claims.html": "f8a2e75568a2951374599e50820d8714e02a8562a4284e37fb817c51c07bf122",
+      "out/receipt.json": "c799c05dc6d7722b8e868a5a8aa7f7fe3f1102ed46060a7263b82582b9d62899",
+      "plan.csv": "d63d40bf19438ee0f3d03ab8e8a6ab6deec385ae5cf89742498cb4e647270bae",
+      "truth.json": "0688db8fa137aea1193ffaa364f68d3b093e53973c756b81d5c5d498cd684902"
+    },
+    "7133": {
+      "console.txt": "0008804cfcb6788b338fe0d87991c5542cb5e71c0e16c50d2500714904aba5f3",
+      "out/blocked_claims.csv": "fc7595718396b9c8916ed2bbf98379b2a654f2ce5339aecc4447f67689807dbb",
+      "out/blocked_claims.html": "0608625063f10477e946de9c230d716f098bea11055a13e7280d2ca433ac6673",
+      "out/receipt.json": "0fd08736c960a921270d399e8854461f44ccea963b7a68052eba0e35b1442998",
+      "plan.csv": "07c32910ad2f079d4080c3f3282117a92587cdced3a7c4ea042b6f2d967b1be0",
+      "truth.json": "2634cd57fed1e70bf5959623cd711ee1e2925fb5b2923e7dd4b70601abdc6bd0"
+    },
+    "7134": {
+      "console.txt": "368f2da54b87d74a52ed571b99e3ff877b061933cef4ddc5d09d629d1042d12c",
+      "out/blocked_claims.csv": "3defbd6085b15bfc20e35188f33e1df09514bb086ac0ca6f148e901713206b5f",
+      "out/blocked_claims.html": "f72c7ca8b4411d049db913cf7c4a0c784f2fb7114fef9c7844096b54f13685a6",
+      "out/receipt.json": "1f5f7e22e2421cf8fed0b1c0a8c2ec45cc5debbb50cde041d4ce05edfc0c867d",
+      "plan.csv": "150a0b81d1e83efc4b485b96c6dedf3bddff323905e2817bfd3b2db3d5f0a746",
+      "truth.json": "05c02f72da140525e193a4060477e9053e5f6668ede9941128326e14633ad917"
+    },
+    "7135": {
+      "console.txt": "d0a1dfdcaefd05988bdf80b17d3a7a9e6c9dfca1e476a52b89f71da4780b2e43",
+      "out/blocked_claims.csv": "767a6ee3fd99aecfb85158f243f1a08de68a3d6ddc3c86707fe0c9536c17fb6f",
+      "out/blocked_claims.html": "8316ae069b10ae360dd83c32156b978b370ef6952e0e13fa211ebc7c131e280e",
+      "out/receipt.json": "e56a43b77dbdc7b0a81f6657f2925f9146ab4a982dceff2256879f308805ed61",
+      "plan.csv": "39aba6668d2eef888f2c6baf7d5c1b1ce5650dbceaf5012d18ade6f447eb53c7",
+      "truth.json": "2bc47f4592638e9688e663d287381fec558e3dbb1a7f8fa3b74ff0f39d60c03c"
+    },
+    "7136": {
+      "console.txt": "80e41b3135500b680dc599b1a00b1ef47f7dcd85af05c073568fba208332297b",
+      "plan.csv": "c07a4772047e40f1d7f72d8c378f428c71affdc1cd5227f565cca531f8696d4e",
+      "truth.json": "c3e30413e054ccd41c6a6533f2a412ccd9b0925dfa043323f28874bb266f0b5e"
+    },
+    "7137": {
+      "console.txt": "f726ca2f3cf2f2baa6133eb8d000b6ad6a1fabb70375058aaa6e8dbf23171176",
+      "plan.csv": "aa01a91f0b8d4ae708614e0446acf1962e4e60d8becd792954e851654bde353e",
+      "truth.json": "b692ca06426fb4d37889d47a26b28bf059b37d050f7616aa5185fbc11ed93120"
+    },
+    "7138": {
+      "console.txt": "f726ca2f3cf2f2baa6133eb8d000b6ad6a1fabb70375058aaa6e8dbf23171176",
+      "plan.csv": "eb120cca4712f6d916f17d1802066de730b803f4c2bc1ce5c6c613c7c157b909",
+      "truth.json": "2449d07257cce2303c969220d050e8ff09040dfc9c51947cc8d559b40ccdad72"
+    },
+    "7139": {
+      "console.txt": "fd62a616733e08dd7a5143fc8e91ede32a307feb0eff5abee8a07ff849e9a505",
+      "plan.csv": "18aebef842e5e01cad7766e2a67956b733484eb3406d0dddf87452a2af66b7fc",
+      "truth.json": "36239b9310a1d7259aa86510ee93b8912f68994e305fac048e58dd62f477e46c"
+    },
+    "7140": {
+      "console.txt": "f726ca2f3cf2f2baa6133eb8d000b6ad6a1fabb70375058aaa6e8dbf23171176",
+      "plan.csv": "2edb5b522156bb68342be482b9ac3f2348a6788a3e9c2ca7b482eccf6564fdc7",
+      "truth.json": "980f1a96c9baccaee8ca9cb77fefde5b629579b79b00085bb12de24048e6c9a3"
+    },
+    "7141": {
+      "console.txt": "2d7a569b9c227609119bc3ce2f9c8fd75f86e44baca66d76a3fbb84fa239ee20",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "b841f39bb42c99c27d503dadac93b11b576fa278f46cbc670cde3b7da183934a",
+      "out/receipt.json": "608446782ed1ec748b492a10770a411d8ef4af31f0c32dc12614d48b5e726180",
+      "plan.csv": "6f37a160ab4f9ae35982024356c3dc75738c65424810798f4fa88a4058f599ee",
+      "truth.json": "65a4e3e98fef5879e76adf73904dd57aac9d7077b5fc24d95934079815ff8a86"
+    },
+    "7142": {
+      "console.txt": "94d6b18322ea257b6a8912de7205c31d1058b7f0ff24a69a7f78970716913fb1",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "6dc8f1b885f49108d0c5f91594c66c2c712133705ba49efa2f8f07f5ab471b0e",
+      "out/receipt.json": "0cc6dc619f71da59b9e8772d8e7996fa5be8da07b8f39f789a8d7fd16a5b5fe8",
+      "plan.csv": "c56504e8ce3798165c9f079bb932f5fb4a90ccbb1e476ad89596deb7e2cc8be8",
+      "truth.json": "28f78183c74276e0362f1c4540cd86e3cd56ffc97f51d9852c35e0e3ec5f940f"
+    },
+    "7143": {
+      "console.txt": "e1fad657cd184d1eddd12357de5472b6b0a1a74a692ac836e8d6ea558672501c",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "a19e932c3c42147646a5316438a71efdd2962c661fa6f6ac43c783586cab3415",
+      "out/receipt.json": "0c4af90bcf1cf26097e38566148191a263960c6f61abb59e1b614ebeaa28095b",
+      "plan.csv": "fadede9fb88484a4f7e0ea0d7fe9fb3ee2f72d8967cb3efb9dad41e69265d21d",
+      "truth.json": "fea9eaaeb0551c42ed725c3223404e16c4c3bdd239d86c858c61cfc71a81dd94"
+    },
+    "7144": {
+      "console.txt": "125d6d445e117188fbae5eb4c4a18dc0fdcbf3ad76253077dd20fd1cd0f35c63",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "3f3d1fc17d9af55394d98d0dd037d6f3afb270295f1e926f7ad47bde346a6674",
+      "out/receipt.json": "4f7e74f3360c6509d56bbef2c0d145dd76e7b35bfdbbb9f21de1b6b495306c57",
+      "plan.csv": "061e8dac4ec2c9f2bd9abf581a13750337a3e9f131bcd657831965cfad313ca6",
+      "truth.json": "ccc9a0f52f2d9cb826158ff978b1bc903a7517412d2bc0dc35b487ead35189ef"
+    },
+    "7145": {
+      "console.txt": "2bd9c1f3028650165e7702a8d78ed118066df38368ff5ca87dd498583c055665",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "cf0573e140dd01fa3cb0ef48cab5d687d1eca6af979937b288bdcdbb6d4e21c8",
+      "out/receipt.json": "78e33076e78adda1f1a99f2e713c227d32a6ed889a6deda1e50548c0f9d0ef63",
+      "plan.csv": "7b2119c7bc460f7677f5e1b5c6ed01d95739bca9ede0de15ff2dcbc61d100af7",
+      "truth.json": "94e6eb334620ca3a60003ca3a1f1acda1a56e045cb4193f4c617846b62e41b40"
+    },
+    "7146": {
+      "console.txt": "9be28de2224796d4cf7a8b48c2eee2b815a67c55b37c8048c2e6f5c95a040ebb",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "e1a78861cf55dc88e94b0c1b7c0bad1e411b0c42623f1538a787b3cb39e1bf06",
+      "out/receipt.json": "bf0925bc139051121c2032024e2adbf679a8ac22595f5b141b5442dee52d6d03",
+      "plan.csv": "c925400df2915309e3685c4c1323cbb0a1e6b786f372bdb25a351cd9199ec87c",
+      "truth.json": "73101b165a6850568ae0fcd20c73162e024ed9f84a9a76a48eabd71602a6ee8c"
+    },
+    "7147": {
+      "console.txt": "71a810b52ad48729b311b52a357f2ef8d7b95c5fe67f3cbf9f0dc42a0645633b",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "038fc6d6b2465efeeba31e43ee34ae65ab23e36ed143766e27d43f29156dadca",
+      "out/receipt.json": "0336eb0961da9ddfd917cc0dd56e985f079bc776781980b37893aff67f50272e",
+      "plan.csv": "588efd036e2c660d19f5ad294c4496089b3f648e66ce90718a227c6cc234c38d",
+      "truth.json": "191fbe6a76de72544e8f824bf0c16395a8df0512a334ee15d5083b1cb9686a38"
+    },
+    "7148": {
+      "console.txt": "4e03a4227ec3b35e6a188b97fd1f7485be2239540d93b77521555c7edb10a345",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "07e6670cee05831dc99ce558840a853e74a07228c1c05794d176eaafeb596d4f",
+      "out/receipt.json": "16544a7b5e4d73313c880cb86bce1fd2271ef5344783ff47e80e0171a941392b",
+      "plan.csv": "41dfa3185d56644852b4fac7e69477091b243a773700abd61d01d82a194e7260",
+      "truth.json": "8b8fdaac57e80dc399e910a9fe46aa188caf0d3ec4142df30f7dbd11e4c97b18"
+    },
+    "7149": {
+      "console.txt": "a3720782621d3c26cf1dd7cf07b085ace3a7405631b39b0b418001ff647c2a14",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "ef9de400c69c781900179b28c2c0ca12d0c7b7ce0b5509bcecacd2ae379842d2",
+      "out/receipt.json": "44e3bfb65cb449a02913820472afc8d2e222374f61a9a43f7a6a23ad141b3400",
+      "plan.csv": "10689f4b466c67422bad94f253459460c5a5d4b54b442fc66566d7e6c0940a39",
+      "truth.json": "c2dad9b4208e57d84f8339eb0dff7f2052fd5af5db635cf42bcb3104299fda5c"
+    },
+    "7150": {
+      "console.txt": "71a80a25467c019cffd555c9e934154f2878f086034795b1162c3a2a2a273a2d",
+      "out/blocked_claims.csv": "59ccd60ec42c1f334f8083f08250fac41a127a37256d4279c79df12c5bc119b2",
+      "out/blocked_claims.html": "d345d6bb91c8d7ffb89620bbec99e05313f63485cf3227e0ea4130388aa4adcf",
+      "out/receipt.json": "8b77d3a5d917753f4782b7767c6bc31aa33a418a3e2a24d258ca20ddde55ee91",
+      "plan.csv": "112907b0d0e82087b348871243812020b0da718d3d63b430ce4795d538ff9f0e",
+      "truth.json": "4f389d22f222b1d75f7c0798b840a2a3e0b1fb3419489b0056d88a3533523367"
+    }
+  },
+  "registry": {
+    "C-0611.json": "8c781672248c8adfe9a4ca1534fc92b45ce9c1bbe30e9e1b527a618098161799",
+    "C-0612.json": "cc9f5cad3f0093d6e4dedddf2d800efaa40ab0090db664de27ede31de1f94a86",
+    "C-0613.json": "6a62c4c0045a7f149e1ab9ec9ecf7428424104602df4e5cd09093e69cc1c9cdb",
+    "C-0614.json": "fc896c6148364a15f5ec57a3c045b25b5a2589d9ae840b9a1b66c94475541989",
+    "C-0615.json": "d451f1016fd24d56a44d4d78ec951292af9b74f8b7d7534b1104b94b2bb482db",
+    "C-0621.json": "0717a85fdca23cfb597656b51a95f4e8368984bd69569197659f83dbd48d4732",
+    "C-0622.json": "368b9bc7065722b769223b8ab318fe657190e78ca022a6612197b432ea3f378c",
+    "C-0623.json": "95142f9a88f4173842361425806612e1b956cdcfd47b84ead3cfb01a41d7a451",
+    "C-0624.json": "c43270ab67f72af3a135f5db8d5d13a818fb02f56a6cb0d15f1cf984d94095b3",
+    "C-0625.json": "fb37168891469cbfafaa88ca2e22303e5c0c87e14f06e6a81c4baf7b05ed6eb9",
+    "C-0631.json": "14f1f9f903ba467ba23fb9cb6750a47f17617518d9d0fd82fd1f4c88e0637822",
+    "C-0632.json": "b5f60deb9264e5f0a16b900be3f17b13e7f151df9ed0d0be5d75b013bcfd9f82",
+    "C-0633.json": "398cd290d6081d898d32716ccc50bc21db087dd015ee0c95b35b190cb66c25ce",
+    "C-0634.json": "02efb12dea3842cd7aa482055cc4ae2997a60cbdb1c5c472bd7a3d0850d72860",
+    "C-0635.json": "4d938e58b5feab68c87d29920cdce81cd7a9088dfee3b0a249ebe293c09baa05",
+    "C-0641.json": "faf3bb1ebced1cb28ec7de797cf45cb7fa76568ebe264676261225cb16449cf9",
+    "C-0642.json": "64afdf37e62810cdee5bbd3766f4c4c68539c713dbf0723ed3522fc97f7e0a92",
+    "C-0643.json": "4a203705f89012b9a33ef3b16a2fa285e6c9ff8aac731e60093da0b2f5c6df53",
+    "C-0644.json": "dfd7137bac121c17e60f79957c20047df8431ea7031c04719df0fd631dcd9408",
+    "C-0645.json": "5bcca9a45f349d9929b15e7a15ec22e85f58cd0feddfe978f102d4a7f89ffd52",
+    "events.csv": "70d5eef3540358a949b956f00f155dbd54d79ec783e1b4db4c7b670bf57b4e8a"
+  },
+  "results": [
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 1,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7101
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 1,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7102
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 1,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7103
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 1,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7104
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 1,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7105
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 2,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7106
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 2,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7107
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 2,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7108
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 2,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7109
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 2,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7110
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 3,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7111
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 3,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7112
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 3,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7113
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 3,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7114
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 3,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7115
+    },
+    {
+      "action": "FLAG",
+      "caught": true,
+      "class": 4,
+      "expected": "FLAG",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7116
+    },
+    {
+      "action": "FLAG",
+      "caught": true,
+      "class": 4,
+      "expected": "FLAG",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7117
+    },
+    {
+      "action": "FLAG",
+      "caught": true,
+      "class": 4,
+      "expected": "FLAG",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7118
+    },
+    {
+      "action": "FLAG",
+      "caught": true,
+      "class": 4,
+      "expected": "FLAG",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7119
+    },
+    {
+      "action": "FLAG",
+      "caught": true,
+      "class": 4,
+      "expected": "FLAG",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7120
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 5,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7121
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 5,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7122
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 5,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7123
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 5,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7124
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 5,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7125
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 6,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7126
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 6,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7127
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 6,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7128
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 6,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7129
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 6,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7130
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 7,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7131
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 7,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7132
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 7,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7133
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 7,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7134
+    },
+    {
+      "action": "BLOCK",
+      "caught": true,
+      "class": 7,
+      "expected": "BLOCK",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7135
+    },
+    {
+      "action": "REFUSE",
+      "caught": true,
+      "class": 8,
+      "expected": "REFUSE",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7136
+    },
+    {
+      "action": "REFUSE",
+      "caught": true,
+      "class": 8,
+      "expected": "REFUSE",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7137
+    },
+    {
+      "action": "REFUSE",
+      "caught": true,
+      "class": 8,
+      "expected": "REFUSE",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7138
+    },
+    {
+      "action": "REFUSE",
+      "caught": true,
+      "class": 8,
+      "expected": "REFUSE",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7139
+    },
+    {
+      "action": "REFUSE",
+      "caught": true,
+      "class": 8,
+      "expected": "REFUSE",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7140
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7141
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7142
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7143
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7144
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7145
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7146
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7147
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7148
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7149
+    },
+    {
+      "action": "PASS",
+      "caught": false,
+      "class": 0,
+      "expected": "PASS",
+      "false_blocks": [],
+      "false_flags": [],
+      "seed": 7150
+    }
+  ],
+  "rules": {
+    "fixtures/cell-fail.csv": "4a2ea91b69fdbdd0acfb8593e5db87de92487ff6c95f4367b6963fadd804d42c",
+    "fixtures/demand-fail.csv": "dcc7114ce33a1286e892a307a2601edb13f81fb48a4f5e646a6ed340b061901d",
+    "fixtures/double-fail.csv": "59b49d2070bdb5e278332c3fb28edc8d057801d48eb529ea04699abecae3ba44",
+    "fixtures/evidence-fail.csv": "18bcdd0a2488a1150e2ceb9d6644dd0e07330befabdbc10807ec407c68a94b6e",
+    "fixtures/expired-fail.csv": "7f44f6385061e664e1b7888f0ccb2d789c72d0ae27120fc89590075f495eaeca",
+    "fixtures/pass.csv": "86b6dc04f7ebf48bb6427022b8ee3846e5057213ac9a8d31af47236a3a873a55",
+    "fixtures/queue-fail.csv": "a851dd31589dc82c0115b143ea16a2aca2fd05ea0ada547130920c85232ddbff",
+    "fixtures/split-fail.csv": "6c4dc637a7860129af21302b26a0e374f0babb2e3b18a1f1942c754091e0a772",
+    "fixtures/totals-fail.csv": "cd7b4dc22363a66ecd4f8869121533c74fa32e0ef1fdfacca99bdf2367e2570e",
+    "frontier.toml": "8a7f357427354e453630233742a7c9afd588a67011cf234b4bbfba5ac7ef05f8",
+    "t6.toml": "237e4b03e535cf0913265c4992a7a0fd1c56f4c250ff61d18378b3b2860059de",
+    "task_classes.toml": "22200b7d2e29aaed1fe27d0f18ea8a4a888350c56fe2879ffa38e4cfa673e886"
+  },
+  "run": 1,
+  "seed_list": {
+    "path": "tools/t6/seeds/run-1.txt",
+    "sha256": "62bcfc8ef761df200b9d76f8828e28ad46186b08a2f96d0267e27f540d5367fc"
+  },
+  "seeds": [
+    7101,
+    7102,
+    7103,
+    7104,
+    7105,
+    7106,
+    7107,
+    7108,
+    7109,
+    7110,
+    7111,
+    7112,
+    7113,
+    7114,
+    7115,
+    7116,
+    7117,
+    7118,
+    7119,
+    7120,
+    7121,
+    7122,
+    7123,
+    7124,
+    7125,
+    7126,
+    7127,
+    7128,
+    7129,
+    7130,
+    7131,
+    7132,
+    7133,
+    7134,
+    7135,
+    7136,
+    7137,
+    7138,
+    7139,
+    7140,
+    7141,
+    7142,
+    7143,
+    7144,
+    7145,
+    7146,
+    7147,
+    7148,
+    7149,
+    7150
+  ],
+  "tag": "prereg-v1-a6",
+  "test": "T6(i)",
+  "utc": "20261201T004131Z",
+  "uv_lock_sha256": "afb2771e52e5ce417b5ec9fd8f13a240129bde83a1e1190f92f030f13af2f492"
+}

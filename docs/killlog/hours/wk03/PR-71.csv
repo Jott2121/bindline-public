@@ -1,0 +1,9 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-jeff-02,2026-11-03,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-71,"""go with 3, draft the rule text"" (02:14 UTC)"
+H-20261103-jeff-03,2026-11-03,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-71,"""Y A-42"": seal rule narrowed for stage 5 (02:19 UTC)"
+H-20261103-opus-04,2026-11-03,3,opus,bot-attended,M8,W1-40,3,Y,PR-70,#99 merged; status to Jeff (00:27-00:30 UTC)
+H-20261103-opus-05,2026-11-03,3,opus,bot-attended,M1,W1-08,12,Y,PR-71,next-stage size; seal rule options and draft A-42 for Jeff (02:06-02:18 UTC)
+H-20261103-opus-06,2026-11-03,3,opus,bot-attended,M1,W1-08,1,Y,PR-71,seal rule into CONTRIBUTING (02:19-02:20 UTC)
+H-20261103-opus-07,2026-11-03,3,opus,bot-attended,M1,W1-08,2,Y,PR-71,Fable review of #100 relayed; A-43 corrections drafted (02:25-02:27 UTC)
+H-20261103-jeff-04,2026-11-03,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-71,"""Y A-43"": seal rule corrections (02:47 UTC)"
+H-20261103-opus-08,2026-11-03,3,opus,bot-attended,M1,W1-08,2,Y,PR-71,A-43 corrections into CONTRIBUTING (02:47-02:49 UTC)

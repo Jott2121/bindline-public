@@ -1,0 +1,6 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261106-jeff-06,2026-11-06,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-83,"""merge 111 when Fable signs off"" (17:06 UTC)"
+H-20261106-opus-06,2026-11-06,3,opus,bot-attended,M8,W1-40,3,Y,PR-83,#111 merged on Fable sign-off; #110 review posted (17:09-17:12 UTC)
+H-20261106-jeff-07,2026-11-06,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-83,"""Y A-47"": amendment A-0004 merge (17:44 UTC)"
+H-20261106-opus-07,2026-11-06,3,opus,bot-attended,M7,W1-40,4,Y,PR-83,#110 merged as 71e24cb; prereg-v1-a4 tag commands for Jeff (17:44-17:48 UTC)
+H-20261106-opus-08,2026-11-06,3,opus,bot-attended,M7,W1-40,2,Y,PR-83,prereg-v1-a4 verified; tag record and Fable review file (18:47-18:49 UTC)

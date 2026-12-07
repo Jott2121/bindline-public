@@ -1,0 +1,11 @@
+# House-banned words (ROADMAP §2 rule 7; ADR-0012). This is the only tracked file that spells
+# them out. tools/vocab_lint.py fails on each of them, case-insensitive and whole-word (plurals
+# included), in every other tracked file's path and text and, in CI, in the PR title and
+# description. `use` is the house replacement where there is one.
+words:
+  - word: Jevons
+    use: demand rebound
+  - word: shadow price
+    use: re-solve marginal value
+  - word: lineage
+  - word: graph

@@ -1,0 +1,6 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-03,2026-10-29,2,opus,bot-attended,M7,W1-40,2,Y,PR-31,opened #52 as draft; launched Fable on fe8e3a4 (22:22-22:24 UTC)
+H-20261029-fable-01,2026-10-29,2,fable,unattended-agent,M7,W1-40,9,N,PR-31,refute-first review of #52 at fe8e3a4: sign-off and 5 minors (22:24-22:33 UTC)
+H-20261029-opus-05,2026-10-29,2,opus,bot-attended,M7,W1-40,3,Y,PR-31b,Fable minors on #52; n-notes; opened #54 and launched Fable (22:34-22:37 UTC)
+H-20261029-opus-09,2026-10-29,2,opus,bot-attended,M7,W1-40,2,Y,PR-31b,Fable p-1 to p-3 on #54; re-measured wk02 hour windows (22:43-22:45 UTC)
+H-20261029-opus-16,2026-10-29,2,opus,bot-attended,M7,W1-40,2,Y,PR-31b,Fable m-1 on #53: probe-list sentence; split with opus-15 (23:03-23:05 UTC)

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="312" viewBox="0 0 680 312" role="img" aria-labelledby="t d">
+<title id="t">T1: the capacity model's error minus the additive baseline's</title>
+<desc id="d">y1: +0.33 [-0.05, +1.02]; y2: +12.2 [+1.16, +28.2]</desc>
+<style>
+.bg{fill:#ffffff}.ink{fill:#1d1d1f}.muted{fill:#5f6368}.zero{stroke:#9aa0a6}
+.ci{stroke:#3c4043}.dot{fill:#3c4043;stroke:#ffffff}
+@media (prefers-color-scheme: dark){.bg{fill:#1f1f1f}.ink{fill:#e8eaed}.muted{fill:#b4b8bd}
+.zero{stroke:#80868b}.ci{stroke:#dadce0}.dot{fill:#dadce0;stroke:#1f1f1f}}
+text{font:13px system-ui,-apple-system,Segoe UI,sans-serif}.h{font-weight:600;font-size:15px}
+</style>
+<rect class="bg" width="680" height="312" rx="8"/>
+<text class="ink h" x="24" y="28">T1: the capacity model against the additive baseline</text>
+<text class="muted" x="24" y="48">Mean absolute error, capacity model minus additive baseline, on 103 holdout repositories.</text>
+<text class="muted" x="24" y="66">Dot: the difference; line: its 95% interval. Above 0, the capacity model is worse.</text>
+<text class="ink" x="24" y="100">y1: PRs merged per month (PRs)</text>
+<text class="muted" x="380.0" y="112" text-anchor="middle">0</text>
+<line class="zero" x1="380.0" x2="380.0" y1="116" y2="136" stroke-width="1"/>
+<line class="ci" x1="371.01" x2="559.13" y1="126" y2="126" stroke-width="2" stroke-linecap="round"/>
+<circle class="dot" cx="438.12" cy="126" r="5" stroke-width="2"/>
+<text class="muted" x="371.01" y="152" text-anchor="middle">-0.05</text>
+<text class="muted" x="559.13" y="152" text-anchor="middle">+1.02</text>
+<text class="ink" x="598" y="130">+0.33</text>
+<text class="ink" x="24" y="196">y2: median hours to merge (h)</text>
+<text class="muted" x="380.0" y="208" text-anchor="middle">0</text>
+<line class="zero" x1="380.0" x2="380.0" y1="212" y2="232" stroke-width="1"/>
+<line class="ci" x1="387.35" x2="559.13" y1="222" y2="222" stroke-width="2" stroke-linecap="round"/>
+<circle class="dot" cx="457.45" cy="222" r="5" stroke-width="2"/>
+<text class="muted" x="387.35" y="248" text-anchor="middle">+1.16</text>
+<text class="muted" x="559.13" y="248" text-anchor="middle">+28.2</text>
+<text class="ink" x="598" y="226">+12.2</text>
+<text class="muted" x="24" y="298">Source: data-manifests/t1/receipt/t1-receipt.json (primary view). T1 fails (K3, ADR-0026).</text>
+</svg>

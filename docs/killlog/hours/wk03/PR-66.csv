@@ -1,0 +1,6 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261101-jeff-03,2026-11-01,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-66,go ahead with step 5b; Elon's #50 minutes relayed (about 05:31 UTC)
+H-20261101-jeff-04,2026-11-01,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-66,"""1. go smoke 2. no"" (about 05:37 UTC)"
+H-20261101-jeff-05,2026-11-01,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-66,merge #91 then pause for the school week (about 05:42 UTC)
+H-20261102-jeff-01,2026-11-02,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-66,restart: formal stage-4 smoke; CLI checks wait for A-0004 (about 22:27 UTC)
+H-20261102-opus-01,2026-11-02,3,opus,bot-attended,M7,W1-40,21,Y,PR-66,thinking check pass; llama.cpp rebuilt for new CPU; two sizes no (22:28-22:49Z)

@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261107-jeff-02,2026-11-07,3,jeff,jeff-approval,M6,W1-40,1,Y,PR-86,"""Y A-49"": ADR-0022 K4 (17:20 UTC)"
+H-20261107-opus-03,2026-11-07,3,opus,bot-attended,M6,W1-40,1,Y,PR-86,#114 merged on Y A-49; next steps put to Jeff (17:20-17:21 UTC)

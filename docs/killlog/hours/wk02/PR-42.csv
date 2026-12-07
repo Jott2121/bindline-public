@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-jeff-02,2026-10-31,2,jeff,jeff-approval,M3,W1-40,15,Y,PR-42,hands-on: Mac part 1 (ten steps ok); manifests pushed (18:47-19:02 UTC)
+H-20261031-opus-07,2026-10-31,2,opus,bot-attended,M3,W1-40,2,Y,PR-42,ADR-0017 drafted with part 1 hashes and n (18:58-19:00 UTC)
+H-20261031-opus-08,2026-10-31,2,opus,bot-attended,M3,W1-40,2,Y,PR-42,manifests match sha256.txt and merged; ADR-0017 filled (19:01-19:03 UTC)

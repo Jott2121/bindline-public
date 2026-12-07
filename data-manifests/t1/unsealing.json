@@ -1,0 +1,33 @@
+{
+ "choices": [
+  "p_h = 0 when a repository created no non-agent pre-window PR",
+  "sensitivity (a) counts reviewers_sensitivity in c_m, c_pre and the s fit",
+  "sensitivity (b) reads 'the y2 pool' as the post-window medians and the pre-window pool",
+  "one sequence of bootstrap draws for every interval",
+  "T1's field adapter is src/bindline/t1/adapter.py with src/bindline/t1/rows.py",
+  "the adapter's capacity model is unchanged: c_m = max(1, R_m) (Jeff, Y A-54)",
+  "sensitivity (b) applies T1's [bot]-suffix rule as written; no GraphQL login has the suffix, so (b) equals the primary view and is reported as empty (Jeff, Y A-55)",
+  "the frontier's y2 is capped at the month's hours, even when the pre-window median is longer",
+  "a bootstrap resample that draws no repository with a y2 value is discarded",
+  "a repository with no pre-window median is left out of y2; the frontier uses the fallback s",
+  "sensitivity (a) counts every non-author, non-bot merger, reviewed or not",
+  "a listed agent login counts as an agent only for a Bot account"
+ ],
+ "fallback_s_hours": {
+  "a": 9.4392,
+  "b": 9.4392,
+  "primary": 9.4392
+ },
+ "hashes": {
+  "frontier": "7e0129d90a637438c6541f154f3a13a83b62c07c28b3560e013d41d723dfbe16",
+  "src/bindline/t1/adapter.py": "df1701d3c1ceed69792ebc65aa9978aa6e6c9e4533a95530631700d669d5f8e7",
+  "src/bindline/t1/rows.py": "10c299b8ae0d902f5c1b65ce02a349cbe00ac9d461457c6bfae83631cf92f274",
+  "src/bindline/t1/scoring.py": "899167b116d49be1465a5de20f25e6ebedf23742a5ae587bc03703b38b95d55c"
+ },
+ "inputs_sha256": {
+  "derived/panel_v1.parquet": "50fa906ea8bb25d7f74fd0b2f3503ae25c4dd89643b00ae48d12ed7133f4dcd1",
+  "split/assignment.csv": "6c85a1b66977b39e1017a7aa7808a9b9df1c8fff01ce451fff474aa2335de68f",
+  "split/split.json": "b87364d329f021184ca2d8f78c2c80e283bfd1bdb7895f3b8f1257f6bbca2ae5"
+ },
+ "p_a": 0.5605095541401274
+}

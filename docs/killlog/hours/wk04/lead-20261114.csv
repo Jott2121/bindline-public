@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261114-jeff-01,2026-11-14,4,jeff,jeff-approval,M7,W1-40,1,Y,,"""Y A-88"": merge #173 and waive the line cap (00:52 UTC)"
+H-20261114-opus-01,2026-11-14,4,opus,bot-attended,M7,W1-40,1,Y,,#173: merged on Y A-88 (00:52-00:53 UTC)
+H-20261114-opus-02,2026-11-14,4,opus,bot-attended,M7,W1-40,34,Y,,#174: day file 11-13; Fable two rounds; merged per D4 (00:53-01:27 UTC)

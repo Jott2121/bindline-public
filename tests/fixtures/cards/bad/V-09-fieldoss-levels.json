@@ -1,0 +1,41 @@
+{
+  "schema_version": "card/v0",
+  "card_id": "C-0110",
+  "title": "SYNTHETIC FIXTURE: OSS PR review shape parameters",
+  "task_class": "oss.pr-review",
+  "owner_role": "LAB-HARNESS",
+  "grade": "FIELD-OSS",
+  "performer": {
+    "model_family": "mixed-agents",
+    "model": "aidev-agent-prs",
+    "kind": "population",
+    "version": "5555555555555555555555555555555555555555",
+    "version_status": "known"
+  },
+  "measured_at": "2026-10-25T00:00:00Z",
+  "expires_at": "2027-10-25T00:00:00Z",
+  "expiry_events": [
+    "dataset_superseded"
+  ],
+  "provenance": {
+    "receipt_hash": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+    "sampling_protocol_hash": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+    "dataset_pin": "hf:example/synthetic@5555555555555555555555555555555555555555"
+  },
+  "metrics": {
+    "shape": {
+      "relative_review_rounds": 1.3,
+      "relative_acceptance": 0.85,
+      "latency_scaling": 1.1
+    },
+    "success_at_80": {
+      "estimate": 0.72,
+      "ci_low": 0.63,
+      "ci_high": 0.8,
+      "n": 100,
+      "ci_method": "wilson"
+    }
+  },
+  "is_synthetic": true,
+  "notes": "Shape only. Illustrative numbers. Not a measurement."
+}

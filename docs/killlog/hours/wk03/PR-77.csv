@@ -1,0 +1,8 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-jeff-09,2026-11-03,3,jeff,jeff-approval,M6,W1-40,1,Y,PR-77,"late row: ""merge 105 when Fable signs off"" (17:54 UTC)"
+H-20261103-opus-24,2026-11-03,3,opus,bot-attended,M6,W1-40,3,Y,PR-77,Fable sign-off on #105 at df6a1d9; body updated; #105 merged (18:05-18:08 UTC)
+H-20261103-jeff-10,2026-11-03,3,jeff,jeff-approval,M6,W1-40,1,Y,PR-77,"""Y A-45"": doubling cap of 6 is a stop and not a Fail (18:10 UTC)"
+H-20261103-opus-25,2026-11-03,3,opus,bot-attended,M6,W1-40,2,Y,PR-77,A-45 noted; logged T3(0) run started from clean main 55d678d (18:10-18:12 UTC)
+H-20261103-jeff-11,2026-11-03,3,jeff,jeff-approval,M6,W1-40,1,Y,PR-77,"""merge the receipt PR when Fable signs off"" (18:15 UTC)"
+H-20261103-opus-26,2026-11-03,3,opus,bot-attended,M6,W1-40,2,Y,PR-77,T3(0) pass 66 of 66; receipt pointer for Fable m; PR opened (18:30-18:32 UTC)
+H-20261103-opus-29,2026-11-03,3,opus,bot-attended,M6,W1-40,1,Y,PR-77,#106 merged (18:35-18:36 UTC)

@@ -1,0 +1,78 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261020-jeff-01,2026-10-20,1,jeff,jeff-approval,M3,W1-26,1,Y,PR-11b,merge Y A-11b
+H-20261020-opus-01,2026-10-20,1,opus,bot-attended,M3,W1-26,2,Y,PR-11b,PR-11b squash-merged; main merged into PR-08 PR-07b and PR-12 (00:26-00:28 UTC)
+H-20261020-jeff-02,2026-10-20,1,jeff,jeff-approval,M3,W1-27,1,Y,PR-11,relayed the pull status
+H-20261020-opus-02,2026-10-20,1,opus,bot-attended,M3,W1-27,1,Y,PR-11,read the pull status: licence phase done; 1 point per page (01:57-01:58 UTC)
+H-20261020-jeff-04,2026-10-20,1,jeff,jeff-approval,M3,W1-27,1,Y,PR-11c,merge Y A-11c; reported the pull finished
+H-20261020-opus-04,2026-10-20,1,opus,bot-attended,M3,W1-26,2,Y,PR-11c,PR-11c squash-merged; main merged into PR-08 PR-07b and PR-12 (13:45-13:47 UTC)
+H-20261020-jeff-05,2026-10-20,1,jeff,jeff-approval,M3,W1-27,4,Y,PR-11c,hands-on: verify then reset and re-pull of one repo (13:53-14:03 UTC)
+H-20261020-opus-05,2026-10-20,1,opus,bot-attended,M3,W1-27,4,Y,PR-11c,guided verify and reset; all 14244 pages match (13:53-14:03 UTC)
+H-20261020-jeff-06,2026-10-20,1,jeff,jeff-approval,M3,W1-27,1,Y,PR-11,second copy chosen: manual rsync; no drive attached yet so not made
+H-20261020-jeff-08,2026-10-20,1,jeff,jeff-approval,M3,W1-27,1,Y,PR-11d,merge Y A-11d
+H-20261020-opus-07,2026-10-20,1,opus,bot-attended,M3,W1-27,2,Y,PR-11d,PR-11d squash-merged; main merged into PR-08 PR-07b and PR-12 (14:35-14:37 UTC)
+H-20261020-opus-08,2026-10-20,1,opus,bot-attended,M1,W1-21,5,Y,PR-07b,brief syncing the Grok Bot lead for the T5 procedure (14:41-14:46 UTC)
+H-20261020-jeff-09,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,relayed the brief to Grok and its ready reply
+H-20261020-opus-09,2026-10-20,1,opus,bot-attended,M1,W1-21,8,Y,PR-07b,checked Grok's T5 procedure v1; L-REVIEW parts 1 and 2 on #16 (14:53-15:01 UTC)
+H-20261020-fable-01,2026-10-20,1,fable,unattended-agent,M1,W1-21,5,N,PR-07b,refute-first review c: Grok's T5 procedure v1; 8 findings (14:55-15:00 UTC)
+H-20261020-opus-10,2026-10-20,1,opus,bot-attended,M1,W1-21,2,Y,PR-07b,recorded Fable c with dispositions; T5 route decision to Jeff (15:02-15:04 UTC)
+H-20261020-opus-11,2026-10-20,1,opus,bot-attended,M1,W1-21,2,Y,PR-07b,checked Grok's direct push of v1 to PR-07b and reported it (15:23-15:25 UTC)
+H-20261020-jeff-10,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,Grok drives T5 procedure on GitHub; approvals go via Grok
+H-20261020-opus-12,2026-10-20,1,opus,bot-attended,M1,W1-21,4,Y,PR-07b,T5 sealed design c2efc34; L-SYNC with Grok on #16 (15:25-15:29 UTC)
+H-20261020-opus-30,2026-10-20,1,opus,bot-attended,M1,W1-21,2,Y,PR-07b,checked f20b036 T7 quits floor; L-NOTE on #16 (15:44-15:46 UTC)
+H-20261020-jeff-11,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,D1: Grok's T5 v1 fallbacks are a public default L may see; prior sealed in wk5
+H-20261020-jeff-12,2026-10-20,1,jeff,jeff-approval,M3,W1-26,1,Y,PR-08,D2: merges from Elon's box by Opus only after Elon relays Jeff's Y <ID> verbatim
+H-20261020-jeff-13,2026-10-20,1,jeff,jeff-approval,M3,W1-27,1,Y,PR-11,D3: derived data to Elon's box before Oct 23; raw pages (usernames) stay on Mac
+H-20261020-opus-13,2026-10-20,1,opus,bot-attended,M3,W1-26,6,Y,PR-08,recorded D1-D3 and the CONTRIBUTING merge rule; D1 vs c2efc34 (15:41-15:48 UTC)
+H-20261020-jeff-14,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,sealed T5 design (c2efc34) adopted; reverses D1 (jeff-11); rulings 16:11 UTC
+H-20261020-jeff-15,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-1: T5 declares no expected outcome
+H-20261020-jeff-16,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-2: the five sources T5 procedure v1 described are excluded
+H-20261020-jeff-17,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-3: one frontier hour equals one reviewer working hour
+H-20261020-jeff-18,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-4: Research (Jeff's Research bot) is the second T5 setter
+H-20261020-jeff-19,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-5: Jeff holds the sealed T5 files and their nonces
+H-20261020-jeff-20,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-7: an ambiguous reading means the source does not qualify
+H-20261020-jeff-21,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-8: T5 files sealed before the freeze; Jeff sealed both at 16:25 UTC
+H-20261020-jeff-22,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,fallback S0 set below the 2.5 h Threshold figure; its value stays sealed
+H-20261020-opus-22,2026-10-20,1,opus,bot-attended,M1,W1-21,3,Y,PR-07b,T5: G v2 procedure in; both seal hashes filled; void 9-11 (16:27-16:30 UTC)
+H-20261020-jeff-23,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,T5: disclose the fallback S0 exposure (L flag 3); ruling 16:32 UTC
+H-20261020-jeff-24,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,T5: narrowed void 7 accepted (L flag 4); ruling 16:32 UTC
+H-20261020-opus-23,2026-10-20,1,opus,bot-attended,M1,W1-21,3,Y,PR-07b,T5: Known exposure note; item 3 pins no item (16:33-16:36 UTC)
+H-20261020-opus-24,2026-10-20,1,opus,bot-attended,M1,W1-21,1,Y,PR-07b,T5: void 12-13 from G v3 comment (16:36-16:37 UTC)
+H-20261020-jeff-25,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,hands-on: T5 anchor and fallback files delivered to Jeff's Mac 16:23 UTC
+H-20261020-jeff-26,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,RJ-6: weeks after week 1 run Sun-Sat; week 5 is 2026-11-15 to 2026-11-21
+H-20261020-jeff-27,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,PR-16 fixes approved; B-1 written = delivery; B-2 operator commits (16:55 UTC)
+H-20261020-opus-25,2026-10-20,1,opus,bot-attended,M1,W1-21,8,Y,PR-07b,PR-16 review fixes B-1 B-2 M-1 to M-4 and minors; batch-3 list (16:56-17:04 UTC)
+H-20261020-jeff-28,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,17:10Z: G shown one queueing figure by mistake after handover and seal; wk5
+H-20261020-jeff-29,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,B-3 Y 17:10 UTC; hashes in d8aab05 by operator-run L = operator commits (16:55)
+H-20261020-opus-26,2026-10-20,1,opus,bot-attended,M1,W1-21,4,Y,PR-07b,PR-16 B-3 void 12; N-3; T5 :63 d8aab05 note; jeff-28 jeff-29 (17:10-17:14 UTC)
+H-20261020-jeff-30,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,B-4 Neither 17:16 UTC: G saw a hand calc; not frontier or simulation output
+H-20261020-opus-27,2026-10-20,1,opus,bot-attended,M1,W1-21,3,Y,PR-07b,PR-16 B-4: T5 Known exposure sentence; jeff-30 (17:16-17:19 UTC)
+H-20261020-jeff-31,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T5-11 (relayed 17:23 UTC); text sign-off only
+H-20261020-jeff-32,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T6-10 (relayed 17:23 UTC); text sign-off only
+H-20261020-jeff-33,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T7-10 (relayed 17:23 UTC); text sign-off only
+H-20261020-jeff-34,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-08,Y T1-D7 (relayed 17:23 UTC); text sign-off only
+H-20261020-jeff-35,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-08,Y T2-09 CLI (relayed 17:23 UTC); text sign-off only
+H-20261020-opus-31,2026-10-20,1,opus,bot-attended,M1,W1-24,4,Y,PR-07b,batch-3 list: T5-11 T6-10 T7-10 ticked; jeff-31 to 33 (17:24-17:28 UTC)
+H-20261020-opus-32,2026-10-20,1,opus,bot-attended,M1,W1-24,5,Y,PR-08,batch 3: T1-D7 and T2-09 ticked; T2 interface CLI; jeff-34 35 (17:24-17:29 UTC)
+H-20261020-jeff-36,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T6-06 (relayed 17:46 UTC); confirmed; no new line; text only
+H-20261020-jeff-37,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T6-07 (relayed 17:46 UTC); confirmed; no new line; text only
+H-20261020-jeff-38,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T6-04 (relayed 17:46 UTC); confirmed; no new line; text only
+H-20261020-jeff-39,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T5-01 (relayed 17:46 UTC); confirmed; no new line; text only
+H-20261020-jeff-40,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-07b,Y T7-08 (relayed 17:46 UTC); confirmed; no new line; text only
+H-20261020-jeff-41,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-08,Y T2-09 keep API fallback (relayed 17:46 UTC); T2 kept as written; text only
+H-20261020-opus-33,2026-10-20,1,opus,bot-attended,M1,W1-24,4,Y,PR-07b,batch-3: T6-06 T6-07 T6-04 T5-01 T7-08 ticked; jeff-36 to 40 (17:46-17:50 UTC)
+H-20261020-opus-34,2026-10-20,1,opus,bot-attended,M1,W1-24,6,Y,PR-08,PR-12 merged in; T2-09 API fallback; T5-G row; jeff-41 (17:48-17:54 UTC)
+H-20261020-opus-35,2026-10-20,1,opus,bot-attended,M1,W1-29,10,Y,PR-08,freeze prep: #16 in; FROZEN v1; batch-3; T5-G sha; manifest (18:03-18:13 UTC)
+H-20261020-jeff-42,2026-10-20,1,jeff,jeff-approval,M1,W1-24,1,Y,PR-08,Y T5-G 1335f8d (relayed 18:22 UTC); G's T5 text signed by SHA-256; text only
+H-20261020-jeff-43,2026-10-20,1,jeff,jeff-approval,M1,W1-32,1,Y,PR-12,merge Y A-14 (relayed 18:22 UTC)
+H-20261020-jeff-44,2026-10-20,1,jeff,jeff-approval,M1,W1-21,1,Y,PR-07b,"merge Y A-10, L may write the manifest (relayed 18:22 UTC)"
+H-20261020-opus-36,2026-10-20,1,opus,bot-attended,M1,W1-24,4,Y,PR-08,batch 3: T5-G ticked by SHA-256; jeff-42 to 44 (18:22-18:26 UTC)
+H-20261020-opus-37,2026-10-20,1,opus,bot-attended,M1,W1-29,2,Y,PR-08,main (A-14 #20 A-10 #16) merged into PR-08; hour rows kept (18:27-18:29 UTC)
+H-20261020-opus-38,2026-10-20,1,opus,bot-attended,M1,W1-29,4,Y,PR-08,FROZEN v1; batch-3 moved; frozen = preview; T5 sha; manifest (18:29-18:33 UTC)
+H-20261020-jeff-45,2026-10-20,1,jeff,jeff-approval,M1,W1-29,1,Y,PR-08,"Y H-6, N H-7 (relayed 18:38 UTC); freeze approval and PR-08 merge Y A-12"
+H-20261020-elon-01,2026-10-20,1,elon,bot-attended,M1,W1-29,1,Y,,"operator (Elon), not L, squash-merged A-14 #20, A-10 #16: drafts; no L token"
+H-20261020-opus-39,2026-10-20,1,opus,bot-attended,M1,W1-29,4,Y,PR-08,jeff-45 H-6 H-7; elon-01 merge disclosure; freeze verify (18:38-18:42 UTC)
+H-20261020-jeff-46,2026-10-20,1,jeff,jeff-approval,M1,W1-30,3,Y,PR-12b,hands-on: tag prereg-v1 signed and pushed (H-6) (19:05-19:08 UTC)
+H-20261020-elon-02,2026-10-20,1,elon,bot-attended,M1,W1-30,2,Y,PR-12b,operator fresh-clone check: tag -v good; sha256sum -c 10/10 OK (19:09 UTC)
+H-20261020-opus-40,2026-10-20,1,opus,bot-attended,M1,W1-30,6,Y,PR-12b,ADR-0010 filled; re-hash at C 10/10 OK; ADR-0009 index row (19:10-19:16 UTC)
+H-20261020-jeff-47,2026-10-20,1,jeff,jeff-approval,M1,W1-30,1,Y,PR-12b,merge Y A-15 (relayed 19:37 UTC)
+H-20261020-opus-41,2026-10-20,1,opus,bot-attended,M1,W1-30,2,Y,PR-12b,jeff-47 merge Y A-15 row; hours lint; freeze verify (19:38-19:40 UTC)

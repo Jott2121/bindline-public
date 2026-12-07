@@ -1,0 +1,41 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261119-opus-01,2026-11-19,5,opus,bot-attended,A2,W1-40,1,Y,,session resumed (13:23-13:24 UTC)
+H-20261119-jeff-01,2026-11-19,5,jeff,jeff-approval,A2,W1-40,1,Y,,"""ok, update uv"": uv 0.13.9 here (13:50 UTC)"
+H-20261119-opus-02,2026-11-19,5,opus,bot-attended,A2,W1-40,26,Y,,"uv, ssh-keygen in setup script; #200 opened (13:50-14:16 UTC)"
+H-20261119-fable-01,2026-11-19,5,fable,unattended-agent,A2,W1-40,11,N,,#200 review; #199 fix check (14:17-14:28 UTC)
+H-20261119-opus-03,2026-11-19,5,opus,bot-attended,M8,W1-40,27,Y,,#201 built; #199 #200 #201 merged (14:16-14:43 UTC)
+H-20261119-fable-02,2026-11-19,5,fable,unattended-agent,M8,W1-40,12,N,,#201: review (14:30-14:42 UTC)
+H-20261119-jeff-02,2026-11-19,5,jeff,jeff-approval,A2,W1-40,1,Y,,"""Y A-94"": #200, ADR-0031 K6a does not fire (14:33 UTC)"
+H-20261119-opus-04,2026-11-19,5,opus,bot-attended,M8,W1-40,12,Y,,#202 realized follow-ups opened (14:43-14:55 UTC)
+H-20261119-fable-03,2026-11-19,5,fable,unattended-agent,M8,W1-40,20,N,,#202: review (14:55-15:15 UTC)
+H-20261119-opus-05,2026-11-19,5,opus,bot-attended,M8,W1-40,1,Y,,#202 merged (15:15-15:16 UTC)
+H-20261119-jeff-03,2026-11-19,5,jeff,jeff-approval,A2,W1-40,1,Y,,"""cancel both"" (A-0006 Ch 5): T6(ii), T7 cancelled, no M9 (15:22 UTC)"
+H-20261119-jeff-04,2026-11-19,5,jeff,jeff-approval,A2,W1-40,1,Y,,reason: hours and a paid adversary; lead's advice (15:22 UTC)
+H-20261119-opus-06,2026-11-19,5,opus,bot-attended,M8,W1-40,27,Y,,"#203 T6(i) design, round-1 fixes; #203 merged (15:22-15:49 UTC)"
+H-20261119-fable-04,2026-11-19,5,fable,unattended-agent,M8,W1-40,3,N,,#203: round 1 (15:35-15:38 UTC)
+H-20261119-fable-05,2026-11-19,5,fable,unattended-agent,M8,W1-40,1,N,,"#203: fix check, sign-off (15:48-15:49 UTC)"
+H-20261119-opus-07,2026-11-19,5,opus,bot-attended,A2,W1-40,6,Y,,#177 advice; #177 merged on Y A-95 (15:49-15:55 UTC)
+H-20261119-jeff-05,2026-11-19,5,jeff,jeff-approval,A2,W1-40,1,Y,,"""Y A-95"": merge #177 at d0f76ed (15:54 UTC)"
+H-20261119-opus-08,2026-11-19,5,opus,bot-attended,M8,W1-40,33,Y,,main into kit PRs; #194 #197 #195 merged (15:55-16:28 UTC)
+H-20261119-fable-06,2026-11-19,5,fable,unattended-agent,M8,W1-40,1,N,,#195: merge check (16:26-16:27 UTC)
+H-20261119-opus-09,2026-11-19,5,opus,bot-attended,M8,W1-40,27,Y,,#204 T6(i) generator built; #204 merged (16:28-16:55 UTC)
+H-20261119-fable-07,2026-11-19,5,fable,unattended-agent,M8,W1-40,13,N,,#204: review (16:42-16:55 UTC)
+H-20261119-opus-10,2026-11-19,5,opus,bot-attended,M8,W1-40,48,Y,,"#205 T6(i) runner, two fix rounds; #205 merged (16:55-17:43 UTC)"
+H-20261119-fable-08,2026-11-19,5,fable,unattended-agent,M8,W1-40,4,N,,#205: round 1 (17:11-17:15 UTC)
+H-20261119-fable-09,2026-11-19,5,fable,unattended-agent,M8,W1-40,3,N,,#205: fix check (17:28-17:31 UTC)
+H-20261119-fable-10,2026-11-19,5,fable,unattended-agent,M8,W1-40,1,N,,"#205: B-2 check, sign-off (17:42-17:43 UTC)"
+H-20261119-opus-11,2026-11-19,5,opus,bot-attended,A2,W1-40,24,Y,,#206 opened; denied reads reported (17:43-18:07 UTC)
+H-20261119-jeff-06,2026-11-19,5,jeff,jeff-approval,A2,W1-40,1,Y,,"""Y A-96"" in advance: #206 at the head Fable signs (17:53 UTC)"
+H-20261119-fable-11,2026-11-19,5,fable,unattended-agent,A2,W1-40,11,N,,"#206: review; own loop green, covers #195 #204 #205 (18:07-18:18 UTC)"
+H-20261119-opus-12,2026-11-19,5,opus,bot-attended,A2,W1-40,1,Y,,#206 review posted (18:17-18:18 UTC)
+H-20261119-opus-13,2026-11-19,5,opus,bot-attended,A2,W1-40,14,Y,,11-19 day file built; #207 merged (19:25-19:39 UTC)
+H-20261119-fable-12,2026-11-19,5,fable,unattended-agent,A2,W1-40,1,N,,#206: sign-off check after #207 (19:39-19:40 UTC)
+H-20261119-opus-14,2026-11-19,5,opus,bot-attended,A2,W1-40,11,Y,,#206 wording fix pushed; review posted (19:39-19:50 UTC)
+H-20261119-fable-13,2026-11-19,5,fable,unattended-agent,A2,W1-40,1,N,,"#206: fix check, sign-off (19:49-19:50 UTC)"
+H-20261119-jeff-07,2026-11-19,5,jeff,jeff-approval,A2,W1-40,1,Y,,"""Y A-96"": #206 at 1f09739 (20:02 UTC)"
+H-20261119-opus-15,2026-11-19,5,opus,bot-attended,A2,W1-40,1,Y,,#206 merged on Y A-96 (20:02-20:03 UTC)
+H-20261119-opus-16,2026-11-19,5,opus,bot-attended,M8,W1-40,19,Y,,#208 T6 runner follow-ups; #208 merged (23:05-23:24 UTC)
+H-20261119-fable-14,2026-11-19,5,fable,unattended-agent,M8,W1-40,8,N,,"#208: review, own loop (23:15-23:23 UTC)"
+H-20261119-opus-17,2026-11-19,5,opus,bot-attended,M8,W1-40,27,Y,,"#209 T4 runner built, fixes; #209 merged (23:24-23:51 UTC)"
+H-20261119-fable-15,2026-11-19,5,fable,unattended-agent,M8,W1-40,9,N,,"#209: review, own loop (23:24-23:33 UTC)"
+H-20261119-fable-16,2026-11-19,5,fable,unattended-agent,M8,W1-40,8,N,,"#209: fix check, own loop (23:42-23:50 UTC)"

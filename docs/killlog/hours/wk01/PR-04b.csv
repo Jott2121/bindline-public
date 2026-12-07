@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-08,2026-10-18,1,engineer,unattended-agent,M1,W1-13,6,N,PR-04b,vocab_lint + V-01..V-11 + list + ADR-0012 + 3 hooks (21:28-21:34 UTC)

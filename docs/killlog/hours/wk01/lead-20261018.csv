@@ -1,0 +1,29 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-jeff-01,2026-10-18,1,jeff,jeff-approval,M1,W1-08,2,Y,PR-02,merge Y A-02 (direct instruction in the build session)
+H-20261018-jeff-02,2026-10-18,1,jeff,jeff-approval,M1,W1-09a,5,Y,,H-1 decided: key and term list kept on own Mac
+H-20261018-jeff-03,2026-10-18,1,jeff,jeff-approval,M1,W1-09a,15,Y,PR-03a,W1-09a run hands-on (enrol; canary; secrets); estimate
+H-20261018-jeff-04,2026-10-18,1,jeff,jeff-approval,M1,W1-09b,2,Y,PR-03a,merge Y A-03a
+H-20261018-jeff-05,2026-10-18,1,jeff,jeff-approval,M1,W1-09b,2,Y,PR-03b,merge Y A-03b
+H-20261018-jeff-06,2026-10-18,1,jeff,jeff-approval,M1,W1-06,2,Y,,H-2 declined (ADR-0005)
+H-20261018-opus-01,2026-10-18,1,opus,bot-attended,M1,W1-08,10,Y,PR-02,acceptance review + scratch lint check (18:51-19:01 UTC)
+H-20261018-opus-02,2026-10-18,1,opus,bot-attended,M1,W1-08,7,Y,PR-02,merge; main-audit + audit.yml run; stack retarget (20:15-20:22 UTC)
+H-20261018-opus-03,2026-10-18,1,opus,bot-attended,M1,W1-09b,25,Y,PR-03a,W1-09a guidance; operator-commit check; merges; live scan checks
+H-20261018-opus-04,2026-10-18,1,opus,bot-attended,A2,W1-L1,2,Y,,Sunday rows
+H-20261018-jeff-07,2026-10-18,1,jeff,jeff-approval,A2,W1-12,2,Y,PR-05a,three PR-05 calls (logging rule Y; hands-on mode; 420 lines)
+H-20261018-jeff-08,2026-10-18,1,jeff,jeff-approval,A2,W1-12,2,Y,PR-05a,merge Y A-04a
+H-20261018-jeff-09,2026-10-18,1,jeff,jeff-approval,A2,W1-12,2,Y,PR-05b,merge Y A-04b
+H-20261018-jeff-10,2026-10-18,1,jeff,jeff-approval,M1,W1-13,2,Y,PR-04a,three PR-04 calls (split; list file; PR text check)
+H-20261018-opus-05,2026-10-18,1,opus,bot-attended,A2,W1-12,4,Y,PR-05a,PR-05 CI log checks; combined hour lint; report (21:03-21:07 UTC)
+H-20261018-opus-06,2026-10-18,1,opus,bot-attended,A2,W1-12,5,Y,PR-05b,merges; update-branch; main runs (21:09-21:14 UTC)
+H-20261018-opus-07,2026-10-18,1,opus,bot-attended,M1,W1-13,3,Y,PR-04a,PR-04 scope from the plan; three calls (21:14-21:17 UTC)
+H-20261018-jeff-11,2026-10-18,1,jeff,jeff-approval,M1,W1-13,2,Y,PR-04a,merge Y A-05a and A-05b; both sizes accepted
+H-20261018-jeff-12,2026-10-18,1,jeff,jeff-approval,M1,W1-14,3,Y,PR-06a,PR-06 calls (key holder; signing tests; split; CI first)
+H-20261018-jeff-13,2026-10-18,1,jeff,jeff-approval,M1,W1-14,2,Y,PR-06a,merge Y A-06a
+H-20261018-jeff-14,2026-10-18,1,jeff,jeff-approval,M1,W1-14,5,Y,PR-06b,freeze key generated on own Mac (hands-on; estimate)
+H-20261018-opus-08,2026-10-18,1,opus,bot-attended,M1,W1-13,7,Y,PR-04a,PR-04 CI checks; report; merges 9 and 8; main runs (21:34-21:41 UTC)
+H-20261018-opus-09,2026-10-18,1,opus,bot-attended,M1,W1-14,5,Y,PR-06a,PR-06 scope; signing-test block; key steps (21:41-21:46 UTC)
+H-20261018-opus-10,2026-10-18,1,opus,bot-attended,M1,W1-14,5,Y,PR-06a,PR-06a CI checks; report; check-in; merge 10 (22:03-23:24 UTC)
+H-20261018-opus-11,2026-10-18,1,opus,bot-attended,M1,W1-14,6,Y,PR-06b,retarget; main merge; key help; allowed_signers (23:24-23:30 UTC)
+H-20261018-jeff-15,2026-10-18,1,jeff,jeff-approval,M1,W1-14,3,Y,PR-06b,freeze-key dry run on own Mac (hands-on; estimate)
+H-20261018-jeff-16,2026-10-18,1,jeff,jeff-approval,M1,W1-14,2,Y,PR-06b,merge Y A-06b
+H-20261018-opus-12,2026-10-18,1,opus,bot-attended,M3,W1-15,4,Y,PR-10,PR-06b merge; main runs; PR-10 scope and data-location call (23:31-23:35 UTC)

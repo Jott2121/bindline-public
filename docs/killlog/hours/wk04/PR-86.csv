@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261108-jeff-01,2026-11-08,4,jeff,jeff-approval,M6,W1-40,1,Y,PR-86,"relayed: ""carry on with RESULTS.md and gate step 6b"" (16:49 UTC)"
+H-20261108-opus-01,2026-11-08,4,opus,bot-attended,M6,W1-40,3,Y,PR-86,RESULTS.md with T3(0) and T3(1) lines; week 4 opened (16:49-16:52 UTC)

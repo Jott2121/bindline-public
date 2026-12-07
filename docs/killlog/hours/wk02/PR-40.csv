@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261030-opus-09,2026-10-30,2,opus,bot-attended,M7,W1-40,6,Y,PR-40,smoke runner; pre-merge run on both models: K10 pass (00:21-00:27 UTC)
+H-20261031-opus-03,2026-10-31,2,opus,bot-attended,M7,W1-40,2,Y,PR-40,K-07: prompt and adjudicator agree on the ban; stack merged (18:50-18:52 UTC)

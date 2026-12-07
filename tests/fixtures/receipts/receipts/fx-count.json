@@ -1,0 +1,6 @@
+{
+  "command": "uv run --locked python tools/hours_lint.py",
+  "commit": "14b01b4e99cc1a2df6da1b13ff4305778e244a66",
+  "output_sha256": "2c3d14d087b64c4714726b5ce9296670c54af0d4fe1c74a461ba829aaec216c0",
+  "created_utc": "2026-10-18T21:13:00Z"
+}

@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261101-opus-09,2026-11-01,3,opus,bot-attended,M7,W1-40,5,Y,PR-38,Fable blocker on #60 fixed; C-04 shapes; #63 #61 merged (04:32-04:37 UTC)
+H-20261101-fable-05,2026-11-01,3,fable,unattended-agent,M7,W1-40,6,N,PR-38,#60 #61 #63: #61 #63 sign-off; #60 blocked (04:29-04:35 UTC)
+H-20261101-fable-06,2026-11-01,3,fable,unattended-agent,M7,W1-40,3,N,PR-38,#60 r2: sign-off (04:37-04:40 UTC)

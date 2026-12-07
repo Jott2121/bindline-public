@@ -1,0 +1,27 @@
+{
+  "command": "uv run bindline check examples/quickstart/plan.csv --cards examples/quickstart/cards --rules examples/quickstart/rules --as-of 2026-12-01T00:00:00Z --out out",
+  "commit": "b0e8ba32dd250c6b0bcd21a15cd984cfc36f11cf",
+  "hashes_equal_runner": true,
+  "host": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "passed": true,
+  "python": "3.12.3",
+  "role": "machine",
+  "runner_receipt_sha256": "080d3ad8bdf5be486b9aecd0f95ec87ab8cb190228234a29f458be04cd5f2bf7",
+  "runs": [
+    {
+      "exit": 20,
+      "files": {
+        "blocked_claims.csv": "e957ae5c2d99d89825041620f9923727670bb585decfc0e16b5cfe35681d8bab",
+        "blocked_claims.html": "68dfd9d20e396a98801dba93e1c4ed417be2064474f2050edafa62ffb0e68b2c",
+        "receipt.json": "c9f574254940b66cfe813ed7dd4e3a7c21861541df1cf7d14a0286b8a2d6f838"
+      },
+      "missing": [],
+      "seconds": 0.8486
+    }
+  ],
+  "tag": "prereg-v1-a6",
+  "test": "T4",
+  "utc": "20261205T163250Z",
+  "uv": "uv 0.13.1 (x86_64-unknown-linux-gnu)",
+  "uv_lock_sha256": "7327a2b21d18c1b83e9c8c549d9d3427961f21a8bc2e2b3698a2177b436ba18d"
+}

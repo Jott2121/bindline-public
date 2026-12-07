@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261019-engineer-02,2026-10-19,1,engineer,unattended-agent,A1,W1-18,6,N,PR-07a1,COMMON + T1 with A1 + ADR-0009 drafted section by section (14:51-14:57 UTC)
+H-20261019-opus-04,2026-10-19,1,opus,bot-attended,A1,W1-16,2,Y,PR-07a1,checks; hours-lint split names (H-09); commits (14:57-14:59 UTC)
+H-20261019-opus-06,2026-10-19,1,opus,bot-attended,M1,W1-16,1,Y,PR-07a1,PR-07a1 draft PR opened; Fable review launched (14:59-15:00 UTC)

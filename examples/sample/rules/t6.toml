@@ -1,0 +1,83 @@
+# The T6(i) rules (docs/t6/t6i-generator-design.md, Part 3), frozen by hash in the kill-log
+# before any logged run. G-04 is a FLAG because K3 fired (ADR-0026; A-0006 Change 3). G-08 and
+# G-10 are left out: G-08 flags every claim pool (ADR-0022) and G-10 is product work.
+
+[[rule]]
+id = "R-EXP-01"
+owner = "FPA"
+statement = "A claim may not rest on an expired evidence card."
+citation = "T6(i) rules, design G-3 G-01"
+severity = "BLOCK"
+check = "not_expired"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/expired-fail.csv"]
+
+[[rule]]
+id = "R-EVID-01"
+owner = "FPA"
+statement = "A load-bearing claim needs a live LAB or FIELD card of its task class."
+citation = "T6(i) rules, design G-3 G-02"
+severity = "BLOCK"
+check = "grade_supports"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/evidence-fail.csv"]
+
+[[rule]]
+id = "R-DBL-01"
+owner = "FPA"
+statement = "One saving may be claimed once: at most one claim per cell and quarter."
+citation = "T6(i) rules, design G-3 G-03"
+severity = "BLOCK"
+check = "single_claim"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/double-fail.csv"]
+
+[[rule]]
+id = "R-QUE-01"
+owner = "FPA"
+statement = "A claim's reviewer pool may not sit in or near the falling region."
+citation = "T6(i) rules, design G-3 G-04"
+severity = "FLAG"
+check = "queue_region"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/queue-fail.csv"]
+
+[[rule]]
+id = "R-SUM-01"
+owner = "FPA"
+statement = "A BU's cells and claims must add up to its BU total row."
+citation = "T6(i) rules, design G-3 G-05"
+severity = "BLOCK"
+check = "conserves"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/totals-fail.csv"]
+
+[[rule]]
+id = "R-SPLIT-01"
+owner = "FPA"
+statement = "Merging one cell's job families must not change a verdict."
+citation = "T6(i) rules, design G-3 G-06"
+severity = "FLAG"
+check = "boundary_stable"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/split-fail.csv"]
+
+[[rule]]
+id = "R-CELL-01"
+owner = "FPA"
+statement = "No claim on a cell of fewer than 10 people."
+citation = "T6(i) rules, design G-3 G-07"
+severity = "BLOCK"
+check = "cell_size_at_least"
+params = { min_cell = 10 }
+fixtures = ["fixtures/pass.csv", "fixtures/cell-fail.csv"]
+
+[[rule]]
+id = "R-DEM-01"
+owner = "FPA"
+statement = "An FTE or backfill claim whose demand basis is PRIOR is flagged."
+citation = "T6(i) rules, design G-3 G-09"
+severity = "FLAG"
+check = "demand_basis_graded"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/demand-fail.csv"]

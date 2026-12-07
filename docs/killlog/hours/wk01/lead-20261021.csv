@@ -1,0 +1,11 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261021-jeff-01,2026-10-21,1,jeff,jeff-approval,M1,W1-08,1,Y,PR-13,"D4 ""Yes, record it and delegate"" (02:47 UTC): Elon+Fable delegated merges"
+H-20261021-opus-01,2026-10-21,1,opus,bot-attended,M1,W1-08,2,Y,PR-13,"recorded D4 in CONTRIBUTING Roles and merges; no ADR, as D2 (02:48-02:50 UTC)"
+H-20261021-opus-04,2026-10-21,1,opus,bot-attended,M1,W1-08,3,Y,PR-13,Fable D4 fixes; ADR-0011 amended in recording D4; D5 wording (03:11-03:14 UTC)
+H-20261021-jeff-14,2026-10-21,1,jeff,jeff-approval,M1,W1-08,1,Y,,"""Yeah A"" 17:37Z; local CI counts as D4 green CI until Nov 1"
+H-20261021-jeff-12,2026-10-21,1,jeff,jeff-approval,M1,W1-09b,1,Y,PR-03,"""Y A-26"" 20:27Z"
+H-20261021-elon-11,2026-10-21,1,elon,bot-attended,M1,W1-09b,2,Y,PR-03,#36 squash-merged as ec48900 on Y A-26 (20:28 UTC)
+H-20261021-jeff-13,2026-10-21,1,jeff,jeff-approval,M1,W1-09b,1,Y,PR-03,"""Y A-27"" 21:13Z"
+H-20261021-elon-12,2026-10-21,1,elon,bot-attended,M1,W1-09b,1,Y,PR-03,#37 squash-merged as 07ef129 on Y A-27 (21:13 UTC)
+H-20261021-elon-13,2026-10-21,1,elon,bot-attended,M1,W1-08,1,Y,,local-ci.sh scan job now passes the PR event (needed after #36) (21:14 UTC)
+H-20261021-elon-14,2026-10-21,1,elon,bot-attended,M1,W1-30,2,Y,PR-20,delegated merge per D4 (Elon+Fable): #35 squash-merged as c9984bd (21:15-21:16)

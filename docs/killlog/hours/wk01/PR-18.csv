@@ -1,0 +1,9 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261021-jeff-04,2026-10-21,1,jeff,jeff-approval,M1,W1-29,1,Y,PR-18,"""Amend the frozen dates now (narrow), strip usernames from the export"" 04:07Z"
+H-20261021-elon-04,2026-10-21,1,elon,bot-attended,M3,W1-40,2,Y,PR-16b,delegated merge per D4 (Elon+Fable): #30 squash-merged as be0774c (04:37 UTC)
+H-20261021-elon-05,2026-10-21,1,elon,bot-attended,M3,W1-40,2,Y,PR-16c,delegated merge per D4 (Elon+Fable): #32 squash-merged as b2b93c9 (04:40 UTC)
+H-20261021-opus-13,2026-10-21,1,opus,bot-attended,M1,W1-29,33,Y,PR-18,"A-0001 T1/T5 triggers; ADR-0015; Mac sheet (04:58-05:25, 07:54-08:00 UTC)"
+H-20261021-opus-14,2026-10-21,1,opus,bot-attended,M1,W1-29,6,Y,PR-18,"A-0001 Fable blockers 1-2, minors; manifest; Mac sheet (08:08-08:14 UTC)"
+H-20261021-opus-17,2026-10-21,1,opus,bot-attended,M1,W1-29,13,Y,PR-18,"A-0001 B-3; Change 3 repo_hid; manifest; ADR-0015; Mac sheet (13:04-13:17 UTC)"
+H-20261021-jeff-05,2026-10-21,1,jeff,jeff-approval,M3,W1-40,1,Y,PR-18,YES: T1 eligibility keyed by repo_hid under a separate export-only key 13:04Z
+H-20261021-opus-19,2026-10-21,1,opus,bot-attended,M1,W1-29,2,Y,PR-18,"A-0001 B-4 line 44 HMAC message; manifest line 11; Mac sheet (13:33-13:35 UTC)"

@@ -1,0 +1,79 @@
+default_install_hook_types: [pre-commit, pre-push]
+default_stages: [pre-commit]
+repos:
+    - repo: https://github.com/pre-commit/pre-commit-hooks
+      rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # frozen: v6.0.0
+      hooks:
+        - id: check-yaml
+        - id: check-json
+        - id: check-toml
+        - id: end-of-file-fixer
+        - id: trailing-whitespace
+        - id: mixed-line-ending
+          args: [--fix=lf]
+        - id: check-added-large-files
+          args: [--maxkb=500]
+          exclude: ^data-manifests/github-pull\.json$  # T1 line 35: every page hash (A33-F1)
+        - id: detect-private-key
+    - repo: local
+      hooks:
+        - id: ruff-check
+          name: ruff check
+          entry: uv run --locked ruff check --fix
+          language: system
+          types_or: [python, pyi]
+          require_serial: true
+        - id: ruff-format
+          name: ruff format
+          entry: uv run --locked ruff format
+          language: system
+          types_or: [python, pyi]
+          require_serial: true
+        - id: mypy
+          name: mypy
+          entry: uv run --locked mypy
+          language: system
+          types_or: [python, pyi]
+          pass_filenames: false
+          require_serial: true
+        - id: vocab-lint
+          name: vocab-lint (house vocabulary, ADR-0012)
+          entry: uv run --locked python tools/vocab_lint.py
+          language: system
+          always_run: true
+          pass_filenames: false
+          require_serial: true
+        - id: hours-lint
+          name: hours-lint (hour log, ADR-0006)
+          entry: uv run --locked python tools/hours_lint.py
+          language: system
+          files: ^docs/killlog/
+          pass_filenames: false
+          require_serial: true
+        - id: uv-lock-check
+          name: uv lock --check
+          entry: uv lock --check
+          language: system
+          files: ^(pyproject\.toml|uv\.lock)$
+          pass_filenames: false
+          require_serial: true
+        - id: no-push-main
+          name: refuse pushes to main and non-fast-forward pushes
+          language: system
+          stages: [pre-push]
+          always_run: true
+          pass_filenames: false
+          entry: >-
+            bash -c 'if [ "${PRE_COMMIT_REMOTE_BRANCH:-}" = refs/heads/main ]; then
+            echo "no-push-main: refusing push to refs/heads/main" >&2; exit 1; fi;
+            if [ -n "${PRE_COMMIT_FROM_REF:-}" ] && [ -n "${PRE_COMMIT_TO_REF:-}" ] &&
+            ! git merge-base --is-ancestor "$PRE_COMMIT_FROM_REF" "$PRE_COMMIT_TO_REF"; then
+            echo "no-push-main: refusing non-fast-forward push" >&2; exit 1; fi'
+        - id: local-loop
+          name: local loop before every push (CLAUDE.md; Jeff, Y A-52)
+          language: system
+          stages: [pre-push]
+          always_run: true
+          pass_filenames: false
+          require_serial: true
+          entry: bash tools/local_loop.sh

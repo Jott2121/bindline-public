@@ -1,0 +1,46 @@
+{
+  "schema_version": "card/v0",
+  "card_id": "C-0101",
+  "title": "SYNTHETIC EXAMPLE: invoice matching, vendor agent, October pilot",
+  "task_class": "ap.invoice-match",
+  "owner_role": "AP-OPS",
+  "grade": "FIELD",
+  "performer": {
+    "model_family": "example-vendor",
+    "model": "invoice-agent",
+    "kind": "hosted",
+    "version": "invoice-agent@1.4.0@2026-10-01",
+    "version_status": "known"
+  },
+  "measured_at": "2026-11-02T00:00:00Z",
+  "expires_at": "2027-04-30T00:00:00Z",
+  "expiry_events": [
+    "performer_version_change",
+    "protocol_change"
+  ],
+  "provenance": {
+    "receipt_hash": "sha256:6ac2bc335a1b7e816944b5add7378a82066e26d3244ef25ed324b42228736b1b",
+    "sampling_protocol_hash": "sha256:1131ee784f102a50ffb7dbbcae88bf6d79318767717cc8b387b8d4a4acc9524d",
+    "org_scope": "SHARED-SVC/invoices"
+  },
+  "metrics": {
+    "success_at_80": {
+      "estimate": 0.85,
+      "ci_low": 0.7092,
+      "ci_high": 0.9294,
+      "n": 40,
+      "ci_method": "wilson"
+    },
+    "verify_minutes_median": 5.0,
+    "verify_minutes_p90": 11.0,
+    "rework_rate": {
+      "estimate": 0.2,
+      "ci_low": 0.1049,
+      "ci_high": 0.3476,
+      "n": 40,
+      "ci_method": "wilson"
+    }
+  },
+  "is_synthetic": true,
+  "notes": "SYNTHETIC kit example: invented figures, not a measurement. success_at_80 is the kit's definition: the reviewer kept the agent's output with at most 20% of it redone, as the hashed protocol fixes."
+}

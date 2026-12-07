@@ -1,0 +1,6 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-jeff-01,2026-10-31,2,jeff,jeff-approval,M1,W1-30,6,Y,PR-41,hands-on: tag prereg-v1-a3 signed and pushed (A-35) (18:41-18:47 UTC)
+H-20261031-opus-01,2026-10-31,2,opus,bot-attended,M1,W1-30,6,Y,PR-41,a3 tag commands; Mac part 1 steps; Remote Control tried (18:41-18:47 UTC)
+H-20261031-opus-05,2026-10-31,2,opus,bot-attended,M1,W1-30,3,Y,PR-41,Mac part 1: pull key; rerun; ten steps passed (18:55-18:58 UTC)
+H-20261031-opus-06,2026-10-31,2,opus,bot-attended,M1,W1-30,1,Y,PR-41,a3 tag recorded in ADR-0018 and AMENDMENTS (19:00-19:01 UTC)
+H-20261031-opus-09,2026-10-31,2,opus,bot-attended,M1,W1-30,1,Y,PR-41,a3 record committed; #48 pushed (19:03-19:04 UTC)

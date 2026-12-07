@@ -1,0 +1,6 @@
+{
+  "command": "t4.yml workflow_dispatch on main, run 47231268646: python -m tools.t4.run runner --first ../a --second ../b --image \"ubuntu-24.04 ${ImageVersion}\" --receipt ../t4-runner.json",
+  "commit": "b0e8ba32dd250c6b0bcd21a15cd984cfc36f11cf",
+  "created_utc": "2026-12-03T23:52:37Z",
+  "output_sha256": "080d3ad8bdf5be486b9aecd0f95ec87ab8cb190228234a29f458be04cd5f2bf7"
+}

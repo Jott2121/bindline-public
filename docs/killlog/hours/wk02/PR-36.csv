@@ -1,0 +1,9 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-11,2026-10-29,2,opus,bot-attended,M7,W1-40,4,Y,PR-36,opened #57; bwrap sandbox with limits and harness faults (22:49-22:53 UTC)
+H-20261030-opus-01,2026-10-30,2,opus,bot-attended,M7,W1-40,3,Y,PR-36,Jeff's defaults: source-reading ban; thinking off recorded (00:00-00:03 UTC)
+H-20261030-opus-05,2026-10-30,2,opus,bot-attended,M7,W1-40,2,Y,PR-36,PR-38 opened; Fable's #57 round-2 minors folded in (00:10-00:12 UTC)
+H-20261030-fable-01,2026-10-30,2,fable,unattended-agent,M7,W1-40,9,N,PR-35,round 2 of #57 at 09edf02: sign-off and 4 minors (00:00-00:09 UTC)
+H-20261030-fable-02,2026-10-30,2,fable,unattended-agent,M7,W1-40,18,N,PR-36,review of #58 at 15e0198: blocked on B-1 and B-2 (00:12-00:30 UTC)
+H-20261030-opus-10,2026-10-30,2,opus,bot-attended,M7,W1-40,8,Y,PR-36,#62 opened; CLI read; Y A-36 noted; #58 B-1 and B-2 fixed (00:27-00:35 UTC)
+H-20261030-fable-03,2026-10-30,2,fable,unattended-agent,M7,W1-40,15,N,PR-36,round 2 of #58 at 5226417: sign-off and 3 minors (00:39-00:54 UTC)
+H-20261030-opus-11,2026-10-30,2,opus,bot-attended,M7,W1-40,22,Y,PR-36,#58 sign-off taken; PR-36b fixes m-5 m-6 m-7 (00:35-00:57 UTC)

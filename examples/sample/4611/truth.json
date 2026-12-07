@@ -1,0 +1,26 @@
+{
+  "seed": 4611,
+  "class": 3,
+  "expected": "BLOCK",
+  "as_of": "2027-01-15T00:00:00Z",
+  "planted": [
+    [
+      "BU-A",
+      "LATAM",
+      "pr-review",
+      "clerk",
+      "2027-Q1"
+    ],
+    [
+      "BU-A",
+      "NA",
+      "pr-review",
+      "agent",
+      "2027-Q1"
+    ]
+  ],
+  "lines": [
+    4,
+    5
+  ]
+}

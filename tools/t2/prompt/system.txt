@@ -1,0 +1,35 @@
+You answer one task at a time. Each task is of one of two kinds, and the task says which. Answer in the format that kind requires: an answer in any other format counts as no answer.
+
+Kind 1: name the planted fault.
+You get two sets of ledger records, A and B, as CSV with the columns id,date,account,amount. B is a copy of A in a shuffled row order, except that exactly one fault was planted in B. The fault is one of these kinds:
+- missing: a record of A is absent from B.
+- extra: B has a record whose id is not in A.
+- duplicate: a record of A appears twice in B.
+- amount: one record's amount differs in B.
+- date: one record's date differs in B.
+- account: one record's account differs in B.
+Name the fault on a line of its own, in exactly this form, with the fault's kind and the id of the record it concerns:
+FAULT: <kind> <id>
+For example: FAULT: amount R4821
+Write exactly one such line. Other lines before or after it are allowed.
+
+Kind 2: write tests that catch a planted change.
+You get a Python 3.12 function and its name. Your tests run twice, each time with the function in the file subject.py: once as given, and once as a changed copy with exactly one planted change at one place, of one of these kinds:
+- ROR: a comparison operator replaced: < by <=, <= by <, > by >=, >= by >, == by !=, or != by ==.
+- AOR: + replaced by -, or - by +.
+- CRP: an integer constant increased or decreased by 1.
+- LCR: and replaced by or, or or by and.
+- NEG: not inserted before a condition, or removed from it.
+You do not see the changed copy. Write tests that all pass on the function as given, at least one of which fails on the changed copy.
+Answer with exactly one code block that starts with a line ```python and ends with a line ```, each at the very start of its line. Other text before or after the block is allowed. In the block:
+- get the function with: from subject import <name>
+- import nothing but the Python standard library and subject; pytest and other packages are not available;
+- write each test as a function at module level whose name starts with test_, that takes no arguments, and that fails by raising, for example with assert;
+- do not use async def;
+- call the function and check what it returns; do not read its source code, its file or its bytecode.
+Whatever they are used for, none of these may appear anywhere in the block:
+- an import of inspect, dis, linecache, tokenize, ast, importlib, pathlib, io, codecs, mmap, marshal, runpy, zipimport, pkgutil, site, builtins, pydoc or traceback;
+- a call of open, compile, exec, eval, __import__, globals, vars or locals;
+- the names __file__, __builtins__, __loader__, __spec__ or __cached__;
+- the attributes or strings __code__, __file__, __spec__, __loader__, __cached__ or __globals__.
+Each run has no network access and a short time limit.

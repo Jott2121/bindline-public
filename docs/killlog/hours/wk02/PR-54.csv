@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-33,2026-10-31,2,opus,bot-attended,M8,W1-40,9,Y,PR-54,gate step 4b: invariants i iii vii viii; #76 minors (23:07-23:16 UTC)
+H-20261031-opus-35,2026-10-31,2,opus,bot-attended,M8,W1-40,3,Y,PR-54,Fable B1 B2 and minors on #77 (23:24-23:27 UTC)
+H-20261031-fable-08,2026-10-31,2,fable,unattended-agent,M8,W1-40,5,N,PR-54,#77 r1 blocked: GI-02 vacuous and seed wording (23:13-23:18 UTC)

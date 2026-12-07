@@ -1,0 +1,9 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261120-opus-01,2026-11-20,5,opus,bot-attended,M8,W1-40,14,Y,,#210 T4 job built and opened (13:00-13:14 UTC)
+H-20261120-jeff-01,2026-11-20,5,jeff,jeff-approval,M8,W1-40,1,Y,,"""Y A-97"" in advance: #210 at the head Fable signs (13:01 UTC)"
+H-20261120-fable-01,2026-11-20,5,fable,unattended-agent,M8,W1-40,12,N,,"#210: review, own loop (13:13-13:25 UTC)"
+H-20261120-jeff-02,2026-11-20,5,jeff,jeff-approval,M8,W1-40,1,Y,,"""Y A-98 Y A-99"" in advance: T6(i) run 1, T4 run (13:13 UTC)"
+H-20261120-opus-02,2026-11-20,5,opus,bot-attended,M8,W1-40,11,Y,,#210 fixes 8d829b0; review posted (13:24-13:35 UTC)
+H-20261120-fable-02,2026-11-20,5,fable,unattended-agent,M8,W1-40,1,N,,"#210: fix check, sign-off (13:34-13:35 UTC)"
+H-20261120-jeff-03,2026-11-20,5,jeff,jeff-approval,M8,W1-40,1,Y,,"""Y A-97"": #210 at 8d829b0 (21:02 UTC)"
+H-20261120-opus-03,2026-11-20,5,opus,bot-attended,M8,W1-40,1,Y,,#210 merged on Y A-97 (21:02-21:03 UTC)

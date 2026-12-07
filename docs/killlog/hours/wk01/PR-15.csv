@@ -1,0 +1,11 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261021-jeff-02,2026-10-21,1,jeff,jeff-approval,A2,W1-39,1,Y,PR-15,"D5 ""lets not set dates, rather let the build progress based on build speed"""
+H-20261021-opus-03,2026-10-21,1,opus,bot-attended,A2,W1-39,8,Y,PR-15,D5 roadmap stages; ADR-0014; ADR-0006 closed; T5 flag (03:02-03:10 UTC)
+H-20261021-elon-01,2026-10-21,1,elon,bot-attended,M1,W1-08,3,Y,PR-13,operator squash-merged #26 (D4) as cef1503 on Jeff's Y A-16 (03:23 UTC)
+H-20261021-opus-07,2026-10-21,1,opus,bot-attended,A2,W1-39,22,Y,PR-15,Fable D5 blockers 1-4 and minors; ADR-0014; amendment note (03:24-03:46 UTC)
+H-20261021-opus-15,2026-10-21,1,opus,bot-attended,A2,W1-39,16,Y,PR-15,align D5 docs with A-0001; A-0002 Q (08:14-08:30 UTC; ends moved off opus-14/16)
+H-20261021-opus-20,2026-10-21,1,opus,bot-attended,A2,W1-39,12,Y,PR-15,A-0001 Change 3 (repo_hid) in D5 docs; Fable r3 minors (13:45-13:57 UTC)
+H-20261021-opus-23,2026-10-21,1,opus,bot-attended,A2,W1-39,4,Y,PR-15,align D5 docs with A-0002; K5 row (14:42-14:46 UTC; start moved off opus-22)
+H-20261021-jeff-08,2026-10-21,1,jeff,jeff-approval,M1,W1-29,1,Y,PR-19,"""Y A-24"" 15:52Z; merge approval for #34 (A-0002)"
+H-20261021-elon-08,2026-10-21,1,elon,bot-attended,M1,W1-29,2,Y,PR-19,#34 squash-merged as d499c8e on Y A-24 (15:53 UTC)
+H-20261021-opus-24,2026-10-21,1,opus,bot-attended,A2,W1-39,4,Y,PR-15,Fable r5 minor 1 (K6' coverage) and 4 (trims); merge SHAs (15:54-15:58 UTC)

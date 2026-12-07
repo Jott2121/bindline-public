@@ -1,0 +1,3 @@
+# The frozen frontier settings (design G-8 items 26 and 29): no [limits], since T3(1)'s region is
+# empty (ADR-0022).
+hours_per_fte_quarter = 487.5

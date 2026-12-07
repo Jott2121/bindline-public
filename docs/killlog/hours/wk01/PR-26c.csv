@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261022-opus-08,2026-10-22,1,opus,bot-attended,M3,W1-40,40,Y,PR-26c,mac_session.py part1/part2; runbook; flags A33-F1-F4 (04:10-04:50 UTC)

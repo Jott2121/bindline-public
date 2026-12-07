@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-03,2026-10-18,1,engineer,unattended-agent,M1,W1-09b,5,N,PR-03b,restored metadata/history/enrol from PR 3; was logged as 35

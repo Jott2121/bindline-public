@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-34,2026-10-31,2,opus,bot-attended,M8,W1-40,6,Y,PR-55,gate step 4c: blocked_claims.html headline and disposition bar (23:17-23:23 UTC)
+H-20261031-opus-38,2026-10-31,2,opus,bot-attended,M8,W1-40,1,Y,PR-55,Fable sign-off records on #77 #78; review of #79 #80 launched (23:39-23:40 UTC)
+H-20261031-fable-09,2026-10-31,2,fable,unattended-agent,M8,W1-40,8,N,PR-55,#77 r2 and #78 r1: both sign-off (23:27-23:35 UTC)

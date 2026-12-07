@@ -1,0 +1,46 @@
+{
+  "schema_version": "card/v0",
+  "card_id": "C-0102",
+  "title": "SYNTHETIC EXAMPLE: new-hire packs, vendor agent, October pilot",
+  "task_class": "hr.onboarding-pack",
+  "owner_role": "TALENT-OPS",
+  "grade": "FIELD",
+  "performer": {
+    "model_family": "example-vendor",
+    "model": "onboarding-agent",
+    "kind": "hosted",
+    "version": "onboarding-agent@2.1.0@2026-09-20",
+    "version_status": "known"
+  },
+  "measured_at": "2026-11-02T00:00:00Z",
+  "expires_at": "2027-04-30T00:00:00Z",
+  "expiry_events": [
+    "performer_version_change",
+    "protocol_change"
+  ],
+  "provenance": {
+    "receipt_hash": "sha256:2ac772bb7d27b971bd5d26a8c1e0f87564fbe3ffba683d4082f30dd7cb0fbd64",
+    "sampling_protocol_hash": "sha256:3e824351502da023d55d8cd89933d4780a37fd12701b333ffd4aa947105f1e24",
+    "org_scope": "SHARED-SVC/onboarding"
+  },
+  "metrics": {
+    "success_at_80": {
+      "estimate": 0.75,
+      "ci_low": 0.598,
+      "ci_high": 0.8582,
+      "n": 40,
+      "ci_method": "wilson"
+    },
+    "verify_minutes_median": 10.5,
+    "verify_minutes_p90": 16.0,
+    "rework_rate": {
+      "estimate": 0.275,
+      "ci_low": 0.161,
+      "ci_high": 0.4284,
+      "n": 40,
+      "ci_method": "wilson"
+    }
+  },
+  "is_synthetic": true,
+  "notes": "SYNTHETIC kit example: invented figures, not a measurement. success_at_80 is the kit's definition: the reviewer kept the agent's output with at most 20% of it redone, as the hashed protocol fixes."
+}

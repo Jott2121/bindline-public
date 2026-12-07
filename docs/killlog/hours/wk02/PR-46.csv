@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-19,2026-10-31,2,opus,bot-attended,M3,W1-40,15,Y,PR-46,Elon CI prompt; seven merges; Mac part 2 recorded (21:43-21:58 UTC)
+H-20261031-opus-21,2026-10-31,2,opus,bot-attended,M3,W1-40,7,Y,PR-46,d08 red on main after #48: fixed; d08b added (22:08-22:15 UTC)

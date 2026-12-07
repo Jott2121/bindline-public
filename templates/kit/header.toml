@@ -1,0 +1,20 @@
+# The card header for `bindline cards measure`: what the trial log cannot know.
+card_id = "C-0101"                      # C- and four digits, unique in your card folder
+title = "Invoice matching, vendor agent, Q4 pilot"
+task_class = "ap.invoice-match"         # declared in rules/task_classes.toml, or one of the five
+owner_role = "AP-OPS"                   # the team that owns the evidence
+grade = "FIELD"                         # FIELD: your own work; LAB: a controlled harness
+org_scope = "SHARED-SVC/invoices"       # FIELD only: where the pilot ran
+# harness_commit = "<40-hex commit>"    # LAB only, in place of org_scope
+measured_at = "2026-11-02T00:00:00Z"    # at or after the last sampled item
+expires_at = "2027-04-30T00:00:00Z"     # FIELD at most 180 days later, LAB at most 90
+expiry_events = ["performer_version_change", "protocol_change"]
+is_synthetic = false
+notes = ""
+
+[performer]
+model_family = "example-vendor"
+model = "invoice-agent"
+kind = "hosted"                         # hosted, local or population
+version = "invoice-agent@1.4.0@2026-10-01"  # hosted: <model>@<client version>@<date>
+version_status = "known"                # an unknown version makes the card PRIOR: record it

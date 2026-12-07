@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-04,2026-10-18,1,engineer,unattended-agent,A2,W1-06,10,N,PR-05a,ADR template + ADR-0001..0006 + index from the five source documents
+H-20261018-engineer-06,2026-10-18,1,engineer,unattended-agent,A2,W1-06,1,N,PR-05a,ADR-0006 clause on Jeff's hands-on minutes (c96f1f8)

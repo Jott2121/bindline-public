@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261108-jeff-04,2026-11-08,4,jeff,jeff-approval,M6,W1-40,1,Y,PR-92,"""Y A-51"": ADR-0024 T3(2) fail; merged as PR-91 (18:32 UTC)"
+H-20261108-jeff-05,2026-11-08,4,jeff,jeff-approval,M4,W1-40,1,Y,PR-92,"""defaults"": the seven T1 adapter choices (18:34 UTC)"
+H-20261108-opus-09,2026-11-08,4,opus,bot-attended,M4,W1-40,19,Y,PR-92,T1 adapter design doc and Fable fixes; ADR-0024 doc notes (18:33-18:52 UTC)

@@ -1,0 +1,10 @@
+row_type,bu,region,work_stream,job_family,quarter,headcount,unit,baseline,claimed_saving,claim_owner,claim_type,card_ids,saved_in,demand_basis,reviewer_pool,planned_reviewer_fte,agent_volume
+bu_total,FIN-OPS,*,*,*,2027-Q1,135,FTE,135,17,,,,,,,,
+cell,FIN-OPS,EU,reconciliation,analyst,2027-Q1,24,FTE,24,3,BU-OPS,hours-capacity,C-0001,,,,,
+cell,FIN-OPS,EU,reconciliation,lead,2027-Q1,20,FTE,20,2,BU-OPS,hours-capacity,C-0001,,,,,
+cell,FIN-OPS,EU,pr-review,engineer,2027-Q1,18,FTE,18,2,BU-OPS,hours-capacity,C-0002,,,,,
+cell,FIN-OPS,EU,triage,agent,2027-Q1,30,FTE,30,4,BU-OPS,hours-capacity,C-0003,,,,,
+cell,FIN-OPS,EU,reconciliation,clerk,2027-Q1,12,FTE,12,2,BU-OPS,hours-capacity,C-0004,,,,,
+cell,FIN-OPS,EU,reconciliation,intern,2027-Q1,6,FTE,6,1,BU-OPS,hours-capacity,C-0001,,,,,
+cell,FIN-OPS,EU,reconciliation,senior-analyst,2027-Q1,15,FTE,15,2,BU-OPS,fte-reduction,C-0001,,C-0003,,,
+cell,FIN-OPS,EU,reconciliation,manager,2027-Q1,10,FTE,10,1,BU-OPS,hours-capacity,C-0001,FIN-OPS/EU/reconciliation/analyst,,,,

@@ -1,0 +1,8 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261019-jeff-18,2026-10-19,1,jeff,jeff-approval,M3,W1-26,1,Y,PR-11b,droplet details and the question of agent access
+H-20261019-opus-34,2026-10-19,1,opus,bot-attended,M3,W1-26,2,Y,PR-11b,droplet risks and AIDev memory measured (19:27-19:29 UTC)
+H-20261019-opus-35,2026-10-19,1,opus,bot-attended,M3,W1-26,2,Y,PR-11b,SSH reachability tested and access options (21:50-21:52 UTC)
+H-20261019-jeff-19,2026-10-19,1,jeff,jeff-approval,M3,W1-26,1,Y,PR-11b,Q8 changed to the Mac
+H-20261019-opus-36,2026-10-19,1,opus,bot-attended,M3,W1-26,1,Y,PR-11b,ADR-0013 corrected to the Mac and PR opened (from 21:52 UTC)
+H-20261019-jeff-20,2026-10-19,1,jeff,jeff-approval,M3,W1-27,8,Y,PR-11b,hands-on Mac setup: token and clone and AIDev and smoke test (22:16-22:24 UTC)
+H-20261019-opus-37,2026-10-19,1,opus,bot-attended,M3,W1-27,8,Y,PR-11b,guided the Mac setup and read the smoke test (22:16-22:24 UTC)

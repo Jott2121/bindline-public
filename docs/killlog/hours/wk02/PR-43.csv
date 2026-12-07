@@ -1,0 +1,5 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-10,2026-10-31,2,opus,bot-attended,M1,W1-08,7,Y,PR-43,Jeff status and progress; A-37: light review and session rows (19:04-19:11 UTC)
+H-20261031-opus-12,2026-10-31,2,opus,bot-attended,M1,W1-08,2,Y,PR-43,Fable B-1 on #66: closed light-review list; minors folded in (19:14-19:16 UTC)
+H-20261031-opus-14,2026-10-31,2,opus,bot-attended,M1,W1-08,1,Y,PR-43,Fable round 2 on #66: hour rows only; weekly roll-up defined (19:23-19:24 UTC)
+H-20261031-opus-16,2026-10-31,2,opus,bot-attended,M1,W1-08,1,Y,PR-43,Fable round 3 on #66: no light review of rolled-up weeks (19:31-19:32 UTC)

@@ -1,0 +1,33 @@
+bindline
+Copyright 2026 Jeff Otterson
+
+Licensed under the Apache License, Version 2.0.
+
+Data notices
+
+The T1 field panel draws on the AIDev dataset (hao-li/AIDev on Hugging Face, the revision
+pinned in data-manifests/aidev.json) and on pull-request outcomes read from the GitHub API
+under GitHub's terms. The dataset's card names a cc-by-4.0 licence, and each source repository
+keeps its own licence. This repository redistributes no PR text, code, diff, review comment or
+person's login from either source: only aggregates per repository-month and HMAC'd identifiers
+(docs/data/data-card.md, section 2). The dataset's citation is in docs/data/data-card.md.
+
+Third-party notices
+
+Bindline needs these packages at runtime. This section is generated from uv.lock by
+tools/release/third_party.py. Do not edit it by hand. Dev and test tools are not listed.
+
+  annotated-types 0.8.0: MIT
+  pydantic 2.14.4: MIT
+  pydantic-core 2.50.5: MIT
+  typing-extensions 4.16.0: PSF-2.0
+  typing-inspection 0.4.4: MIT
+
+The full licence text of each package is the file listed below, inside the package's
+wheel at <name>-<version>.dist-info/licenses/ (the PyPI distribution of that version).
+
+  annotated-types: LICENSE
+  pydantic: LICENSE
+  pydantic-core: LICENSE
+  typing-extensions: LICENSE
+  typing-inspection: LICENSE

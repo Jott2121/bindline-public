@@ -1,0 +1,6 @@
+{
+  "command": "uv run --locked python -m tools.t6.run --seeds tools/t6/seeds/run-1.txt --work <outside> --ci-log <ci job 142297079100 log> --ci-run https://github.com/Jott2121/bindline/actions/runs/46546087651/job/142297079100",
+  "commit": "053224172769d41d6299143224f06bf7d3eeef60",
+  "created_utc": "2026-12-01T00:41:31Z",
+  "output_sha256": "35770697e6921800f300b2c4bbbe72bd0a0a339ea9fea5538538b2738f619154"
+}

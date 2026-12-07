@@ -1,0 +1,21 @@
+# Closed vocabulary: owner roles (plan §3.2). An id is a role or org-unit code, never a person's
+# name. src/bindline/cards/model.py repeats these ids as a Literal, and
+# tests/unit/test_vocab_sync.py checks that the two match. Adding an id is a PR. A deployment
+# declares its own roles in its rules folder's task_classes.toml instead (bindline.cards.classes).
+entries:
+  - id: FPA
+    definition: financial planning and analysis
+  - id: HR-WFP
+    definition: HR workforce planning
+  - id: BU-OPS
+    definition: business-unit operations
+  - id: PLATFORM
+    definition: IT and platform
+  - id: FINOPS
+    definition: cloud and technology cost management
+  - id: LEGAL
+    definition: legal
+  - id: IAUDIT
+    definition: internal audit
+  - id: LAB-HARNESS
+    definition: the project's own lab harness

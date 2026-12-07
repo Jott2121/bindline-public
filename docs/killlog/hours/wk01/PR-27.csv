@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261022-elon-04,2026-10-22,1,elon,bot-attended,M7,W1-40,1,Y,PR-25,delegated merge per D4 (Elon+Fable): #42 squash-merged as 4aa2a09 (04:34 UTC)
+H-20261022-jeff-02,2026-10-22,1,jeff,jeff-approval,M3,W1-40,1,Y,PR-26a,"""Y A-33d"" 14:12Z: keyed page hashes; one sorted list"
+H-20261022-elon-05,2026-10-22,1,elon,bot-attended,M1,W1-08,8,Y,,box sandbox rebuilt after the reboot (13:57-14:05 UTC)

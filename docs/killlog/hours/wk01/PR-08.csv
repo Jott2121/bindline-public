@@ -1,0 +1,18 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261019-fable-01,2026-10-19,1,fable,unattended-agent,M1,W1-23a,16,N,PR-08,refute-first review a1: COMMON + T1 + ADR-0009; 18 findings (15:00-15:16 UTC)
+H-20261019-opus-09,2026-10-19,1,opus,bot-attended,M1,W1-25,4,Y,PR-08,a1 counts re-measured; dispositions written (15:16-15:20 UTC)
+H-20261019-jeff-06,2026-10-19,1,jeff,jeff-approval,M1,W1-16,1,Y,PR-08,a1 calls: 2-month post-window; pull a_r-7; FIELD-OSS pin reading; keep A1 pool
+H-20261019-fable-02,2026-10-19,1,fable,unattended-agent,M1,W1-23a,20,N,PR-08,refute-first review a2: T2 + T3; 19 findings (15:06-15:26 UTC)
+H-20261019-opus-10,2026-10-19,1,opus,bot-attended,M1,W1-25,8,Y,PR-08,a1 fixes to T1; a2 checks re-run; a2 dispositions written (15:21-15:29 UTC)
+H-20261019-jeff-07,2026-10-19,1,jeff,jeff-approval,M1,W1-16,1,Y,PR-08,a2 calls: N 200; API-if-approved branch; periodic spike; fixed buffer; 5% cap
+H-20261019-opus-11,2026-10-19,1,opus,bot-attended,M1,W1-25,5,Y,PR-08,section-a dispositions applied to protocols and ADR-0009 (15:49-15:54 UTC)
+H-20261019-opus-12,2026-10-19,1,opus,bot-attended,M1,W1-16,2,Y,PR-08,PR-08 draft opened; Fable check launched; H-3 list built (15:54-15:56 UTC)
+H-20261019-jeff-08,2026-10-19,1,jeff,jeff-approval,M1,W1-16,2,Y,PR-08,H-3 batch 1 signed: Y H-3 (39 values; 15:56-15:58 UTC)
+H-20261019-opus-13,2026-10-19,1,opus,bot-attended,M1,W1-16,1,Y,PR-08,sign-off record written for batch 1 (15:58-15:59 UTC)
+H-20261019-fable-03,2026-10-19,1,fable,unattended-agent,M1,W1-23a,9,N,PR-08,check of applied dispositions a3: 10 findings (15:57-16:06 UTC)
+H-20261019-opus-15,2026-10-19,1,opus,bot-attended,M1,W1-25,2,Y,PR-08,a3 key re-measured; a3 dispositions applied (16:05-16:07 UTC)
+H-20261019-fable-04,2026-10-19,1,fable,unattended-agent,M1,W1-23b,19,N,PR-08,refute-first review b: T4-T7; 20 findings (16:06-16:25 UTC)
+H-20261019-opus-16,2026-10-19,1,opus,bot-attended,M1,W1-25,3,Y,PR-08,b arithmetic re-checked; b dispositions written (16:24-16:27 UTC)
+H-20261019-jeff-09,2026-10-19,1,jeff,jeff-approval,M1,W1-21,2,Y,PR-08,b calls: one-sided u*; pool share; quits level; wage D 0.05 (reply 16:34 UTC)
+H-20261019-jeff-10,2026-10-19,1,jeff,jeff-approval,M1,W1-21,2,Y,PR-08,H-4 batch 2 signed: Y H-4 (29 values; 16:40-16:42 UTC)
+H-20261019-opus-19,2026-10-19,1,opus,bot-attended,M1,W1-21,1,Y,PR-08,batch-2 sign-off record written (from 16:42 UTC)

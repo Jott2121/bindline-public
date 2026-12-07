@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-opus-09,2026-11-03,3,opus,bot-attended,M5,W1-40,4,Y,PR-72,#100 merged; stage 5 sources read; prompt for Elon (02:50-02:54 UTC)
+H-20261103-opus-10,2026-11-03,3,opus,bot-attended,M5,W1-40,2,Y,PR-72,P3 and RM sections committed with house word replaced (02:55-02:57 UTC)
+H-20261103-opus-11,2026-11-03,3,opus,bot-attended,M5,W1-40,3,Y,PR-72,Fable B1 on #101: superseded parts named in the header (02:57-03:00 UTC)

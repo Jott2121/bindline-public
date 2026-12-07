@@ -1,0 +1,44 @@
+{
+  "schema_version": "card/v0",
+  "card_id": "C-0001",
+  "title": "SYNTHETIC EXAMPLE: faulted reconciliation, lab model A",
+  "task_class": "recon.faulted",
+  "owner_role": "LAB-HARNESS",
+  "grade": "LAB",
+  "performer": {
+    "model_family": "example-family-a",
+    "model": "lab-model-a",
+    "kind": "local",
+    "version": "2026-10-01",
+    "version_status": "known"
+  },
+  "measured_at": "2026-10-20T00:00:00Z",
+  "expires_at": "2027-01-18T00:00:00Z",
+  "expiry_events": [
+    "performer_version_change",
+    "protocol_change"
+  ],
+  "provenance": {
+    "receipt_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "sampling_protocol_hash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "harness_commit": "2222222222222222222222222222222222222222"
+  },
+  "metrics": {
+    "success_at_80": {
+      "estimate": 0.72,
+      "ci_low": 0.63,
+      "ci_high": 0.8,
+      "n": 100,
+      "ci_method": "wilson"
+    },
+    "verify_minutes_median": 4.0,
+    "verify_minutes_p90": 9.5
+  },
+  "is_synthetic": true,
+  "notes": "Illustrative numbers. Not a measurement.",
+  "signed_by": {
+    "signer": "fpa-analyst-07",
+    "role": "FPA",
+    "signed_at": "2026-11-03T09:00:00Z"
+  }
+}

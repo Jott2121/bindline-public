@@ -1,0 +1,8 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-10,2026-10-29,2,opus,bot-attended,M7,W1-40,3,Y,PR-35,answer formats; static contract; time-out outcome; runner (22:46-22:49 UTC)
+H-20261029-opus-18,2026-10-29,2,opus,bot-attended,M7,W1-40,1,Y,PR-35,stack merges after #54 round 2; n-6 pointers in the design (23:11-23:12 UTC)
+H-20261029-fable-06,2026-10-29,2,fable,unattended-agent,M7,W1-40,11,N,PR-33,refute-first review of #55 at 279a311: sign-off and 3 minors (23:12-23:23 UTC)
+H-20261029-fable-07,2026-10-29,2,fable,unattended-agent,M7,W1-40,11,N,PR-34,refute-first review of #56 at 92bfa5b: sign-off and 6 minors (23:31-23:42 UTC)
+H-20261029-fable-08,2026-10-29,2,fable,unattended-agent,M7,W1-40,9,N,PR-35,refute-first review of #57 at b4ec33f: blocked on B-1 (23:47-23:56 UTC)
+H-20261029-opus-24,2026-10-29,2,opus,bot-attended,M7,W1-40,10,Y,PR-37,Gemma dry runs; thinking-off call sent to Jeff (23:46-23:56 UTC)
+H-20261029-opus-25,2026-10-29,2,opus,bot-attended,M7,W1-40,3,Y,PR-35,Fable B-1 and minors on #57: parse never raises (23:56-23:59 UTC)

@@ -1,0 +1,6 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-jeff-13,2026-11-03,3,jeff,jeff-approval,M6,W1-40,1,Y,PR-79,"""merge 107 when Fable signs off"" (21:39 UTC)"
+H-20261103-opus-28,2026-11-03,3,opus,bot-attended,M6,W1-40,2,Y,PR-79,Fable sign-off on #107 at f251b07; #107 merged (21:48-21:50 UTC)
+H-20261106-jeff-01,2026-11-06,3,jeff,jeff-approval,M5,W1-40,1,Y,PR-79,"""Alright let's continue"": step 3 freeze ADR (06:17 UTC)"
+H-20261106-opus-01,2026-11-06,3,opus,bot-attended,M5,W1-40,3,Y,PR-79,ADR-0020 frontier hash; Fable m-1 to m-4 on #107 (06:18-06:21 UTC)
+H-20261106-opus-02,2026-11-06,3,opus,bot-attended,M5,W1-40,1,Y,PR-79,Fable sign-off on #108 read; m-1 ADR wording and m-2 exit 4 (06:25-06:26 UTC)

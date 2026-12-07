@@ -1,0 +1,7 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261021-jeff-09,2026-10-21,1,jeff,jeff-approval,M1,W1-30,3,Y,PR-20,hands-on: tag prereg-v1-a1 signed and pushed (A-23) (tagged 14:54 UTC)
+H-20261021-jeff-10,2026-10-21,1,jeff,jeff-approval,M1,W1-30,3,Y,PR-20,hands-on: tag prereg-v1-a2 signed and pushed (A-24) (tagged 15:57 UTC)
+H-20261021-jeff-11,2026-10-21,1,jeff,jeff-approval,A2,W1-39,1,Y,PR-15,"""Y A-18"" 16:23Z; merge approval for #28 (D5, ADR-0014)"
+H-20261021-elon-09,2026-10-21,1,elon,bot-attended,A2,W1-39,2,Y,PR-15,#28 squash-merged as 5b0df28 on Y A-18 (16:24 UTC)
+H-20261021-elon-10,2026-10-21,1,elon,bot-attended,M1,W1-08,9,Y,,box sandbox rebuilt after the reboot (16:26-16:35 UTC; start moved off elon-09)
+H-20261021-opus-25,2026-10-21,1,opus,bot-attended,M1,W1-30,8,Y,PR-20,"ADR-0015/0016 tags; 0014, roadmap wording; 2 overlaps fixed (16:27-16:35 UTC)"

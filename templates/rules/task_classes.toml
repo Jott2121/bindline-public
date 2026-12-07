@@ -1,0 +1,16 @@
+# Each work stream in the plan maps to one task class (vocab/task_class.yaml).
+[work_streams]
+reconciliation = "recon.faulted"
+pr-review = "oss.pr-review"
+triage = "ticket.triage"
+
+# A deployment may declare its own task classes beside the five fixed ones (A-0006 Change 7),
+# each saying whether its LAB and FIELD cards need a sampling protocol. Quote dotted names:
+#
+# [classes]
+# "ap.invoice-match" = { sampling_protocol = true }
+#
+# It may also declare its own owner roles, each a role or team code with a definition:
+#
+# [owner_roles]
+# AP-OPS = "accounts payable operations"

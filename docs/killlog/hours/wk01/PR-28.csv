@@ -1,0 +1,6 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261022-jeff-03,2026-10-22,1,jeff,jeff-approval,M3,W1-40,1,Y,PR-26a,"""Y A-33"" ""Y A-33b"" ""Y A-33c"" 14:50Z: PR-26a to PR-26c"
+H-20261022-jeff-04,2026-10-22,1,jeff,jeff-approval,M1,W1-29,1,Y,PR-28,"""1. yes 2. yes."" ""Y A-35"" 14:50Z: A-0003, ADR-0018"
+H-20261022-elon-06,2026-10-22,1,elon,bot-attended,M1,W1-08,1,Y,PR-27,delegated merge per D4 (Elon+Fable): #47 squash-merged as 4b5b312 (14:48 UTC)
+H-20261022-elon-07,2026-10-22,1,elon,bot-attended,M3,W1-40,3,Y,PR-26a,"#44 da010ed, #45 050d48e, #46 001dd34 squash-merged on Y A-33/b/c (14:50-14:55Z)"
+H-20261022-opus-11,2026-10-22,1,opus,bot-attended,M1,W1-29,12,Y,PR-28,"A-0003, manifest line 13, ADR-0018; no spdx column; m-1-m-3 (14:55-15:07 UTC)"

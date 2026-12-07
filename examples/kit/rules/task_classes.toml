@@ -1,0 +1,12 @@
+# The kit example's vocabulary: two declared task classes and two declared teams.
+[work_streams]
+invoices = "ap.invoice-match"
+onboarding = "hr.onboarding-pack"
+
+[classes]
+"ap.invoice-match" = { sampling_protocol = true }
+"hr.onboarding-pack" = { sampling_protocol = true }
+
+[owner_roles]
+AP-OPS = "accounts payable operations"
+TALENT-OPS = "talent and onboarding operations"

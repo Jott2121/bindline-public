@@ -1,0 +1,71 @@
+{
+  "status": "Draft for the stage-4 smoke test. The pinned list of T2 line 56 is committed with the pre-run ADR, before the first scored call; it records the Claude tiers and the CLI checks too. The settings -np 1, --no-cache-prompt and cache_prompt false were added after the formal stage-4 smoke (#155): the H5 development runs are the first on them.",
+  "decisions": {
+    "thinking": "off for all five models (Jeff, 2026-10-30 00:01 UTC, \"Go with your defaults\")",
+    "two_sizes": "no: one size per local family, five models in all (T2 line 55; Jeff, 2026-11-01, \"2. no\")",
+    "source": "docs/t2/generator-design.md, T2G-F7"
+  },
+  "llama_cpp": {
+    "tag": "b11989",
+    "commit": "78febbad9d4fcb6d85d65207265c875f5aa1c1af",
+    "commit_date": "2026-10-29T10:14:11+02:00",
+    "build": "cmake -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF; GNU 13.3.0; Linux x86_64",
+    "binary": "llama-server",
+    "rebuilt": "2026-11-02 at this commit with this build command (GGML_NATIVE on, as before): the box moved to a CPU without AMX and the 2026-10-29 native binary stopped with SIGILL",
+    "host": {
+      "recorded": "2026-11-02 22:51 UTC, before the formal stage-4 smoke run; native builds are CPU-specific (Jeff, 2026-11-02: record the CPU and binary hash)",
+      "cpu_model": "Intel(R) Xeon(R) Processor @ 2.80GHz",
+      "cpu_flags_simd": ["avx", "avx2", "avx512_vnni", "avx512bw", "avx512cd", "avx512dq", "avx512f", "avx512vl", "f16c", "fma", "sse4_1", "sse4_2"],
+      "nproc": 4,
+      "sha256_note": "llama-server and every llama.cpp library it loads (ldd), by real file name; files built 2026-11-02 before the run",
+      "sha256": {
+        "llama-server": "5e25f8c6ed52e94db38ab442cda9c691aeb899cc246c5f71f9a7cb4e5711640f",
+        "libllama-server-impl.so": "9928fa67177c88754bbed453c5ccd7173701ede48a0fc29f06fb719385d64e8b",
+        "libllama-common.so.0.8.0": "ad64dfc71b88a4cedb1e023b87af7937e9e6bed62199acd002f2bd0a8783d988",
+        "libmtmd.so.0.8.0": "e15d6e99e063169cd5f413809588e9f4835df729aef88b02c8d2b7486be7f03f",
+        "libllama.so.0.8.0": "6902625ee87f68d72aad135afb60590b092a3690e309be144bff542943eb0e73",
+        "libggml.so.0.28.0": "dc44a83512d367c489b1a00f215e4f08cb025edfed8c4b6a8ab93b73039a0791",
+        "libggml-base.so.0.28.0": "d4409fb333aeb488c835c06afa451b7b601b736a18ad9e60cd66ab39827d9e99",
+        "libggml-cpu.so.0.28.0": "e6e626c853401e2dc2a67cbcb686a8b32605b0ec42ff1defe82d76ba339a96ed"
+      }
+    }
+  },
+  "settings": {
+    "server_args": ["--jinja", "-c", "16384", "-t", "4", "-np", "1", "--no-cache-prompt"],
+    "request": {
+      "temperature": 0,
+      "seed": 0,
+      "cache_prompt": false,
+      "stream": false,
+      "chat_template_kwargs": {"enable_thinking": false}
+    },
+    "timeout_seconds": 600,
+    "fault_retries": 2
+  },
+  "models": [
+    {
+      "id": "gemma-4-e4b-it-q4_k_m",
+      "developer": "Google",
+      "model_family": "Gemma",
+      "base_model": "google/gemma-4-E4B-it",
+      "licence": "apache-2.0",
+      "repo": "bartowski/google_gemma-4-E4B-it-GGUF",
+      "revision": "029e94146666900b08caf49a3b47b413dfa8ec66",
+      "file": "google_gemma-4-E4B-it-Q4_K_M.gguf",
+      "bytes": 5405170144,
+      "sha256": "d35a3aa7a6d47de237fd488bb6f7f3efd62908d828f85a63da0ee93acdbefe9f"
+    },
+    {
+      "id": "qwen3.5-4b-q4_k_m",
+      "developer": "Alibaba",
+      "model_family": "Qwen",
+      "base_model": "Qwen/Qwen3.5-4B",
+      "licence": "apache-2.0",
+      "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+      "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+      "file": "Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+      "bytes": 3013027808,
+      "sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983"
+    }
+  ]
+}

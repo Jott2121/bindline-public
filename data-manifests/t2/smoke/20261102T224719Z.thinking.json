@@ -1,0 +1,33 @@
+{
+  "check": "thinking off (enable_thinking=false), stage-4 checklist",
+  "prompt": "Reply with the single word OK.",
+  "utc": "2026-11-02T22:47:19Z",
+  "local_models_json_sha256": "2c8ab207b4236d7aed1c39860ccba6ec50590c46987b15df8c2e7bbf477c5ef3",
+  "results": [
+    {
+      "model": "gemma-4-e4b-it-q4_k_m",
+      "message_keys": [
+        "content",
+        "role"
+      ],
+      "content": "OK",
+      "reasoning_content": null,
+      "think_tag_in_content": false,
+      "completion_tokens": 2,
+      "seconds": 1.1
+    },
+    {
+      "model": "qwen3.5-4b-q4_k_m",
+      "message_keys": [
+        "content",
+        "role"
+      ],
+      "content": "OK",
+      "reasoning_content": null,
+      "think_tag_in_content": false,
+      "completion_tokens": 2,
+      "seconds": 1.7
+    }
+  ],
+  "pass": true
+}

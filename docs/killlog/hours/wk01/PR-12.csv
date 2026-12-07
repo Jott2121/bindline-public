@@ -1,0 +1,5 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261019-opus-26,2026-10-19,1,opus,bot-attended,A2,W1-20,1,Y,PR-12,W1-20: ADR-0003 and 0004 reviewed with no edits; 0001-0004 set Accepted
+H-20261019-opus-27,2026-10-19,1,opus,bot-attended,M1,W1-32,3,Y,PR-12,PR-12 opened: ADR-0010 drafted with freeze values PENDING (18:01-18:05 UTC)
+H-20261019-jeff-14,2026-10-19,1,jeff,jeff-approval,M1,W1-32,1,Y,PR-12,decision 6 yes: set the six other merged ADRs to Accepted
+H-20261019-opus-28,2026-10-19,1,opus,bot-attended,M1,W1-32,1,Y,PR-12,ADR-0006 0007 0008 0011 0012 0013 set Accepted (18:08-18:09 UTC)

@@ -1,0 +1,8 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261106-jeff-02,2026-11-06,3,jeff,jeff-approval,M1,W1-40,1,Y,PR-82,"""merge 94 when Fable signs off"" (16:20 UTC)"
+H-20261106-opus-03,2026-11-06,3,opus,bot-attended,M1,W1-40,5,Y,PR-82,#94 brought up to main; Fable review; #94 merged (16:20-16:25 UTC)
+H-20261106-jeff-03,2026-11-06,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-82,"""merge the A-0004 PR when Fable signs off"" (16:41 UTC)"
+H-20261106-jeff-04,2026-11-06,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-82,"""yes, start gate step 6"" (16:44 UTC)"
+H-20261106-opus-04,2026-11-06,3,opus,bot-attended,M8,W1-40,1,Y,PR-82,step 6 inputs; defaults asked; count once with engineer-41 (16:44-16:47 UTC)
+H-20261106-jeff-05,2026-11-06,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-82,"""defaults"": gate step 6 items 23 to 29 (16:47 UTC)"
+H-20261106-opus-05,2026-11-06,3,opus,bot-attended,M8,W1-40,6,Y,PR-82,gate step 6a; count once with engineer-43 and -42 (16:47-16:55 UTC)

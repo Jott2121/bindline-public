@@ -1,0 +1,5 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261022-elon-03,2026-10-22,1,elon,bot-attended,M3,W1-40,1,Y,PR-24,delegated merge per D4 (Elon+Fable): #43 squash-merged as 50453d2 (02:30 UTC)
+H-20261022-opus-06,2026-10-22,1,opus,bot-attended,M3,W1-40,55,Y,PR-26a,S34-F9 Bot check; github-pull.json writer; dev export (02:35-03:30 UTC)
+H-20261022-opus-09,2026-10-22,1,opus,bot-attended,M3,W1-40,15,Y,PR-26a,Fable B1: no per-repo fetch times in pull JSON or repos.csv (13:48-14:03 UTC)
+H-20261022-opus-10,2026-10-22,1,opus,bot-attended,M3,W1-40,5,Y,PR-26a,Y A-33d: keyed sorted page hashes; Fable m1/m3-m5 (14:13-14:18 UTC)

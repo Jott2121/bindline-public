@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-20,2026-10-31,2,opus,bot-attended,M8,W1-40,10,Y,PR-47,gate step 1: plan file parser; refusals; GP tests (21:58-22:08 UTC)
+H-20261031-opus-22,2026-10-31,2,opus,bot-attended,M8,W1-40,1,Y,PR-47,gate step 1 lint; Fable #67 minors in design (22:15-22:16 UTC)
+H-20261031-opus-25,2026-10-31,2,opus,bot-attended,M8,W1-40,2,Y,PR-47,CI notes #69-#72; Fable B-1 on #70: ASCII digits; m-1 to m-4 (22:22-22:24 UTC)

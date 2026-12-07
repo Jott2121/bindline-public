@@ -1,0 +1,17 @@
+row_type,bu,region,work_stream,job_family,quarter,headcount,unit,baseline,claimed_saving,claim_owner,claim_type,card_ids,saved_in,demand_basis,reviewer_pool,planned_reviewer_fte,agent_volume
+bu_total,BU-A,*,*,*,2027-Q1,161,FTE,161,13,,,,,,,,
+cell,BU-A,EU,drafting,analyst,2027-Q1,34,FTE,34,3,FPA,hours-capacity,C-0615,,,P-A1,5.7,18320
+cell,BU-A,NA,triage,clerk,2027-Q1,31,FTE,31,4,BU-OPS,hours-capacity,C-0614,,,P-A2,5.4,37687
+cell,BU-A,APAC,triage,specialist,2027-Q1,10,FTE,10,5,FPA,hours-capacity,C-0614,,,,,
+cell,BU-A,EU,recon,lead,2027-Q1,35,FTE,35,0,,,,,,,,
+cell,BU-A,APAC,recon,agent,2027-Q1,31,FTE,31,0,,,,,,,,
+cell,BU-A,LATAM,pr-review,specialist,2027-Q1,20,FTE,20,1,BU-OPS,hours-capacity,C-0613,,,,,
+bu_total,BU-B,*,*,*,2027-Q1,303,FTE,303,11,,,,,,,,
+cell,BU-B,NA,recon,lead,2027-Q1,45,FTE,45,3,FPA,hours-capacity,C-0611,,,,,
+cell,BU-B,NA,triage,manager,2027-Q1,44,FTE,44,4,BU-OPS,hours-capacity,C-0614,,,,,
+cell,BU-B,LATAM,pr-review,lead,2027-Q1,10,FTE,10,1,FINOPS,hours-capacity,C-0613,,,,,
+cell,BU-B,NA,testgen,reviewer,2027-Q1,34,FTE,34,1,FINOPS,hours-capacity,C-0612,,,,,
+cell,BU-B,APAC,testgen,lead,2027-Q1,49,FTE,49,2,FINOPS,hours-capacity,C-0612,,,,,
+cell,BU-B,LATAM,testgen,lead,2027-Q1,36,FTE,36,0,,,,,,,,
+cell,BU-B,EU,drafting,clerk,2027-Q1,39,FTE,39,0,,,,,,,,
+cell,BU-B,APAC,pr-review,clerk,2027-Q1,46,FTE,46,0,,,,,,P-B8,1.2,1311

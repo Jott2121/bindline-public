@@ -1,0 +1,31 @@
+# Data never lives in git
+data/
+!tools/data/
+!docs/data/
+*.parquet
+*.sqlite
+*.jsonl.gz
+# A probe receipt being written (tools/t2/probe.py); never committed
+data-manifests/t2/cli/.write-*.tmp
+
+# Output of the README quickstart
+/out/
+
+# Secrets
+.env*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+*.egg-info/
+.hypothesis/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/

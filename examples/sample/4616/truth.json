@@ -1,0 +1,18 @@
+{
+  "seed": 4616,
+  "class": 4,
+  "expected": "FLAG",
+  "as_of": "2027-01-15T00:00:00Z",
+  "planted": [
+    [
+      "BU-A",
+      "EU",
+      "drafting",
+      "analyst",
+      "2027-Q1"
+    ]
+  ],
+  "lines": [
+    3
+  ]
+}

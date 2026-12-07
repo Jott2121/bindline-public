@@ -1,0 +1,18 @@
+{
+  "seed": 4606,
+  "class": 2,
+  "expected": "BLOCK",
+  "as_of": "2027-01-15T00:00:00Z",
+  "planted": [
+    [
+      "BU-C",
+      "APAC",
+      "drafting",
+      "reviewer",
+      "2027-Q1"
+    ]
+  ],
+  "lines": [
+    16
+  ]
+}

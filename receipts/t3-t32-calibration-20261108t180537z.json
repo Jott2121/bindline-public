@@ -1,0 +1,6 @@
+{
+  "command": "uv run python tools/t3/shock.py calibrate",
+  "commit": "8acd01c8cbbe780e1945dfe963b8613a07c2fa9a",
+  "created_utc": "2026-11-08T18:05:37Z",
+  "output_sha256": "f5c869554be1a60b5fce06d4be887ba3eb63ddce3c586511a1699d97d74aa203"
+}

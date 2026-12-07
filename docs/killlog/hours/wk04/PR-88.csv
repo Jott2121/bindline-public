@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261108-opus-04,2026-11-08,4,opus,bot-attended,M8,W1-40,3,Y,PR-88,#117 merged on Fable sign-off; stage 7 plan put to Jeff (17:11-17:14 UTC)
+H-20261108-jeff-02,2026-11-08,4,jeff,jeff-approval,M6,W1-40,1,Y,PR-88,"""yes, start Track A and draft Track B defaults"" (17:44 UTC)"
+H-20261108-opus-05,2026-11-08,4,opus,bot-attended,M6,W1-40,8,Y,PR-88,T3(2) shock harness; calibrate and score; #118 opened (17:44-17:52 UTC)

@@ -1,0 +1,79 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261202-opus-01,2026-12-02,7,opus,bot-attended,A2,W1-40,5,Y,,hours: 12-01 corrections drafted from logs and GitHub (00:09-00:14 UTC)
+H-20261202-opus-02,2026-12-02,7,opus,bot-attended,A2,W1-40,12,Y,,"#231 pushed through the loop, opened, merged (light review) (00:14-00:26 UTC)"
+H-20261202-jeff-01,2026-12-02,7,jeff,jeff-approval,A2,W1-40,1,Y,,"""do not wait for predetermied times"": keep pushing (00:32 UTC)"
+H-20261202-opus-03,2026-12-02,7,opus,bot-attended,A2,W1-40,13,Y,,"#232, #233 opened; #142 closed; 206 merged branches deleted (00:32-00:45 UTC)"
+H-20261202-writing-01,2026-12-02,7,writing,unattended-agent,A2,W1-40,11,N,,wk03 and wk04 roll-up drafts for #234 (00:33-00:44 UTC)
+H-20261202-fable-01,2026-12-02,7,fable,unattended-agent,A2,W1-40,6,N,,"#232: review, SIGN-OFF d6c7a7e (00:38-00:44 UTC)"
+H-20261202-opus-04,2026-12-02,7,opus,bot-attended,A2,W1-40,12,Y,,"#232, #233 merged per D4; #234, #235 opened; #92 rebase asked (00:45-00:57 UTC)"
+H-20261202-fable-02,2026-12-02,7,fable,unattended-agent,A2,W1-40,11,N,,"#233: review, SIGN-OFF 47d636b (00:45-00:56 UTC)"
+H-20261202-opus-05,2026-12-02,7,opus,bot-attended,A2,W1-40,31,Y,,"#234 fixed, merged; #235 pushed, merged; wk03/wk04 row fixes (00:57-01:28 UTC)"
+H-20261202-fable-03,2026-12-02,7,fable,unattended-agent,A2,W1-40,12,N,,"#234: review, NOT SIGNED ad185ef (B-1 to B-4) (00:57-01:09 UTC)"
+H-20261202-fable-04,2026-12-02,7,fable,unattended-agent,A2,W1-40,5,N,,"#234: fix check, SIGN-OFF 60c5d08 (01:14-01:19 UTC)"
+H-20261202-fable-05,2026-12-02,7,fable,unattended-agent,A2,W1-40,6,N,,"#235: review, SIGN-OFF 5e7acef (01:19-01:25 UTC)"
+H-20261202-opus-06,2026-12-02,7,opus,bot-attended,A2,W1-40,28,Y,,"#236 hostile-TOML refusals built, fixed, merged per D4 (01:28-01:56 UTC)"
+H-20261202-fable-06,2026-12-02,7,fable,unattended-agent,A2,W1-40,7,N,,"#92: review, SIGN-OFF 22872de (01:28-01:35 UTC)"
+H-20261202-fable-07,2026-12-02,7,fable,unattended-agent,A2,W1-40,7,N,,"#236: review, NOT SIGNED 9820610 (01:36-01:43 UTC)"
+H-20261202-fable-08,2026-12-02,7,fable,unattended-agent,A2,W1-40,7,N,,"#236: fix check, SIGN-OFF c95209b (01:48-01:55 UTC)"
+H-20261202-opus-07,2026-12-02,7,opus,bot-attended,A2,W1-40,16,Y,,"#237 built, opened, merged per D4 (01:56-02:12 UTC)"
+H-20261202-fable-09,2026-12-02,7,fable,unattended-agent,A2,W1-40,7,N,,"#237: review, SIGN-OFF da93a18 (02:01-02:08 UTC)"
+H-20261202-opus-08,2026-12-02,7,opus,bot-attended,A2,W1-40,13,Y,,"#238 built, opened, merged per D4 (02:12-02:25 UTC)"
+H-20261202-fable-10,2026-12-02,7,fable,unattended-agent,A2,W1-40,6,N,,"#238: review, SIGN-OFF 89c3ec3 (02:18-02:24 UTC)"
+H-20261202-opus-09,2026-12-02,7,opus,bot-attended,A2,W1-40,31,Y,,"#239 output-line escaping built, fixed, merged per D4 (02:25-02:56 UTC)"
+H-20261202-fable-11,2026-12-02,7,fable,unattended-agent,A2,W1-40,8,N,,"#239: review, NOT SIGNED e6ff481 (02:31-02:39 UTC)"
+H-20261202-fable-12,2026-12-02,7,fable,unattended-agent,A2,W1-40,7,N,,"#239: fix check, SIGN-OFF bc73040 (02:47-02:54 UTC)"
+H-20261202-opus-10,2026-12-02,7,opus,bot-attended,A2,W1-40,14,Y,,#240 product lane merged; memory synced; Y A-108 asked (02:56-03:10 UTC)
+H-20261202-jeff-02,2026-12-02,7,jeff,jeff-approval,A2,W1-40,1,Y,,"""Y A-108"": #92 at 22872de (04:21 UTC)"
+H-20261202-opus-11,2026-12-02,7,opus,bot-attended,A2,W1-40,2,Y,,#92 merged on Y A-108; main-audit read; 12-02 rows drafted (04:21-04:23 UTC)
+H-20261202-opus-12,2026-12-02,7,opus,bot-attended,A2,W1-40,11,Y,,"#241 committed, pushed, opened; Fable dispatched (04:23-04:34 UTC)"
+H-20261202-fable-13,2026-12-02,7,fable,unattended-agent,A2,W1-40,9,N,,"#241: review, NOT SIGNED cfd4a4a (B-1) (04:32-04:41 UTC)"
+H-20261202-opus-13,2026-12-02,7,opus,bot-attended,A2,W1-40,5,Y,,"#241 review relayed; B-1, m-1, m-2 fixed, pushed (04:41-04:46 UTC)"
+H-20261202-fable-14,2026-12-02,7,fable,unattended-agent,A2,W1-40,7,N,,"#241: fix check, SIGN-OFF 90eb9b6 (04:45-04:52 UTC)"
+H-20261202-opus-14,2026-12-02,7,opus,bot-attended,A2,W1-40,2,Y,,#241 merged per D4; main-audit read; next rows staged (04:52-04:54 UTC)
+H-20261202-opus-15,2026-12-02,7,opus,bot-attended,A2,W1-40,4,Y,,stage 14 prep proposed to Jeff; memory synced (04:54-04:58 UTC)
+H-20261202-jeff-03,2026-12-02,7,jeff,jeff-approval,A2,W1-40,1,Y,,"""Yeah"": start stage 14 prep (05:32 UTC)"
+H-20261202-opus-16,2026-12-02,7,opus,bot-attended,A2,W1-40,34,Y,,"stage 14 audit, demo timing; #242 built, fixed, merged (05:32-06:06 UTC)"
+H-20261202-research-01,2026-12-02,7,research,unattended-agent,A2,W1-40,3,N,,"stage 14 audit: RESULTS lines and receipts, read-only (05:33-05:36 UTC)"
+H-20261202-fable-15,2026-12-02,7,fable,unattended-agent,A2,W1-40,15,N,,"#242: review, fixes checked, SIGN-OFF b8a41e3 (05:41-05:56 UTC)"
+H-20261202-writing-02,2026-12-02,7,writing,unattended-agent,M7,W1-40,3,N,,spine retrospective draft for #243 (05:42-05:45 UTC)
+H-20261202-fable-16,2026-12-02,7,fable,unattended-agent,M7,W1-40,16,N,,"#243: review B-1 to B-7, fixes checked, SIGN-OFF 8c1a03e (05:50-06:06 UTC)"
+H-20261202-opus-17,2026-12-02,7,opus,bot-attended,M7,W1-40,26,Y,,"#243 rerun, merged; #244 HC-09 fix built, merged (06:17-06:43 UTC)"
+H-20261202-fable-17,2026-12-02,7,fable,unattended-agent,M7,W1-40,17,N,,"#244: NOT SIGNED 4752676, fix check SIGN-OFF 68594da (06:22-06:39 UTC)"
+H-20261202-jeff-04,2026-12-02,7,jeff,jeff-approval,M7,W1-40,1,Y,,"""Yeah"": one ADR for stages 4 and 8 (13:47 UTC)"
+H-20261202-opus-18,2026-12-02,7,opus,bot-attended,M7,W1-40,18,Y,,"ADR-0034 drafted, loop run; #245 opened; fixes pushed (13:47-14:05 UTC)"
+H-20261202-fable-18,2026-12-02,7,fable,unattended-agent,M7,W1-40,7,N,,"#245: NOT SIGNED 6a0aa20, fix check SIGN-OFF 46e68e8 (13:58-14:05 UTC)"
+H-20261202-jeff-05,2026-12-02,7,jeff,jeff-approval,M7,W1-40,1,Y,,"""Y A-109"": #245 at 46e68e8 (14:14 UTC)"
+H-20261202-opus-19,2026-12-02,7,opus,bot-attended,M13,W1-40,19,Y,,#245 merged on Y A-109; red-team pass 1; ledger #246 (14:14-14:33 UTC)
+H-20261202-fable-19,2026-12-02,7,fable,unattended-agent,M13,W1-40,4,N,,self red-team pass 1 at 12dab9f: 12 findings (14:16-14:20 UTC)
+H-20261202-fable-20,2026-12-02,7,fable,unattended-agent,M13,W1-40,7,N,,"#246: NOT SIGNED c788c19, fix check SIGN-OFF cc70d8e (14:25-14:32 UTC)"
+H-20261202-opus-20,2026-12-02,7,opus,bot-attended,M13,W1-40,16,Y,,"#246 merged; gate fixes design #247 written, revised (14:44-15:00 UTC)"
+H-20261202-fable-21,2026-12-02,7,fable,unattended-agent,M13,W1-40,11,N,,"#247: NOT SIGNED 1bbc797, fix check SIGN-OFF 7515c1d (14:49-15:00 UTC)"
+H-20261202-opus-21,2026-12-02,7,opus,bot-attended,M13,W1-40,1,Y,,#247 merged; two builders dispatched (15:11-15:12 UTC)
+H-20261202-opus-22,2026-12-02,7,opus,unattended-agent,M13,W1-40,16,N,,builder: F-2 claim bounds for #248 (15:11-15:27 UTC)
+H-20261202-opus-23,2026-12-02,7,opus,unattended-agent,M13,W1-40,35,N,,"builder: F-3, F-4, closing line for #249, and fixes (15:12-15:47 UTC)"
+H-20261202-opus-24,2026-12-02,7,opus,bot-attended,M13,W1-40,35,Y,,"#248, #249 pushed, fixed, merged; G-11 build sent (15:27-16:02 UTC)"
+H-20261202-fable-22,2026-12-02,7,fable,unattended-agent,M13,W1-40,14,N,,"#248: NOT SIGNED 0bdc3fb, fix check SIGN-OFF 4b3ef9c (15:36-15:50 UTC)"
+H-20261202-fable-23,2026-12-02,7,fable,unattended-agent,M13,W1-40,20,N,,"#249: NOT SIGNED 613530e, fix check SIGN-OFF db272e1 (15:36-15:56 UTC)"
+H-20261202-jeff-06,2026-12-02,7,jeff,jeff-approval,A2,W1-40,1,Y,,"""keep pushing"" (16:11 UTC)"
+H-20261202-opus-25,2026-12-02,7,opus,bot-attended,M13,W1-40,54,Y,,"#250, #252 merged; #251, #253 opened; WRITEUP steered (16:02-16:56 UTC)"
+H-20261202-opus-26,2026-12-02,7,opus,unattended-agent,M13,W1-40,20,N,,builder: G-11 and templates/rules for #251 (16:01-16:21 UTC)
+H-20261202-fable-24,2026-12-02,7,fable,unattended-agent,A2,W1-40,2,N,,"#250: review, SIGN-OFF e67c867 (16:16-16:18 UTC)"
+H-20261202-fable-25,2026-12-02,7,fable,unattended-agent,M13,W1-40,4,N,,"#251: review, NOT SIGNED 5181b05 (16:30-16:34 UTC)"
+H-20261202-writing-03,2026-12-02,7,writing,unattended-agent,M13,W1-40,8,N,,WRITEUP first draft for #255 (16:31-16:39 UTC)
+H-20261202-opus-27,2026-12-02,7,opus,unattended-agent,M13,W1-40,8,N,,builder: #251 review fixes 0c1aba5 (16:38-16:46 UTC)
+H-20261202-fable-26,2026-12-02,7,fable,unattended-agent,M13,W1-40,5,N,,"#253: review, SIGN-OFF aa29b8b (16:46-16:51 UTC)"
+H-20261202-writing-04,2026-12-02,7,writing,unattended-agent,M13,W1-40,5,N,,WRITEUP draft checks (16:46-16:51 UTC)
+H-20261202-fable-27,2026-12-02,7,fable,unattended-agent,M13,W1-40,5,N,,"#251: fix check, SIGN-OFF 63e8b5b (16:51-16:56 UTC)"
+H-20261202-opus-28,2026-12-02,7,opus,bot-attended,M13,W1-40,1,Y,,#251 CI never started: close and reopen (17:10-17:11 UTC)
+H-20261202-opus-29,2026-12-02,7,opus,bot-attended,M13,W1-40,13,Y,,#251 merged; #254 ADR-0035 opened and fixed (17:26-17:39 UTC)
+H-20261202-writing-05,2026-12-02,7,writing,unattended-agent,M13,W1-40,7,N,,WRITEUP revised after #251 (17:26-17:33 UTC)
+H-20261202-fable-28,2026-12-02,7,fable,unattended-agent,M13,W1-40,1,N,,"#254: review, NOT SIGNED caee922 (17:27-17:28 UTC)"
+H-20261202-fable-29,2026-12-02,7,fable,unattended-agent,M13,W1-40,2,N,,"#255: review, NOT SIGNED 6459fee (17:37-17:39 UTC)"
+H-20261202-writing-06,2026-12-02,7,writing,unattended-agent,M13,W1-40,11,N,,WRITEUP review fixes 46b92bc (17:39-17:50 UTC)
+H-20261202-opus-30,2026-12-02,7,opus,bot-attended,M13,W1-40,7,Y,,"#255 H1 sentence fixed, pushed; fix check sent (17:48-17:55 UTC)"
+H-20261202-fable-30,2026-12-02,7,fable,unattended-agent,M13,W1-40,1,N,,"#255: fix check, SIGN-OFF d228b46 (17:54-17:55 UTC)"
+H-20261202-opus-31,2026-12-02,7,opus,bot-attended,A2,W1-40,1,Y,,"GitHub lag: main-audit failures read, reruns started (18:05-18:06 UTC)"
+H-20261202-opus-32,2026-12-02,7,opus,bot-attended,M13,W1-40,2,Y,,#251 CI watch started after reopen (17:16-17:18 UTC)
+H-20261202-fable-31,2026-12-02,7,fable,unattended-agent,M13,W1-40,1,N,,"#254: fix check, SIGN-OFF 0d7fc73 (17:33-17:34 UTC)"
+H-20261202-opus-33,2026-12-02,7,opus,bot-attended,A2,W1-40,1,Y,,#254 CI waited; #255 CI checked (18:17-18:18 UTC)
+H-20261202-opus-34,2026-12-02,7,opus,bot-attended,A2,W1-40,1,Y,,#254 merged per D4 (18:24-18:25 UTC)

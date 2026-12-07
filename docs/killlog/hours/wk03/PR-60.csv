@@ -1,0 +1,9 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261101-opus-05,2026-11-01,3,opus,bot-attended,M1,W1-09,18,Y,PR-60,key rotation steps for Jeff; #83 opened (about 03:15-03:33 UTC)
+H-20261101-opus-06,2026-11-01,3,opus,bot-attended,M8,W1-40,12,Y,PR-60,merged #83 #69 #71 #70; stack 72-82 merged with main (03:34-03:46 UTC)
+H-20261101-opus-07,2026-11-01,3,opus,bot-attended,M8,W1-40,17,Y,PR-60,merged #72-#82 in order under D4; hours PR #84 (03:47-04:04 UTC)
+H-20261101-opus-08,2026-11-01,3,opus,bot-attended,M7,W1-40,26,Y,PR-60,T2 #52-#59 restacked and merged; #60 #61 #63 restacked (04:05-04:31 UTC)
+H-20261101-opus-10,2026-11-01,3,opus,bot-attended,M7,W1-40,11,Y,PR-60,merged #60; #62 restacked and merged (04:38-04:49 UTC)
+H-20261101-opus-11,2026-11-01,3,opus,bot-attended,M1,W1-08,6,Y,PR-60,Jeff's defaults recorded; week-3 budget row; Nov 1 hour rows (04:50-04:56 UTC)
+H-20261101-jeff-01,2026-11-01,3,jeff,jeff-approval,M1,W1-09,20,Y,PR-60,key rotation on Mac; Y A-41 03:35Z on #83 head 3b339ac (about 03:15-03:35 UTC)
+H-20261101-jeff-02,2026-11-01,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-60,go with your defaults on all of them (about 04:50 UTC)

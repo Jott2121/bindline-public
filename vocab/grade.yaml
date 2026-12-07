@@ -1,0 +1,21 @@
+# Evidence grades (plan §3.3), ordered by what they may support: PRIOR < FIELD-OSS < LAB < FIELD.
+# max_horizon_days is the longest allowed expires_at - measured_at (rule V-07). The values for
+# FIELD, FIELD-OSS and PRIOR are PROPOSAL values; LAB's 90 days is from the earlier plan.
+# src/bindline/cards/model.py repeats all of this, and tests/unit/test_vocab_sync.py checks it.
+entries:
+  - id: PRIOR
+    definition: an unmeasured or vendor claim. Scenario only; never a load-bearing committed number.
+    order: 1
+    max_horizon_days: 365
+  - id: FIELD-OSS
+    definition: measured on public open-source data. Shape and scenario only; never levels or dollars.
+    order: 2
+    max_horizon_days: 365
+  - id: LAB
+    definition: measured in the project's lab harness. Levels for its own task class only, shape and scenario.
+    order: 3
+    max_horizon_days: 90
+  - id: FIELD
+    definition: measured in the organization's own work. Levels, shape and scenario.
+    order: 4
+    max_horizon_days: 180

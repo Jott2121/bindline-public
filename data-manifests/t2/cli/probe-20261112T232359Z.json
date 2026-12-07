@@ -1,0 +1,2624 @@
+{
+  "probe": "T2 stage-4 CLI probe (D-0)",
+  "utc": "20261112T232359Z",
+  "extra_usage_off_attested": true,
+  "auth_source_expected": "none",
+  "env_names": [
+    "DISABLE_AUTOUPDATER",
+    "HOME",
+    "LANG",
+    "LOGNAME",
+    "PATH",
+    "TMPDIR",
+    "USER"
+  ],
+  "user_claude_md": {
+    "exists": true,
+    "bytes": 8943
+  },
+  "before": {
+    "version": "2.1.323 (Claude Code)",
+    "projects_files": 1867
+  },
+  "calls_before_this_run": 2,
+  "calls": [
+    {
+      "probe": "haiku-high",
+      "tier": "claude-haiku-5-5",
+      "effort": "high",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 1.672,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "system/thinking_tokens",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "system/thinking_tokens": [
+          "estimated_tokens",
+          "estimated_tokens_delta",
+          "session_id",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "thinking_display",
+          "thinking_duration_ms",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-haiku-5-5",
+        "claude-haiku-5-5"
+      ],
+      "message_blocks": [
+        [
+          "thinking"
+        ],
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 365,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 9
+        },
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 365,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 9
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 971,
+        "duration_api_ms": 828,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 365,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 103
+        },
+        "model_usage_keys": [
+          "claude-haiku-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": false,
+        "canary": false,
+        "length": 2,
+        "sha256": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/thinking": 1,
+        "content_block_delta/thinking_delta": 2,
+        "content_block_delta/signature_delta": 1,
+        "content_block_stop": 2,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 0.725,
+      "first_thinking_seconds": 0.726,
+      "first_text_seconds": 1.098,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        },
+        "assistant/": {
+          "thinking_duration_ms": 368,
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "sonnet-low",
+      "tier": "claude-sonnet-5-5",
+      "effort": "low",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 2.408,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-sonnet-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-sonnet-5-5"
+      ],
+      "message_blocks": [
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 1541,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 1
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 1566,
+        "duration_api_ms": 1323,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 1541,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 3
+        },
+        "model_usage_keys": [
+          "claude-sonnet-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": false,
+        "canary": false,
+        "length": 2,
+        "sha256": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "content_block_stop": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 1.648,
+      "first_thinking_seconds": null,
+      "first_text_seconds": 1.648,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "sonnet-high",
+      "tier": "claude-sonnet-5-5",
+      "effort": "high",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 2.758,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "system/thinking_tokens",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "system/thinking_tokens": [
+          "estimated_tokens",
+          "estimated_tokens_delta",
+          "session_id",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "thinking_display",
+          "thinking_duration_ms",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-sonnet-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-sonnet-5-5",
+        "claude-sonnet-5-5"
+      ],
+      "message_blocks": [
+        [
+          "thinking"
+        ],
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 344,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 10
+        },
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 344,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 10
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 2028,
+        "duration_api_ms": 1909,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 344,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 121
+        },
+        "model_usage_keys": [
+          "claude-sonnet-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": false,
+        "canary": false,
+        "length": 2,
+        "sha256": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/thinking": 1,
+        "content_block_delta/thinking_delta": 2,
+        "content_block_delta/signature_delta": 1,
+        "content_block_stop": 2,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 1.281,
+      "first_thinking_seconds": 1.282,
+      "first_text_seconds": 2.192,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        },
+        "assistant/": {
+          "thinking_duration_ms": 904,
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "opus-low",
+      "tier": "claude-opus-5-5",
+      "effort": "low",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 5.19,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "thinking_display",
+          "thinking_duration_ms",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-opus-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-opus-5-5",
+        "claude-opus-5-5"
+      ],
+      "message_blocks": [
+        [
+          "thinking"
+        ],
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 1537,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 9
+        },
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 1537,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 9
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 4603,
+        "duration_api_ms": 4353,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 1537,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 19
+        },
+        "model_usage_keys": [
+          "claude-opus-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": false,
+        "canary": false,
+        "length": 2,
+        "sha256": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/thinking": 1,
+        "content_block_delta/thinking_delta": 1,
+        "content_block_delta/signature_delta": 1,
+        "content_block_stop": 2,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 4.657,
+      "first_thinking_seconds": 4.657,
+      "first_text_seconds": 4.753,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        },
+        "assistant/": {
+          "thinking_duration_ms": 94,
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "opus-high",
+      "tier": "claude-opus-5-5",
+      "effort": "high",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 4.023,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "system/thinking_tokens",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "system/thinking_tokens": [
+          "estimated_tokens",
+          "estimated_tokens_delta",
+          "session_id",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "thinking_display",
+          "thinking_duration_ms",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-opus-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-opus-5-5",
+        "claude-opus-5-5"
+      ],
+      "message_blocks": [
+        [
+          "thinking"
+        ],
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 338,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 4
+        },
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 338,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 4
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 3354,
+        "duration_api_ms": 3234,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 338,
+          "cache_read_input_tokens": 1198,
+          "output_tokens": 104
+        },
+        "model_usage_keys": [
+          "claude-opus-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": false,
+        "canary": false,
+        "length": 2,
+        "sha256": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/thinking": 1,
+        "content_block_delta/thinking_delta": 2,
+        "content_block_delta/signature_delta": 1,
+        "content_block_stop": 2,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 2.486,
+      "first_thinking_seconds": 2.486,
+      "first_text_seconds": 3.519,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        },
+        "assistant/": {
+          "thinking_duration_ms": 1028,
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "haiku-safe-mode-only",
+      "tier": "claude-haiku-5-5",
+      "effort": "low",
+      "safe_mode": true,
+      "setting_sources_empty": false,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 1.451,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/ui_invalidate",
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/ui_invalidate": [
+          "event",
+          "session_id",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "auto",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 13,
+          "entry_keys": [
+            "name",
+            "path",
+            "source",
+            "version"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-haiku-5-5"
+      ],
+      "message_blocks": [
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 564,
+          "cache_read_input_tokens": 989,
+          "output_tokens": 4
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 710,
+        "duration_api_ms": 610,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 564,
+          "cache_read_input_tokens": 989,
+          "output_tokens": 4
+        },
+        "model_usage_keys": [
+          "claude-haiku-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": true,
+        "canary": false,
+        "length": 5,
+        "sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "content_block_stop": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 0.914,
+      "first_thinking_seconds": null,
+      "first_text_seconds": 0.914,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "haiku-setting-sources-only",
+      "tier": "claude-haiku-5-5",
+      "effort": "low",
+      "safe_mode": false,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 1.419,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "memory_paths",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 5,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-haiku-5-5"
+      ],
+      "message_blocks": [
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 364,
+          "cache_read_input_tokens": 1188,
+          "output_tokens": 4
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 675,
+        "duration_api_ms": 547,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 364,
+          "cache_read_input_tokens": 1188,
+          "output_tokens": 4
+        },
+        "model_usage_keys": [
+          "claude-haiku-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": true,
+        "canary": false,
+        "length": 5,
+        "sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "content_block_stop": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 0.852,
+      "first_thinking_seconds": null,
+      "first_text_seconds": 0.853,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "haiku-neither",
+      "tier": "claude-haiku-5-5",
+      "effort": "low",
+      "safe_mode": false,
+      "setting_sources_empty": false,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 2.613,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/hook_started",
+        "system/hook_response",
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "system/thinking_tokens",
+        "assistant/",
+        "rate_limit_event/",
+        "system/ui_status",
+        "result/success"
+      ],
+      "keys": {
+        "system/hook_started": [
+          "hook_event",
+          "hook_id",
+          "hook_name",
+          "session_id",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "system/hook_response": [
+          "exit_code",
+          "hook_event",
+          "hook_id",
+          "hook_name",
+          "outcome",
+          "output",
+          "session_id",
+          "stderr",
+          "stdout",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "memory_paths",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "system/thinking_tokens": [
+          "estimated_tokens",
+          "estimated_tokens_delta",
+          "session_id",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "thinking_display",
+          "thinking_duration_ms",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "system/ui_status": [
+          "plugin",
+          "session_id",
+          "subtype",
+          "text",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "auto",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 8,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 14,
+          "entry_keys": [
+            "name",
+            "path",
+            "source",
+            "version"
+          ]
+        },
+        "capabilities": {
+          "length": 19,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-haiku-5-5",
+        "claude-haiku-5-5"
+      ],
+      "message_blocks": [
+        [
+          "thinking"
+        ],
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 5480,
+          "cache_read_input_tokens": 989,
+          "output_tokens": 4
+        },
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 5480,
+          "cache_read_input_tokens": 989,
+          "output_tokens": 4
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 1639,
+        "duration_api_ms": 1347,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 5480,
+          "cache_read_input_tokens": 989,
+          "output_tokens": 169
+        },
+        "model_usage_keys": [
+          "claude-haiku-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": true,
+        "canary": false,
+        "length": 5,
+        "sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/thinking": 1,
+        "content_block_delta/thinking_delta": 2,
+        "content_block_delta/signature_delta": 1,
+        "content_block_stop": 2,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 1.046,
+      "first_thinking_seconds": 1.046,
+      "first_text_seconds": 1.845,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        },
+        "assistant/": {
+          "thinking_duration_ms": 791,
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "haiku-template-ready",
+      "tier": "claude-haiku-5-5",
+      "effort": "low",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 1.436,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-haiku-5-5"
+      ],
+      "message_blocks": [
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 363,
+          "cache_read_input_tokens": 1188,
+          "output_tokens": 1
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 763,
+        "duration_api_ms": 568,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 363,
+          "cache_read_input_tokens": 1188,
+          "output_tokens": 4
+        },
+        "model_usage_keys": [
+          "claude-haiku-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": true,
+        "canary": false,
+        "length": 5,
+        "sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 2,
+        "content_block_stop": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 0.804,
+      "first_thinking_seconds": null,
+      "first_text_seconds": 0.804,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "haiku-one-word-system",
+      "tier": "claude-haiku-5-5",
+      "effort": "low",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 1.541,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-haiku-5-5"
+      ],
+      "message_blocks": [
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 595,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 4
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 723,
+        "duration_api_ms": 604,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 595,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 4
+        },
+        "model_usage_keys": [
+          "claude-haiku-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": true,
+        "canary": false,
+        "length": 5,
+        "sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "content_block_stop": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 0.89,
+      "first_thinking_seconds": null,
+      "first_text_seconds": 0.891,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    },
+    {
+      "probe": "haiku-template-pad",
+      "tier": "claude-haiku-5-5",
+      "effort": "low",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "error": null,
+      "seconds": 1.42,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "stream_event/",
+        "assistant/",
+        "rate_limit_event/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "ultrathink_typed_raises",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "stream_event/": [
+          "api_message_id",
+          "event",
+          "parent_tool_use_id",
+          "session_id",
+          "thinking_display",
+          "ttft_ms",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "message",
+          "parent_tool_use_id",
+          "request_id",
+          "session_id",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "rate_limit_event/": [
+          "rate_limit_info",
+          "session_id",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "credential_expires_at",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "first_content_frame_ms",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "time_to_request_ms",
+          "total_cost_usd",
+          "ttft_ms",
+          "ttft_stream_ms",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.323",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 4,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 18,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "claude-haiku-5-5"
+      ],
+      "message_blocks": [
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 762,
+          "cache_read_input_tokens": 989,
+          "output_tokens": 4
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "duration_ms": 755,
+        "duration_api_ms": 619,
+        "stop_reason": "end_turn",
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 762,
+          "cache_read_input_tokens": 989,
+          "output_tokens": 4
+        },
+        "model_usage_keys": [
+          "claude-haiku-5-5"
+        ]
+      },
+      "answer": {
+        "present": true,
+        "ready": true,
+        "canary": false,
+        "length": 5,
+        "sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      },
+      "stream": {
+        "message_start": 1,
+        "content_block_start/text": 1,
+        "content_block_delta/text_delta": 1,
+        "content_block_stop": 1,
+        "message_delta": 1,
+        "message_stop": 1
+      },
+      "first_stream_seconds": 0.93,
+      "first_thinking_seconds": null,
+      "first_text_seconds": 0.93,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        },
+        "stream_event/": {
+          "thinking_display": "updates"
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": true
+    }
+  ],
+  "stopped": null,
+  "after": {
+    "version": "2.1.323 (Claude Code)",
+    "projects_files": 1867
+  },
+  "effort_verdict": {
+    "claude-haiku-5-5": "not shown",
+    "claude-sonnet-5-5": "takes effect",
+    "claude-opus-5-5": "takes effect"
+  },
+  "effort_evidence": "one low and one high call per tier: weak evidence",
+  "context_control_valid": false
+}

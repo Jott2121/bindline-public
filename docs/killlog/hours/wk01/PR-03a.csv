@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-02,2026-10-18,1,engineer,unattended-agent,M1,W1-09b,40,N,PR-03a,scanner core + core tests + ADR-0008; split from PR-03

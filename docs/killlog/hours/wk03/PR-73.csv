@@ -1,0 +1,9 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-opus-12,2026-11-03,3,opus,bot-attended,M5,W1-40,3,Y,PR-73,#101 merged; ride-along fixes noted (03:00-03:03 UTC)
+H-20261103-opus-13,2026-11-03,3,opus,bot-attended,M5,W1-40,5,Y,PR-73,IDE2 and IDE frontier texts read; seven defaults for Jeff (15:42-15:47 UTC)
+H-20261103-jeff-05,2026-11-03,3,jeff,jeff-approval,M5,W1-40,1,Y,PR-73,"""defaults"" on the frontier design (15:48 UTC)"
+H-20261103-opus-14,2026-11-03,3,opus,bot-attended,M5,W1-40,4,Y,PR-73,frontier design note and source texts; roadmap XLSX line (15:48-15:52 UTC)
+H-20261103-jeff-06,2026-11-03,3,jeff,jeff-approval,M1,W1-08,1,Y,PR-73,XLSX Should ruling: P3 S4 cut to LATER by DEC D-36 before RM (03:01 UTC)
+H-20261103-opus-15,2026-11-03,3,opus,bot-attended,M5,W1-40,5,Y,PR-73,Fable B1-B3 on #102 read; A-44 drafted for Jeff (16:00-16:05 UTC)
+H-20261103-jeff-07,2026-11-03,3,jeff,jeff-approval,M5,W1-40,1,Y,PR-73,"""Y A-44"": T3 order of work in seal rule and roadmap (16:33 UTC)"
+H-20261103-opus-16,2026-11-03,3,opus,bot-attended,M5,W1-40,2,Y,PR-73,A-44 and Fable B1-B3 and minors applied to #102 (16:33-16:35 UTC)

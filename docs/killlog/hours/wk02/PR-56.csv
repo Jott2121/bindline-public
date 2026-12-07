@@ -1,0 +1,5 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-36,2026-10-31,2,opus,bot-attended,M8,W1-40,3,Y,PR-56,gate step 2: plan template and bindline import (23:28-23:31 UTC)
+H-20261031-opus-39,2026-10-31,2,opus,bot-attended,M8,W1-40,10,Y,PR-56,Fable B1-B5 on #79; split to reader only (23:41-23:51 UTC)
+H-20261031-fable-10,2026-10-31,2,fable,unattended-agent,M8,W1-40,10,N,PR-56,#79 r1 blocked B1-B5; #80 sign-off (23:36-23:46 UTC)
+H-20261031-fable-11,2026-10-31,2,fable,unattended-agent,M8,W1-40,3,N,PR-56,#79 r2 #80 #81 review begun; ends 11-01 (23:56-23:59 UTC)

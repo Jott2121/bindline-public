@@ -1,0 +1,6 @@
+{
+  "command": "uv run --locked python tools/t1/run.py --data-root $BINDLINE_DATA --out <new directory outside any git tree>",
+  "commit": "54182e114fa5c2c1074574c8e28a87543afedc23",
+  "created_utc": "2026-11-11T13:13:40Z",
+  "output_sha256": "cf1870292661e212c618fa3a862826c8f5f4033c8e6c7b07058eba0e2bab9b8d"
+}

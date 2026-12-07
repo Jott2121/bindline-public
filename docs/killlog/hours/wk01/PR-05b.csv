@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261018-engineer-05,2026-10-18,1,engineer,unattended-agent,A2,W1-06,5,N,PR-05b,hours_lint + tests + budget.csv + lead rows; hour-row corrections

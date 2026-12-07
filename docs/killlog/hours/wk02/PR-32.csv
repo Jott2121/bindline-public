@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-04,2026-10-29,2,opus,bot-attended,M7,W1-40,10,Y,PR-32,testgen core and window_sum; 400-line split; opened #53 (22:24-22:34 UTC)

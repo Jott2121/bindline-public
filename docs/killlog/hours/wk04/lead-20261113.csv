@@ -1,0 +1,15 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261113-opus-01,2026-11-13,4,opus,bot-attended,M7,W1-40,22,Y,,#164 #165: day file and A-0005 record PRs; Fable sent (00:20-00:42 UTC)
+H-20261113-opus-02,2026-11-13,4,opus,bot-attended,M7,W1-40,30,Y,,#166 #167: probe receipts and ADR-0029 PRs; #164 merged (00:42-01:12 UTC)
+H-20261113-jeff-01,2026-11-13,4,jeff,jeff-approval,M7,W1-40,1,Y,,"""Y A-79"" to ""Y A-82"": one message (01:21 UTC)"
+H-20261113-jeff-02,2026-11-13,4,jeff,jeff-approval,M7,W1-40,1,Y,,"""Y A-85"": ADR-0029 as revised (01:56 UTC)"
+H-20261113-opus-03,2026-11-13,4,opus,bot-attended,M7,W1-40,53,Y,,#165 #166 #167 merged; #168 and #169 opened (01:12-02:05 UTC)
+H-20261113-opus-04,2026-11-13,4,opus,bot-attended,M7,W1-40,111,Y,,#168 #169: Fable rounds 2-4; fixes pushed; #169 merged (02:05-03:56 UTC)
+H-20261113-opus-05,2026-11-13,4,opus,bot-attended,M7,W1-40,140,Y,,#168 #170: Fable rounds 4-8; #168 on Y A-86; #170 per D4 (03:56-06:16 UTC)
+H-20261113-jeff-03,2026-11-13,4,jeff,jeff-approval,M7,W1-40,1,Y,,"""Y A-86"": #168 over the line cap (06:00 UTC)"
+H-20261113-opus-06,2026-11-13,4,opus,bot-attended,M7,W1-40,32,Y,,#171: hosted part 2 opened; Fable review posted (06:16-06:48 UTC)
+H-20261113-jeff-04,2026-11-13,4,jeff,jeff-approval,M7,W1-40,1,Y,,"""Y A-87"": merge #171 (19:03 UTC)"
+H-20261113-opus-07,2026-11-13,4,opus,bot-attended,M7,W1-40,32,Y,,#171 merged on Y A-87; #172 transcript reader opened; Fable (19:03-19:35 UTC)
+H-20261113-opus-08,2026-11-13,4,opus,bot-attended,M7,W1-40,56,Y,,#172: Fable rounds 2-4; rendered text fixes; merged per D4 (19:35-20:31 UTC)
+H-20261113-opus-09,2026-11-13,4,opus,bot-attended,M7,W1-40,80,Y,,#173 capture runner: Fable rounds 1-4; signed; Y A-88 asked (20:31-21:51 UTC)
+H-20261113-opus-10,2026-11-13,4,opus,bot-attended,M7,W1-40,1,Y,,#173 safety-net check-in; nothing new (22:25-22:26 UTC)

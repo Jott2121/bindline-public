@@ -1,0 +1,8 @@
+# Fixture sources for tests/tools/test_receipts_check.py.
+sources:
+  - id: fx-verified
+    status: VERIFIED
+    title: "Synthetic verified source"
+  - id: fx-unverified
+    status: UNVERIFIED
+    title: "Synthetic unverified source"

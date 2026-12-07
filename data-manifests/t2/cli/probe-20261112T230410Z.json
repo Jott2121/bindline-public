@@ -1,0 +1,222 @@
+{
+  "probe": "T2 stage-4 CLI probe (D-0)",
+  "utc": "20261112T230410Z",
+  "extra_usage_off_attested": true,
+  "auth_source_expected": null,
+  "env_names": [
+    "DISABLE_AUTOUPDATER",
+    "HOME",
+    "LANG",
+    "LOGNAME",
+    "PATH",
+    "TMPDIR",
+    "USER"
+  ],
+  "user_claude_md": {
+    "exists": true,
+    "bytes": 8943
+  },
+  "before": {
+    "version": "2.1.316 (Claude Code)",
+    "projects_files": 1866
+  },
+  "calls_before_this_run": 0,
+  "calls": [
+    {
+      "probe": "haiku-low",
+      "tier": "claude-haiku-5-5",
+      "effort": "low",
+      "safe_mode": true,
+      "setting_sources_empty": true,
+      "exit_code": 1,
+      "timed_out": false,
+      "error": null,
+      "seconds": 0.624,
+      "stderr_bytes": 0,
+      "stderr_names_effort": false,
+      "event_types": [
+        "system/init",
+        "system/status",
+        "assistant/",
+        "result/success"
+      ],
+      "keys": {
+        "system/init": [
+          "additional_directories",
+          "agents",
+          "analytics_disabled",
+          "apiKeySource",
+          "capabilities",
+          "claude_code_version",
+          "cwd",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "mcp_servers",
+          "messaging_socket_path",
+          "model",
+          "original_cwd",
+          "output_style",
+          "per_turn_effort_active",
+          "permissionMode",
+          "plugins",
+          "product_feedback_disabled",
+          "session_id",
+          "skills",
+          "slash_commands",
+          "subtype",
+          "tools",
+          "type",
+          "ultrathink_available",
+          "uuid",
+          "view_mode"
+        ],
+        "system/status": [
+          "session_id",
+          "status",
+          "subtype",
+          "type",
+          "uuid"
+        ],
+        "assistant/": [
+          "error",
+          "is_api_error_message",
+          "message",
+          "parent_tool_use_id",
+          "session_id",
+          "timestamp",
+          "type",
+          "uuid"
+        ],
+        "result/success": [
+          "api_error_status",
+          "duration_api_ms",
+          "duration_ms",
+          "fast_mode_disabled_reason",
+          "fast_mode_state",
+          "is_error",
+          "modelUsage",
+          "model_usage_since_last_result",
+          "num_turns",
+          "permission_denials",
+          "queued_turn_count",
+          "result",
+          "result_index",
+          "safety_stops",
+          "session_id",
+          "stop_reason",
+          "subagent_stats",
+          "subtype",
+          "terminal_reason",
+          "total_cost_usd",
+          "type",
+          "usage",
+          "uuid"
+        ]
+      },
+      "init": {
+        "model": "claude-haiku-5-5",
+        "permissionMode": "default",
+        "apiKeySource": "none",
+        "claude_code_version": "2.1.316",
+        "output_style": "default",
+        "tools": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "mcp_servers": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "slash_commands": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "agents": {
+          "length": 4,
+          "entry_keys": []
+        },
+        "skills": {
+          "length": 0,
+          "entry_keys": []
+        },
+        "plugins": {
+          "length": 3,
+          "entry_keys": [
+            "name",
+            "path",
+            "source"
+          ]
+        },
+        "capabilities": {
+          "length": 14,
+          "entry_keys": []
+        },
+        "additional_directories": {
+          "length": 0,
+          "entry_keys": []
+        }
+      },
+      "message_models": [
+        "<synthetic>"
+      ],
+      "message_blocks": [
+        [
+          "text"
+        ]
+      ],
+      "usage": [
+        {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": true,
+        "num_turns": 1,
+        "duration_ms": 22,
+        "duration_api_ms": 0,
+        "stop_reason": "stop_sequence",
+        "usage": {
+          "input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 0
+        },
+        "model_usage_keys": []
+      },
+      "answer": {
+        "present": true,
+        "ready": false,
+        "canary": false,
+        "length": 72,
+        "sha256": "2d2ff3671030ded95b7109c06ca665afd08226952594b17d4d5216b089586a67"
+      },
+      "stream": {},
+      "first_stream_seconds": null,
+      "first_thinking_seconds": null,
+      "first_text_seconds": null,
+      "thinking_keys": {
+        "system/init": {
+          "per_turn_effort_active": true
+        }
+      },
+      "unparsed_lines": 0,
+      "model_exact": false
+    }
+  ],
+  "stopped": "haiku-low did not succeed",
+  "after": {
+    "version": "2.1.316 (Claude Code)",
+    "projects_files": 1866
+  },
+  "effort_verdict": {
+    "claude-haiku-5-5": "not run",
+    "claude-sonnet-5-5": "not run",
+    "claude-opus-5-5": "not run"
+  },
+  "effort_evidence": "one low and one high call per tier: weak evidence",
+  "context_control_valid": false
+}

@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261021-opus-08,2026-10-21,1,opus,bot-attended,M2,W1-34,13,Y,PR-17,"W1-34 week-1 status, M2 backlog; W1-35 PENDING-JEFF (03:47-04:00 UTC)"
+H-20261021-jeff-03,2026-10-21,1,jeff,jeff-approval,M1,W1-08,1,Y,PR-13,"merge Y A-16 for #26, D4 (relayed 03:21 UTC); row added late on PR-17"
+H-20261021-opus-09,2026-10-21,1,opus,bot-attended,M2,W1-34,5,Y,PR-17,"Fable minors 1-3 on #31: root commit row, A-16 hour row (04:07-04:12 UTC)"

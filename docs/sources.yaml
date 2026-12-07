@@ -1,0 +1,4 @@
+# Sources that public files cite as [s:<id>] (plan §1.11, checked by tools/receipts_check.py).
+# Each entry has an id, a status and the fields that identify the source; only status VERIFIED
+# traces a number. Empty in week 1.
+sources: []

@@ -1,0 +1,6 @@
+{
+  "command": "uv run python tools/t3/t30.py",
+  "commit": "55d678dcfe91ba2cf2f64bcdccda351027bf09a2",
+  "created_utc": "2026-11-03T18:29:30Z",
+  "output_sha256": "e737337130a373418a03c57e229b7e521755e24772cecc6d017130f582c22d2a"
+}

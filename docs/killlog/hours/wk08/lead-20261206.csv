@@ -1,0 +1,66 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261206-opus-01,2026-12-06,8,opus,bot-attended,M13,W1-40,2,Y,,#265 on Y A-114 and #266 merged (16:22-16:24 UTC)
+H-20261206-jeff-01,2026-12-06,8,jeff,jeff-approval,M13,W1-40,1,Y,,"""Y A-114"": #265 at 46ba86d (16:22 UTC)"
+H-20261206-opus-02,2026-12-06,8,opus,bot-attended,A2,W1-40,8,Y,,12-03 and 12-05 hour rows; #268 opened (16:24-16:32 UTC)
+H-20261206-fable-01,2026-12-06,8,fable,unattended-agent,A2,W1-40,2,N,,"#268: review, SIGN-OFF a7f5e39 (16:32-16:34 UTC)"
+H-20261206-opus-03,2026-12-06,8,opus,bot-attended,M13,W1-40,12,Y,,K7 name searches and record; #268 merged; #269 opened (16:32-16:44 UTC)
+H-20261206-jeff-02,2026-12-06,8,jeff,jeff-approval,M13,W1-40,1,Y,,"""You run searches first"": K7 searches (16:33 UTC)"
+H-20261206-jeff-03,2026-12-06,8,jeff,jeff-approval,M13,W1-40,1,Y,,"""Only Bindline"", ""Bindline clears K7"" (16:36 UTC)"
+H-20261206-fable-02,2026-12-06,8,fable,unattended-agent,M13,W1-40,2,N,,"#269: review, SIGN-OFF 382df8c (16:41-16:43 UTC)"
+H-20261206-opus-04,2026-12-06,8,opus,bot-attended,M13,W1-40,9,Y,,#269 merged; K7 record minors for the next PR (16:44-16:53 UTC)
+H-20261206-opus-05,2026-12-06,8,opus,bot-attended,C,W1-40,22,Y,,"S16-ADR: ADR-0038 #270 drafted, fixed after review (16:53-17:15 UTC)"
+H-20261206-jeff-04,2026-12-06,8,jeff,jeff-approval,C,W1-40,1,Y,,"S16-ADR: ""lets get stage 16 built"": stage 16 go-ahead (16:46 UTC)"
+H-20261206-fable-03,2026-12-06,8,fable,unattended-agent,C,W1-40,4,N,,"S16-ADR: #270: review, NOT SIGNED 70db680 (16:57-17:01 UTC)"
+H-20261206-fable-04,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-ADR: #270: fix check, SIGN-OFF 20adbf9 (17:07-17:08 UTC)"
+H-20261206-jeff-05,2026-12-06,8,jeff,jeff-approval,C,W1-40,1,Y,,"S16-ADR: ""Y A-115"": #270 at 20adbf9 (17:36 UTC)"
+H-20261206-opus-06,2026-12-06,8,opus,bot-attended,C,W1-40,151,Y,,"S16-1 to S16-7: #270 on Y A-115, #271 to #279 merged (17:36-20:07 UTC)"
+H-20261206-opus-07,2026-12-06,8,opus,unattended-agent,C,W1-40,6,N,,S16-4 builder: T4 output-hash test for #271 (17:36-17:42 UTC)
+H-20261206-engineer-01,2026-12-06,8,engineer,unattended-agent,C,W1-40,9,N,,"S16-1 notices, SBOM and data audit for #272 (17:37-17:46 UTC)"
+H-20261206-opus-08,2026-12-06,8,opus,unattended-agent,C,W1-40,9,N,,S16-2 builder: model adapter for #273 (17:43-17:52 UTC)
+H-20261206-fable-05,2026-12-06,8,fable,unattended-agent,C,W1-40,4,N,,"S16-1: #272: review, SIGN-OFF 5e2d478 (17:51-17:55 UTC)"
+H-20261206-fable-06,2026-12-06,8,fable,unattended-agent,C,W1-40,3,N,,"S16-2: #273: review, SIGN-OFF cc582f4 (17:56-17:59 UTC)"
+H-20261206-opus-09,2026-12-06,8,opus,unattended-agent,C,W1-40,9,N,,S16-5 builder: results view for #275 (17:57-18:06 UTC)
+H-20261206-engineer-02,2026-12-06,8,engineer,unattended-agent,C,W1-40,8,N,,S16-3 sample dataset for #274 (17:57-18:05 UTC)
+H-20261206-opus-10,2026-12-06,8,opus,unattended-agent,C,W1-40,5,N,,S16-5 builder: #275 symlink fix (18:09-18:14 UTC)
+H-20261206-fable-07,2026-12-06,8,fable,unattended-agent,C,W1-40,5,N,,"S16-3: #274: review, SIGN-OFF ac04d10 (18:09-18:14 UTC)"
+H-20261206-engineer-03,2026-12-06,8,engineer,unattended-agent,C,W1-40,11,N,,S16-4 wheel and Docker for #276 (18:09-18:20 UTC)
+H-20261206-fable-08,2026-12-06,8,fable,unattended-agent,C,W1-40,3,N,,"S16-5: #275: review, NOT SIGNED 53c9205 (18:19-18:22 UTC)"
+H-20261206-writing-01,2026-12-06,8,writing,unattended-agent,C,W1-40,6,N,,S16-6 guides for #277 (18:21-18:27 UTC)
+H-20261206-opus-11,2026-12-06,8,opus,unattended-agent,C,W1-40,8,N,,S16-5 builder: #275 B-1 and B-2 fixes (18:23-18:31 UTC)
+H-20261206-fable-09,2026-12-06,8,fable,unattended-agent,C,W1-40,3,N,,"S16-4: #276: review, NOT SIGNED 94d7826 (18:25-18:28 UTC)"
+H-20261206-fable-10,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-5: #275: fix check, SIGN-OFF 6f8d47d (18:36-18:37 UTC)"
+H-20261206-engineer-04,2026-12-06,8,engineer,unattended-agent,C,W1-40,6,N,,"S16-4 #276 B-1, B-2 and CI fixes (18:37-18:43 UTC)"
+H-20261206-fable-11,2026-12-06,8,fable,unattended-agent,C,W1-40,2,N,,"S16-4: #276: fix check, SIGN-OFF 5d7331d (18:47-18:49 UTC)"
+H-20261206-fable-12,2026-12-06,8,fable,unattended-agent,C,W1-40,3,N,,"S16-6: #277: review, NOT SIGNED 856b075 (18:57-19:00 UTC)"
+H-20261206-opus-12,2026-12-06,8,opus,unattended-agent,C,W1-40,12,N,,S16-7 builder: code minors for #278 (18:57-19:09 UTC)
+H-20261206-fable-13,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-6: #277: fix check, SIGN-OFF 4bee713 (19:04-19:05 UTC)"
+H-20261206-fable-14,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-6: #277: format fix check, SIGN-OFF 4e13ac4 (19:18-19:19 UTC)"
+H-20261206-fable-15,2026-12-06,8,fable,unattended-agent,C,W1-40,3,N,,"S16-7: #278: review, SIGN-OFF 0e8b5da (19:23-19:26 UTC)"
+H-20261206-fable-16,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-7: #278: fix check, SIGN-OFF 7d8233b (19:27-19:28 UTC)"
+H-20261206-opus-13,2026-12-06,8,opus,unattended-agent,C,W1-40,9,N,,S16-7 builder: final minors for #279 (19:38-19:47 UTC)
+H-20261206-fable-17,2026-12-06,8,fable,unattended-agent,C,W1-40,4,N,,"S16-7: #279: review, SIGN-OFF fac3732 (19:51-19:55 UTC)"
+H-20261206-opus-14,2026-12-06,8,opus,bot-attended,A2,W1-40,21,Y,,wk07 roll-up #280 opened and fixed (20:07-20:28 UTC)
+H-20261206-writing-02,2026-12-06,8,writing,unattended-agent,A2,W1-40,6,N,,wk07 roll-up draft for #280 (20:07-20:13 UTC)
+H-20261206-fable-18,2026-12-06,8,fable,unattended-agent,A2,W1-40,6,N,,"#280: review, NOT SIGNED ee04d66 (20:18-20:24 UTC)"
+H-20261206-fable-19,2026-12-06,8,fable,unattended-agent,A2,W1-40,1,N,,"#280: fix check, SIGN-OFF ffe8077 (20:28-20:29 UTC)"
+H-20261206-opus-15,2026-12-06,8,opus,bot-attended,A2,W1-40,1,Y,,#280 merged (20:39-20:40 UTC)
+H-20261206-jeff-06,2026-12-06,8,jeff,jeff-approval,C,W1-40,1,Y,,"S16-4: ""yes, install colima"": Docker check on the Mac (21:28 UTC)"
+H-20261206-opus-16,2026-12-06,8,opus,bot-attended,C,W1-40,19,Y,,"S16-4: Colima installed, image built and verified; #281 fixed (21:28-21:47 UTC)"
+H-20261206-fable-20,2026-12-06,8,fable,unattended-agent,C,W1-40,3,N,,"S16-4: #281: review, NOT SIGNED ba2d35a (21:35-21:38 UTC)"
+H-20261206-fable-21,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-4: #281: fix check, NOT SIGNED 0b7b820 (PR body) (21:46-21:47 UTC)"
+H-20261206-fable-22,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,S16-4: #281: SIGN-OFF 0b7b820 on the merge message (21:47-21:48 UTC)
+H-20261206-opus-17,2026-12-06,8,opus,bot-attended,C,W1-40,45,Y,,S16-7: #281 to #283 merged; RC f68be6b checked; #284 opened (21:56-22:41 UTC)
+H-20261206-fable-23,2026-12-06,8,fable,unattended-agent,C,W1-40,6,N,,"S16-7: #282: review, SIGN-OFF d56c114 (22:01-22:07 UTC)"
+H-20261206-fable-24,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-7: #283: review, SIGN-OFF b913682 (22:13-22:14 UTC)"
+H-20261206-fable-25,2026-12-06,8,fable,unattended-agent,C,W1-40,6,N,,S16-7: release candidate f68be6b: RC SIGN-OFF (22:20-22:26 UTC)
+H-20261206-writing-03,2026-12-06,8,writing,unattended-agent,C,W1-40,4,N,,S16-7 exit record for #284 (22:26-22:30 UTC)
+H-20261206-fable-26,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-7: #284: review, NOT SIGNED bf1375c (22:36-22:37 UTC)"
+H-20261206-fable-27,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S16-7: #284: fix check, SIGN-OFF 6dbfdd1 (22:41-22:42 UTC)"
+H-20261206-opus-18,2026-12-06,8,opus,bot-attended,C,W1-40,1,Y,,S16-7: #284 merged; stage 16 exits (22:52-22:53 UTC)
+H-20261206-jeff-07,2026-12-06,8,jeff,jeff-approval,C,W1-40,1,Y,,"S17: ""Start fresh"": public history (23:04 UTC)"
+H-20261206-opus-19,2026-12-06,8,opus,bot-attended,C,W1-40,25,Y,,S17: ADR-0039 drafted; #285 fixed; #286 opened (23:04-23:29 UTC)
+H-20261206-jeff-08,2026-12-06,8,jeff,jeff-approval,C,W1-40,1,Y,,"S17: ""Remove them"": T2 CLI capture files (23:06 UTC)"
+H-20261206-fable-28,2026-12-06,8,fable,unattended-agent,C,W1-40,6,N,,"S17: #285: ADR-0039 review, NOT SIGNED a711d3b (23:11-23:17 UTC)"
+H-20261206-fable-29,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S17: #285: fix check, NOT SIGNED 83d15c0 (23:23-23:24 UTC)"
+H-20261206-fable-30,2026-12-06,8,fable,unattended-agent,C,W1-40,1,N,,"S17: #286: fix check, SIGN-OFF 5d8bfa8 (23:29-23:30 UTC)"
+H-20261206-opus-20,2026-12-06,8,opus,bot-attended,C,W1-40,1,Y,,S17: #286 CI read; Y A-116 asked (23:40-23:41 UTC)

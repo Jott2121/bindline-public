@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261021-elon-15,2026-10-21,1,elon,bot-attended,M2,W1-34,1,Y,PR-21,delegated merge per D4 (Elon+Fable): #39 squash-merged as f677d4f (23:37 UTC)
+H-20261021-opus-27,2026-10-21,1,opus,bot-attended,M3,W1-40,9,Y,PR-22,Stages 3 and 4 status at f677d4f; AIDev citation; S34-F1 to F3 (23:38-23:47 UTC)

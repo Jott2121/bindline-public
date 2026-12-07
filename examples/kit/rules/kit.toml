@@ -1,0 +1,21 @@
+# The kit example's rules. Replace owners, statements and citations with your own policy.
+
+[[rule]]
+id = "R-EVID-01"
+owner = "FPA"
+statement = "A load-bearing claim needs a live LAB or FIELD card of its task class."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "BLOCK"
+check = "grade_supports"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/evidence-fail.csv"]
+
+[[rule]]
+id = "R-DBL-01"
+owner = "FPA"
+statement = "One saving may be claimed once: at most one claim per cell and quarter."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "BLOCK"
+check = "single_claim"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/double-fail.csv"]

@@ -1,0 +1,18 @@
+card_id = "C-0102"
+title = "SYNTHETIC EXAMPLE: new-hire packs, vendor agent, October pilot"
+task_class = "hr.onboarding-pack"
+owner_role = "TALENT-OPS"
+grade = "FIELD"
+org_scope = "SHARED-SVC/onboarding"
+measured_at = "2026-11-02T00:00:00Z"
+expires_at = "2027-04-30T00:00:00Z"
+expiry_events = ["performer_version_change", "protocol_change"]
+is_synthetic = true
+notes = "SYNTHETIC kit example: invented figures, not a measurement."
+
+[performer]
+model_family = "example-vendor"
+model = "onboarding-agent"
+kind = "hosted"
+version = "onboarding-agent@2.1.0@2026-09-20"
+version_status = "known"

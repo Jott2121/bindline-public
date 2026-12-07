@@ -1,0 +1,22 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261019-jeff-01,2026-10-19,1,jeff,jeff-approval,M3,W1-15,5,Y,PR-10,network allow-list for huggingface.co (hands-on; estimate)
+H-20261019-opus-01,2026-10-19,1,opus,bot-attended,M3,W1-15,3,Y,PR-10,network walkthrough; access test (14:38-14:41 UTC)
+H-20261019-opus-02,2026-10-19,1,opus,bot-attended,M3,W1-10,3,Y,PR-10,revision approved: both counts reproduce at 68ed5f4 (W1-10)
+H-20261019-jeff-02,2026-10-19,1,jeff,jeff-approval,M3,W1-15,2,Y,PR-10,merge Y A-07
+H-20261019-jeff-03,2026-10-19,1,jeff,jeff-approval,A1,W1-16,2,Y,PR-07a1,PR-07a calls (Fable run now; split)
+H-20261019-opus-03,2026-10-19,1,opus,bot-attended,A1,W1-16,5,Y,PR-07a1,PR-10 merge; main runs; PR-07a scope and calls (14:47-14:52 UTC)
+H-20261019-jeff-04,2026-10-19,1,jeff,jeff-approval,M1,W1-17,1,Y,PR-07a1,merge Y A-08a
+H-20261019-opus-07,2026-10-19,1,opus,bot-attended,M1,W1-17,1,Y,PR-07a1,PR-07a1 squash-merged; PR-07a2 retargeted and main merged in (15:07-15:08 UTC)
+H-20261019-jeff-05,2026-10-19,1,jeff,jeff-approval,M1,W1-17,1,Y,PR-07a2,merge Y A-08b
+H-20261019-opus-08,2026-10-19,1,opus,bot-attended,M1,W1-17,1,Y,PR-07a2,PR-07a2 squash-merged after CI 13/13 on be0af7a (15:09-15:10 UTC)
+H-20261019-jeff-11,2026-10-19,1,jeff,jeff-approval,M2,W1-22,1,Y,PR-09a,merge Y A-09 (lists and schema PROPOSALs)
+H-20261019-opus-21,2026-10-19,1,opus,bot-attended,M2,W1-22,1,Y,PR-09a,PR-09a squash-merged; main merged into PR-08 and PR-07b (from 17:33 UTC)
+H-20261019-jeff-12,2026-10-19,1,jeff,jeff-approval,M1,W1-14,1,Y,PR-06c,merge Y A-06c
+H-20261019-opus-23,2026-10-19,1,opus,bot-attended,M1,W1-14,1,Y,PR-06c,PR-06c squash-merged after CI 13/13; main merged into PR-08 (from 17:38 UTC)
+H-20261019-jeff-13,2026-10-19,1,jeff,jeff-approval,M2,W1-33,1,Y,PR-09b,merge Y A-13
+H-20261019-opus-25,2026-10-19,1,opus,bot-attended,M2,W1-33,2,Y,PR-09b,PR-09b squash-merged at 17:58 UTC; main merged into PR-08 and PR-07b
+H-20261019-opus-30,2026-10-19,1,opus,bot-attended,M1,W1-30,1,Y,PR-12,answered when the freeze values arrive (18:24-18:25 UTC)
+H-20261019-jeff-15,2026-10-19,1,jeff,jeff-approval,M3,W1-26,1,Y,PR-11,Q8 reopened (droplet asked); decision 7 yes
+H-20261019-opus-31,2026-10-19,1,opus,bot-attended,M1,W1-24,1,Y,PR-08,T1 sensitivity (a) wording per decision 7 (18:49-18:50 UTC)
+H-20261019-jeff-17,2026-10-19,1,jeff,jeff-approval,M3,W1-26,1,Y,PR-11,merge Y A-11
+H-20261019-opus-33,2026-10-19,1,opus,bot-attended,M3,W1-26,3,Y,PR-11,PR-11 squash-merged; main merged into PR-08 PR-07b and PR-12 (18:53-18:56 UTC)

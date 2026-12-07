@@ -1,0 +1,60 @@
+{
+  "dataset": "hao-li/AIDev",
+  "repo_type": "dataset",
+  "revision": "68ed5f4b80d27a9e057fc57567f38bd322ac73ec",
+  "revision_evidence": "68ed5f4 'Update README.md' (2026-05-10 UTC), the last commit before a1a0e85 'Promote v4 (AIDev-2.7M, cutoff Nov 2025) to main' (2026-08-21 UTC); all_pull_request 932,791 rows and the curated pull_request 33,596 rows reproduce the paper (arXiv:2602.09185); every file's SHA-256 equals its LFS sha256",
+  "paper": "arXiv:2602.09185",
+  "retrieved_utc": "2026-10-19T14:43:56Z",
+  "tool": "huggingface_hub 2.2.0",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 15808,
+      "sha256": "90c878d05f07c356737e2cfde6afebfdf6c4ba1445bf686761007570b73833a9"
+    },
+    {
+      "path": "all_pull_request.parquet",
+      "bytes": 330776130,
+      "sha256": "3648c371a0518ce24a3b1322bad6c21e5021698eac515894bcec713d656bc223",
+      "table": "all_pull_request",
+      "rows": 932791
+    },
+    {
+      "path": "all_repository.parquet",
+      "bytes": 6136253,
+      "sha256": "682a612d420420b1c738930332c78eae46268fc3bee7de12ca2f49da657741b1",
+      "table": "all_repository",
+      "rows": 116211
+    },
+    {
+      "path": "pull_request.parquet",
+      "bytes": 16855612,
+      "sha256": "08f520b5ef36b6281f82090db09ac14aefc3534ee113886e7bc85131fd8d214c",
+      "table": "pull_request",
+      "rows": 33596
+    },
+    {
+      "path": "repository.parquet",
+      "bytes": 167251,
+      "sha256": "5b76717c39be1cada097d680aa0fcecd03611aa52ae05ef7f1d1e0e1e8b34192",
+      "table": "repository",
+      "rows": 2807
+    }
+  ],
+  "row_counts": {
+    "all_pull_request": 932791,
+    "all_repository": 116211,
+    "pull_request": 33596,
+    "repository": 2807
+  },
+  "columns_used": {
+    "all_pull_request": [
+      "id",
+      "number",
+      "agent",
+      "created_at",
+      "repo_url"
+    ]
+  },
+  "licence_note": "No single dataset licence; each source repository retains its own (dataset card, via RESEARCH-v2 R-1)"
+}

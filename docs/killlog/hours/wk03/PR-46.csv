@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261101-opus-02,2026-11-01,3,opus,bot-attended,M8,W1-40,3,Y,PR-46,CI back: #69 re-run; scan secret mismatch found and reported (00:16-00:19 UTC)

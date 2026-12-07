@@ -1,0 +1,7 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261108-jeff-06,2026-11-08,4,jeff,jeff-approval,M1,W1-40,1,Y,PR-99,"""Go with (c)"": local gate until Dec 1; relayed with Allow (20:48 UTC)"
+H-20261108-jeff-07,2026-11-08,4,jeff,jeff-approval,M1,W1-40,1,Y,PR-99,"""Y A-52"": D4 local gate until 2026-12-01 (21:18 UTC)"
+H-20261108-opus-20,2026-11-08,4,opus,bot-attended,M1,W1-40,8,Y,PR-99,#126 merged on the relay; blocked edits undone; asked for Y (20:49-20:57 UTC)
+H-20261108-opus-21,2026-11-08,4,opus,bot-attended,M1,W1-40,8,Y,PR-99,#127 and #128 merged; pre-push local gate PR (21:18-21:26 UTC)
+H-20261108-opus-22,2026-11-08,4,opus,bot-attended,M1,W1-40,6,Y,PR-99,Fable fixes: light review and merge wording; hook order (21:29-21:35 UTC)
+H-20261108-opus-24,2026-11-08,4,opus,bot-attended,M1,W1-40,1,Y,PR-99,#129 merged on Y A-52 (21:37-21:38 UTC)

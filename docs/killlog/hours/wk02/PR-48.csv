@@ -1,0 +1,21 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-jeff-03,2026-10-31,2,jeff,jeff-approval,M1,W1-08,1,Y,PR-48,"""agree lets go with your four recommendations"" 19:10Z (became A-37 and A-40)"
+H-20261031-jeff-04,2026-10-31,2,jeff,jeff-approval,M1,W1-08,1,Y,PR-43,"""Y A-37"" 19:12Z on #66 head 02d7cf4"
+H-20261031-jeff-05,2026-10-31,2,jeff,jeff-approval,M1,W1-08,1,Y,PR-43,"""Y A-37"" 19:18Z on #66 head 3bff770"
+H-20261031-jeff-06,2026-10-31,2,jeff,jeff-approval,M3,W1-40,1,Y,PR-42,"""Y A-34"" 19:19Z on #48 head 31d38cb; size exception accepted"
+H-20261031-jeff-07,2026-10-31,2,jeff,jeff-approval,M1,W1-08,1,Y,PR-30,"""Y A-38"" and ""Y A-39"" 19:20Z: two messages in one minute"
+H-20261031-jeff-08,2026-10-31,2,jeff,jeff-approval,M8,W1-40,1,Y,PR-45,"""agree go with your plan"" 19:22Z on the outside review (A-40)"
+H-20261031-jeff-09,2026-10-31,2,jeff,jeff-approval,M8,W1-40,1,Y,PR-45,"""Y A-40"" 19:29Z on #68 head 8c8f5f5"
+H-20261031-jeff-10,2026-10-31,2,jeff,jeff-approval,M1,W1-08,1,Y,PR-43,"""Y A-37"" 19:30Z on #66 head 10d452b"
+H-20261031-jeff-11,2026-10-31,2,jeff,jeff-approval,M1,W1-08,1,Y,PR-43,"""Y A-37 Y A-40"" 19:41Z on final heads 16ee9f4 and 736e861"
+H-20261031-jeff-12,2026-10-31,2,jeff,jeff-approval,M1,W1-08,21,Y,PR-48,relayed the local-CI prompt to Elon and its results (about 21:25-21:46 UTC)
+H-20261031-jeff-13,2026-10-31,2,jeff,jeff-approval,M3,W1-40,6,Y,PR-48,hands-on: Mac part 2 draw and dev export (about 21:52-21:58 UTC)
+H-20261031-jeff-14,2026-10-31,2,jeff,jeff-approval,M3,W1-40,3,Y,PR-48,listed data root and iCloud folder; backup refresh started (22:06-22:09 UTC)
+H-20261031-elon-01,2026-10-31,2,elon,bot-attended,M1,W1-08,20,Y,PR-48,local CI on seven heads; #48's test job misreported (about 21:26-21:46)
+H-20261031-fable-02,2026-10-31,2,fable,unattended-agent,M7,W1-40,6,N,PR-37,#59 round 2 at adcab8c: sign-off and 2 minors (18:53-18:59 UTC)
+H-20261031-fable-03,2026-10-31,2,fable,unattended-agent,M3,W1-40,6,N,PR-42,#48 and #65 at 31d38cb and d15183d: both sign-off (19:05-19:11 UTC)
+H-20261031-fable-04,2026-10-31,2,fable,unattended-agent,M1,W1-08,4,N,PR-43,#64 sign-off and #66 blocked on B-1 (19:12-19:16 UTC)
+H-20261031-fable-05,2026-10-31,2,fable,unattended-agent,M8,W1-40,6,N,PR-44,#66 round 2 and #67 round 1: both blocked (19:17-19:23 UTC)
+H-20261031-fable-06,2026-10-31,2,fable,unattended-agent,M8,W1-40,6,N,PR-44,#66 r3 #67 r2 #68 r1: all blocked (19:26-19:32 UTC)
+H-20261031-fable-07,2026-10-31,2,fable,unattended-agent,M8,W1-40,6,N,PR-44,#66 r4 #67 r3 #68 r2: all sign-off (19:35-19:41 UTC)
+H-20261031-opus-23,2026-10-31,2,opus,bot-attended,M3,W1-40,3,Y,PR-48,records: draw in ADR-0017; Fable minors; hour rows of today (22:16-22:19 UTC)

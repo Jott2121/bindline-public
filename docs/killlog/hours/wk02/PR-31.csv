@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-01,2026-10-29,2,opus,bot-attended,M7,W1-40,3,Y,PR-31,picked up as lead from the Oct 29 handoff; four asks to Jeff (22:15-22:18 UTC)
+H-20261029-opus-02,2026-10-29,2,opus,bot-attended,M7,W1-40,4,Y,PR-31,recon.faulted generator + reconciler; tests R-01 to R-09 first (22:18-22:22 UTC)

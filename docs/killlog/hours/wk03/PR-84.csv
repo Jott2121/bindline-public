@@ -1,0 +1,14 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261106-jeff-08,2026-11-06,3,jeff,jeff-approval,M5,W1-40,1,Y,PR-84,"""Y A-46"": frontier freeze ADR-0020 (15:28 UTC)"
+H-20261106-opus-09,2026-11-06,3,opus,bot-attended,M6,W1-40,2,Y,PR-84,#108 merged on Y A-46; T3(1) grid launch 1 from main (15:28-15:30 UTC)
+H-20261106-jeff-09,2026-11-06,3,jeff,jeff-approval,M6,W1-40,1,Y,PR-84,"""merge the grid receipt PR when Fable signs off"" (16:18 UTC)"
+H-20261106-opus-10,2026-11-06,3,opus,bot-attended,M7,W1-40,2,Y,PR-84,terminal question answered; A-0004 state checked (16:18-16:20 UTC)
+H-20261106-opus-11,2026-11-06,3,opus,bot-attended,M7,W1-40,5,Y,PR-84,other session found; A-0004 prompt for Jeff (16:25-16:30 UTC)
+H-20261106-opus-12,2026-11-06,3,opus,bot-attended,M6,W1-40,2,Y,PR-84,container restart killed launch 1; grid launch 2 (17:42-17:44 UTC)
+H-20261106-jeff-10,2026-11-06,3,jeff,jeff-approval,M7,W1-40,15,Y,PR-84,hands-on: tag prereg-v1-a4 signed and pushed (A-47) (18:31-18:46 UTC)
+H-20261106-jeff-11,2026-11-06,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-84,"""Y A-48"": tag record PR-83 (20:44 UTC)"
+H-20261106-opus-13,2026-11-06,3,opus,bot-attended,M6,W1-40,3,Y,PR-84,#112 merged; restart killed launch 2; launch 3 with watcher (20:44-20:47 UTC)
+H-20261106-jeff-12,2026-11-06,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-84,"""Defaults"": G-08 kept to T3; count once across sessions (21:19 UTC)"
+H-20261106-opus-14,2026-11-06,3,opus,bot-attended,M8,W1-40,2,Y,PR-84,defaults noted; tag-row window proposed (21:19-21:21 UTC)
+H-20261106-opus-15,2026-11-06,3,opus,bot-attended,M6,W1-40,1,Y,PR-84,grid watcher re-armed (22:46-22:47 UTC)
+H-20261106-opus-16,2026-11-06,3,opus,bot-attended,M6,W1-40,3,Y,PR-84,T3(1) FAIL 118 of 192; receipt and count-once splits (23:04-23:07 UTC)

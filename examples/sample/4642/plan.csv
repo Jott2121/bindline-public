@@ -1,0 +1,6 @@
+row_type,bu,region,work_stream,job_family,quarter,headcount,unit,baseline,claimed_saving,claim_owner,claim_type,card_ids,saved_in,demand_basis,reviewer_pool,planned_reviewer_fte,agent_volume
+bu_total,BU-A,*,*,*,2027-Q1,158,FTE,158,14,,,,,,,,
+cell,BU-A,NA,recon,reviewer,2027-Q1,51,FTE,51,4,BU-OPS,hours-capacity,C-0611,,,P-A1,6.0,17380
+cell,BU-A,EU,pr-review,agent,2027-Q1,27,FTE,27,5,BU-OPS,hours-capacity,C-0613,,,,,
+cell,BU-A,APAC,pr-review,clerk,2027-Q1,50,FTE,50,5,BU-OPS,hours-capacity,C-0613,,,,,
+cell,BU-A,NA,drafting,manager,2027-Q1,30,FTE,30,0,,,,,,,,

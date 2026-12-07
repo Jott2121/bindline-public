@@ -1,0 +1,22 @@
+{
+  "schema_version": "card/v0",
+  "card_id": "C-0003",
+  "title": "SYNTHETIC EXAMPLE: vendor claim on ticket triage",
+  "task_class": "ticket.triage",
+  "owner_role": "BU-OPS",
+  "grade": "PRIOR",
+  "performer": {
+    "model_family": "unknown-vendor",
+    "model": "hosted-agent",
+    "kind": "hosted",
+    "version": null,
+    "version_status": "unknown"
+  },
+  "measured_at": "2026-10-01T00:00:00Z",
+  "expires_at": "2027-04-01T00:00:00Z",
+  "provenance": {
+    "source_ref": "Invented vendor-deck claim for illustration; no real source"
+  },
+  "is_synthetic": true,
+  "notes": "Scenario only."
+}

@@ -1,0 +1,4 @@
+row_type,bu,region,work_stream,job_family,quarter,headcount,unit,baseline,claimed_saving,claim_owner,claim_type,card_ids,saved_in,demand_basis,reviewer_pool,planned_reviewer_fte,agent_volume
+bu_total,FIN-OPS,*,*,*,2027-Q1,34,FTE,34,4,,,,,,,,
+cell,FIN-OPS,EU,reconciliation,analyst,2027-Q1,24,FTE,24,3,BU-OPS,hours-capacity,C-0001,,,,,
+cell,FIN-OPS,EU,reconciliation,manager,2027-Q1,10,FTE,10,1,BU-OPS,hours-capacity,C-0001,FIN-OPS/EU/reconciliation/analyst,,,,

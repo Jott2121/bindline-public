@@ -1,0 +1,16 @@
+{
+ "exporter_sha256": "bc384e81dd95bcbf58b681fcbb70a5e3d615fe1d710ece9bb9e622e8b7fe7661",
+ "inputs_sha256": {
+  "derived/panel_v1.parquet": "50fa906ea8bb25d7f74fd0b2f3503ae25c4dd89643b00ae48d12ed7133f4dcd1",
+  "derived/post_window_dev_v1.parquet": "988c551a11f04d3676bd8b89550de1c45bca6c07acf230e619aec19f858de84b",
+  "derived/t1_stats_dev_v1.parquet": "48d1732effba634da1909329c2f1585699e980bd67f3e8c5e8c10fb9581ebccb",
+  "github/pull.sqlite": "7cf59f603e6ea798e58e29a3b099001224c946e74ed34edc93e511e5b75d9a7e",
+  "split/assignment.csv": "6c85a1b66977b39e1017a7aa7808a9b9df1c8fff01ce451fff474aa2335de68f",
+  "split/split.json": "b87364d329f021184ca2d8f78c2c80e283bfd1bdb7895f3b8f1257f6bbca2ae5"
+ },
+ "rows": {
+  "panel_dev_post.csv": 129,
+  "panel_pre_dev.csv": 258,
+  "t1_stats_dev.csv": 43
+ }
+}

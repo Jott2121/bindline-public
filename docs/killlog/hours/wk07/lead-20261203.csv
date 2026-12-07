@@ -1,0 +1,38 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261203-jeff-01,2026-12-03,7,jeff,jeff-approval,M13,W1-40,1,Y,,"""Y A-110"": #253 at aa29b8b (20:11 UTC)"
+H-20261203-opus-01,2026-12-03,7,opus,bot-attended,M13,W1-40,43,Y,,"#253 on Y A-110, #255 to #257 merged; checkpoint 2 (20:11-20:54 UTC)"
+H-20261203-fable-01,2026-12-03,7,fable,unattended-agent,M13,W1-40,1,N,,"#255: fix check, SIGN-OFF 9b09c30 (20:15-20:16 UTC)"
+H-20261203-fable-02,2026-12-03,7,fable,unattended-agent,M13,W1-40,1,N,,"#256: review, SIGN-OFF 57732fc (20:25-20:26 UTC)"
+H-20261203-fable-03,2026-12-03,7,fable,unattended-agent,M13,W1-40,4,N,,"#257: review and fix check, SIGN-OFF fc3d8f9 (20:35-20:39 UTC)"
+H-20261203-fable-04,2026-12-03,7,fable,unattended-agent,M13,W1-40,2,N,,product checkpoint 2 as buyer at a5e53b2 (20:46-20:48 UTC)
+H-20261203-opus-02,2026-12-03,7,opus,bot-attended,M13,W1-40,20,Y,,"#258 fixed, merged; hours rows; #259 G-06 built and fixed (20:54-21:14 UTC)"
+H-20261203-fable-05,2026-12-03,7,fable,unattended-agent,M13,W1-40,2,N,,"#258: review, SIGN-OFF f2f6945 (20:53-20:55 UTC)"
+H-20261203-fable-06,2026-12-03,7,fable,unattended-agent,M13,W1-40,6,N,,"#259: NOT SIGNED 29b4c76, fix check SIGN-OFF c313da6 (21:08-21:14 UTC)"
+H-20261203-opus-03,2026-12-03,7,opus,bot-attended,A2,W1-40,1,Y,,#259 merged per D4 (21:23-21:24 UTC)
+H-20261203-fable-07,2026-12-03,7,fable,unattended-agent,M13,W1-40,1,N,,"#256: fix check, SIGN-OFF 7787de2 (20:35-20:36 UTC)"
+H-20261203-fable-08,2026-12-03,7,fable,unattended-agent,M13,W1-40,1,N,,"#258: fix check, SIGN-OFF 9d533f3 (21:03-21:04 UTC)"
+H-20261203-opus-04,2026-12-03,7,opus,bot-attended,A2,W1-40,11,Y,,#260 day file opened and fixed after review (21:24-21:35 UTC)
+H-20261203-fable-09,2026-12-03,7,fable,unattended-agent,A2,W1-40,2,N,,"#260: review, NOT SIGNED 26beee1 (21:28-21:30 UTC)"
+H-20261203-fable-10,2026-12-03,7,fable,unattended-agent,A2,W1-40,1,N,,"#260: fix check, SIGN-OFF 854d191 (21:35-21:36 UTC)"
+H-20261203-opus-05,2026-12-03,7,opus,bot-attended,A2,W1-40,1,Y,,#260 merged (21:45-21:46 UTC)
+H-20261203-writing-01,2026-12-03,7,writing,unattended-agent,M13,W1-40,7,N,,video script draft for #261 (21:45-21:52 UTC)
+H-20261203-jeff-02,2026-12-03,7,jeff,jeff-approval,M13,W1-40,1,Y,,"""you run it on a session on my mac"": T6(i) run 2 (21:49 UTC)"
+H-20261203-opus-06,2026-12-03,7,opus,bot-attended,M13,W1-40,30,Y,,"#261 video script, #262 ADR-0036 opened and fixed (21:46-22:16 UTC)"
+H-20261203-opus-07,2026-12-03,7,opus,unattended-agent,M13,W1-40,8,N,,local session: ADR-0036 and seed list for #262 (21:50-21:58 UTC)
+H-20261203-fable-11,2026-12-03,7,fable,unattended-agent,M13,W1-40,2,N,,"#261: review, NOT SIGNED b5d3289 (21:56-21:58 UTC)"
+H-20261203-writing-02,2026-12-03,7,writing,unattended-agent,M13,W1-40,9,N,,video script review fixes f1208e7 (21:58-22:07 UTC)
+H-20261203-fable-12,2026-12-03,7,fable,unattended-agent,M13,W1-40,2,N,,"#262: review, SIGN-OFF 9880880 (22:02-22:04 UTC)"
+H-20261203-opus-08,2026-12-03,7,opus,unattended-agent,M13,W1-40,7,N,,local session: ADR-0036 minors c311d87 (22:04-22:11 UTC)
+H-20261203-fable-13,2026-12-03,7,fable,unattended-agent,M13,W1-40,4,N,,"#261: fix check, SIGN-OFF f1208e7 (22:07-22:11 UTC)"
+H-20261203-fable-14,2026-12-03,7,fable,unattended-agent,M13,W1-40,4,N,,"#262: fix check, SIGN-OFF c311d87 (22:11-22:15 UTC)"
+H-20261203-opus-09,2026-12-03,7,opus,bot-attended,M13,W1-40,1,Y,,#262 CI read; Y asked (22:26-22:27 UTC)
+H-20261203-jeff-03,2026-12-03,7,jeff,jeff-approval,M13,W1-40,1,Y,,"""Y A-111"": #262 at c311d87 (22:52 UTC)"
+H-20261203-opus-10,2026-12-03,7,opus,bot-attended,M13,W1-40,36,Y,,"#262 on Y A-111, #263 on Y A-112, #261 merged; run 2 checked (22:52-23:28 UTC)"
+H-20261203-opus-11,2026-12-03,7,opus,unattended-agent,M13,W1-40,6,N,,"local session: T6(i) run 2 at 33a1ffb, 40 of 40 (23:00-23:06 UTC)"
+H-20261203-fable-15,2026-12-03,7,fable,unattended-agent,M13,W1-40,2,N,,"#263: review, NOT SIGNED 3a46a76 (23:11-23:13 UTC)"
+H-20261203-fable-16,2026-12-03,7,fable,unattended-agent,M13,W1-40,1,N,,"#263: fix check, SIGN-OFF ecdc109 (23:21-23:22 UTC)"
+H-20261203-jeff-04,2026-12-03,7,jeff,jeff-approval,M13,W1-40,1,Y,,"""Y A-112"": #263 at ecdc109 (23:22 UTC)"
+H-20261203-opus-12,2026-12-03,7,opus,bot-attended,M13,W1-40,30,Y,,"#264 freeze ADR on Y A-113; T4 runner step at b0e8ba3 (23:28-23:58 UTC)"
+H-20261203-fable-17,2026-12-03,7,fable,unattended-agent,M13,W1-40,3,N,,"#264: review, NOT SIGNED 543ea85 (23:33-23:36 UTC)"
+H-20261203-fable-18,2026-12-03,7,fable,unattended-agent,M13,W1-40,1,N,,"#264: fix check, SIGN-OFF ebeee06 (23:40-23:41 UTC)"
+H-20261203-jeff-05,2026-12-03,7,jeff,jeff-approval,M13,W1-40,1,Y,,"""Y A-113"": #264 at ebeee06 and T4's re-run (23:45 UTC)"

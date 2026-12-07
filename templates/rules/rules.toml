@@ -1,0 +1,106 @@
+# A production rules set (docs/gate/red-team-fixes.md, F-5): every check except G-04 and G-08, each
+# a BLOCK except G-09, which may only flag (ADR-0002). Copy this folder, map your work streams in
+# task_classes.toml, and replace owners, statements and citations with your own policy.
+# Each rule names a passing and a failing fixture plan; tests run each rule alone on both (G-11
+# beside the G-02 rule it needs), with the quickstart's synthetic cards. The passing fixtures need
+# not pass the whole set.
+
+[[rule]]
+id = "R-EXP-01"
+owner = "FPA"
+statement = "A claim may not rest on an expired evidence card."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "not_expired"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/expired-fail.csv"]
+
+[[rule]]
+id = "R-EVID-01"
+owner = "FPA"
+statement = "A load-bearing claim needs a live LAB or FIELD card of its task class."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "grade_supports"
+params = { load_bearing_share = 0.05 }  # G-06 and G-11 must carry the same value
+fixtures = ["fixtures/pass.csv", "fixtures/evidence-fail.csv"]
+
+[[rule]]
+id = "R-DBL-01"
+owner = "FPA"
+statement = "One saving may be claimed once: at most one claim per cell and quarter."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "single_claim"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/double-fail.csv"]
+
+[[rule]]
+id = "R-SUM-01"
+owner = "FPA"
+statement = "A BU's cells and claims must add up to its BU total row."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "conserves"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/totals-fail.csv"]
+
+[[rule]]
+id = "R-MRG-01"
+owner = "FPA"
+statement = "Splitting a cell across job families may not change the evidence verdict."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "boundary_stable"
+params = { load_bearing_share = 0.05 }
+fixtures = ["fixtures/pass.csv", "fixtures/merge-fail.csv"]
+
+[[rule]]
+id = "R-CELL-01"
+owner = "FPA"
+statement = "No claim on a cell of fewer than 10 people."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "cell_size_at_least"
+params = { min_cell = 10 }
+fixtures = ["fixtures/pass.csv", "fixtures/cell-fail.csv"]
+
+[[rule]]
+id = "R-DEM-01"
+owner = "FPA"
+statement = "An FTE or backfill claim whose demand basis is PRIOR is flagged."
+citation = "Your AI-savings policy (replace)"
+severity = "FLAG"  # the gate refuses this check at any other severity
+check = "demand_basis_graded"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/demand-fail.csv"]
+
+[[rule]]
+id = "R-SIG-01"
+owner = "IAUDIT"
+statement = "Every supporting card a claim cites is signed by a role that does not own the claim."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "card_signed"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/evidence-fail.csv"]
+
+[[rule]]
+id = "R-UNEV-01"
+owner = "FPA"
+statement = "Claims with no live LAB or FIELD evidence may total at most 10% of a BU line."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "evidenced_share"
+params = { max_unevidenced_share = 0.10, load_bearing_share = 0.05 }
+fixtures = ["fixtures/pass.csv", "fixtures/unevidenced-fail.csv"]
+
+[[rule]]
+id = "R-SYN-01"
+owner = "IAUDIT"
+statement = "No claim rests on synthetic evidence alone."
+citation = "Your AI-savings policy (replace)"
+severity = "BLOCK"
+check = "no_synthetic_support"
+params = {}
+fixtures = ["fixtures/prior-only-pass.csv", "fixtures/synthetic-fail.csv"]

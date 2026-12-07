@@ -1,0 +1,8 @@
+# The T6(i) rules folder (docs/t6/t6i-generator-design.md, Part 3): each work stream maps to one
+# of the five frozen task classes. No [classes], [owner_roles] or overrides.
+[work_streams]
+recon = "recon.faulted"
+testgen = "testgen.mutant"
+pr-review = "oss.pr-review"
+triage = "ticket.triage"
+drafting = "doc.drafting"

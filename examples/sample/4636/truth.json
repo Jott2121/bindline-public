@@ -1,0 +1,18 @@
+{
+  "seed": 4636,
+  "class": 8,
+  "expected": "REFUSE",
+  "as_of": "2027-01-15T00:00:00Z",
+  "planted": [
+    [
+      "BU-C",
+      "NA",
+      "testgen",
+      "agent",
+      "2027-Q1"
+    ]
+  ],
+  "lines": [
+    18
+  ]
+}

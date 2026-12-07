@@ -1,0 +1,7 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261102-jeff-03,2026-11-02,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-68,"""defaults"" to the six step-5b settings (23:29 UTC)"
+H-20261102-opus-03,2026-11-02,3,opus,bot-attended,M8,W1-40,3,Y,PR-68,step 5b questions to Jeff; his defaults into design G-8 14-19 (23:28-23:31 UTC)
+H-20261102-jeff-04,2026-11-02,3,jeff,jeff-approval,M8,W1-40,1,Y,PR-68,"""Defaults"" on Fable split-pool and mixed-merge questions (23:52 UTC)"
+H-20261102-opus-04,2026-11-02,3,opus,bot-attended,M8,W1-40,4,Y,PR-68,Fable B1-B4 on #97 fixed; two questions to Jeff (23:33-23:37 UTC)
+H-20261102-opus-05,2026-11-02,3,opus,bot-attended,M8,W1-40,1,Y,PR-68,Jeff defaults into design items 21-22 (23:52-23:53 UTC)
+H-20261102-opus-06,2026-11-02,3,opus,bot-attended,M8,W1-40,2,Y,PR-68,Fable round 2 on #97: item 21 threaded through G-3 G-4 G-5 G-7 (23:53-23:55 UTC)

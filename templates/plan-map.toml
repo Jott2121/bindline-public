@@ -1,0 +1,21 @@
+# The map for templates/plan.xlsx: each G-1 column is its own header.
+# For another export, put its header on the left: "Business unit" = "bu".
+[columns]
+row_type = "row_type"
+bu = "bu"
+region = "region"
+work_stream = "work_stream"
+job_family = "job_family"
+quarter = "quarter"
+headcount = "headcount"
+unit = "unit"
+baseline = "baseline"
+claimed_saving = "claimed_saving"
+claim_owner = "claim_owner"
+claim_type = "claim_type"
+card_ids = "card_ids"
+saved_in = "saved_in"
+demand_basis = "demand_basis"
+reviewer_pool = "reviewer_pool"
+planned_reviewer_fte = "planned_reviewer_fte"
+agent_volume = "agent_volume"

@@ -1,0 +1,12 @@
+# Allow-list: nothing enters the build context but what the Dockerfile copies.
+# That keeps .git, .venv, caches, data-manifests and any data root out of the image.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!NOTICE
+!src/
+!examples/quickstart/
+**/__pycache__
+**/*.pyc

@@ -1,0 +1,5 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261022-elon-02,2026-10-22,1,elon,bot-attended,M3,W1-40,1,Y,PR-23,delegated merge per D4 (Elon+Fable): #41 squash-merged as afc625d (00:52 UTC)
+H-20261022-jeff-01,2026-10-22,1,jeff,jeff-approval,M3,W1-40,1,Y,PR-24,"S34-F1 to F6: ""Yes to all"" 01:44Z"
+H-20261022-opus-02,2026-10-22,1,opus,bot-attended,M3,W1-40,5,Y,PR-24,agent_logins.txt; S34-F1-F6 decided; S34-F7-F8; #41 minors (01:45-01:50 UTC)
+H-20261022-opus-03,2026-10-22,1,opus,bot-attended,M3,W1-40,3,Y,PR-24,agent_logins.txt GraphQL forms; S34-F7-F8 closed; S34-F9 (01:59-02:02 UTC)

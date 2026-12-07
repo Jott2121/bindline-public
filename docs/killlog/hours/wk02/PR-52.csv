@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-28,2026-10-31,2,opus,bot-attended,M8,W1-40,2,Y,PR-52,Fable #73 minors: fixture guard; card reads; pool case (22:40-22:42 UTC)
+H-20261031-opus-30,2026-10-31,2,opus,bot-attended,M8,W1-40,1,Y,PR-52,Fable m-3 on #74: rule parameters checked; #74 fix merged in (22:51-22:52 UTC)

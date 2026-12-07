@@ -1,0 +1,8 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261121-opus-01,2026-11-21,5,opus,bot-attended,A2,W1-40,17,Y,,options before the 12-01 reset; #211 merged (00:13-00:30 UTC)
+H-20261121-jeff-01,2026-11-21,5,jeff,jeff-approval,A2,W1-40,1,Y,,"""Y A-100"": Actions minutes billed before the 12-01 reset (00:56 UTC)"
+H-20261121-opus-02,2026-11-21,5,opus,bot-attended,M8,W1-40,10,Y,,#212 run-1 seed list and ADR-0032 opened (00:56-01:06 UTC)
+H-20261121-fable-01,2026-11-21,5,fable,unattended-agent,M8,W1-40,12,N,,"#212: review, own loop (01:06-01:18 UTC)"
+H-20261121-opus-03,2026-11-21,5,opus,bot-attended,M8,W1-40,11,Y,,"#212 B-1 fixed; billing not live yet, reported (01:17-01:28 UTC)"
+H-20261121-fable-02,2026-11-21,5,fable,unattended-agent,M8,W1-40,1,N,,"#212: fix check, sign-off (01:27-01:28 UTC)"
+H-20261121-opus-04,2026-11-21,5,opus,bot-attended,A2,W1-40,9,Y,,"#213 day file: loop, push, opened, merged (01:28-01:37 UTC)"

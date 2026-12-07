@@ -1,0 +1,11 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261205-opus-01,2026-12-05,7,opus,bot-attended,M13,W1-40,28,Y,,"T4 cloud step started, relayed; #266 minors built (16:04-16:32 UTC)"
+H-20261205-jeff-01,2026-12-05,7,jeff,jeff-approval,M13,W1-40,1,Y,,"hands-on: started the T4 cloud session; ""keep pushing"" (16:05 UTC)"
+H-20261205-opus-02,2026-12-05,7,opus,unattended-agent,M13,W1-40,11,N,,cloud session: T4 machine step attempt 1 refused (16:05-16:16 UTC)
+H-20261205-jeff-02,2026-12-05,7,jeff,jeff-approval,M13,W1-40,1,Y,,hands-on: attempt-1 report relayed; go-ahead pasted (16:17-16:18 UTC)
+H-20261205-opus-03,2026-12-05,7,opus,unattended-agent,M13,W1-40,12,N,,cloud session: T4 machine step attempt 2 refused (16:18-16:30 UTC)
+H-20261205-jeff-03,2026-12-05,7,jeff,jeff-approval,M13,W1-40,1,Y,,hands-on: attempt-2 report relayed; go-ahead pasted (16:31-16:32 UTC)
+H-20261205-opus-04,2026-12-05,7,opus,unattended-agent,M13,W1-40,9,N,,"cloud session: attempt 3 pass, receipt pushed 8b941bc (16:32-16:41 UTC)"
+H-20261205-opus-05,2026-12-05,7,opus,bot-attended,M13,W1-40,26,Y,,"#265 built, fixed after review; #266 opened; CI read (16:49-17:15 UTC)"
+H-20261205-fable-01,2026-12-05,7,fable,unattended-agent,M13,W1-40,3,N,,"#265: review, NOT SIGNED 2854be1 (16:58-17:01 UTC)"
+H-20261205-fable-02,2026-12-05,7,fable,unattended-agent,M13,W1-40,1,N,,"#265: fix check, SIGN-OFF 46ba86d (17:06-17:07 UTC)"

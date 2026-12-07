@@ -1,0 +1,3 @@
+# receipts-check v0 scope (plan §1.11): the public files whose numbers must be traced.
+# WRITEUP and RESULTS join at M13 (stage 14 of docs/roadmap.md).
+public_paths = ["README.md", "WRITEUP.md"]

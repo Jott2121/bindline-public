@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261019-opus-29,2026-10-19,1,opus,bot-attended,M3,W1-26,17,Y,PR-11,tests first; gh_pull and licence_fetch; AIDev step-0 check (18:30-18:47 UTC)
+H-20261019-jeff-16,2026-10-19,1,jeff,jeff-approval,M3,W1-26,1,Y,PR-11,Q8 droplet; personal yes; backup i (rsync to the Mac)
+H-20261019-opus-32,2026-10-19,1,opus,bot-attended,M3,W1-26,2,Y,PR-11,droplet options for Q8 then ADR-0013 records it (18:50-18:52 UTC)

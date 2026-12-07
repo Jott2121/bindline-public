@@ -1,0 +1,72 @@
+# Example rules for the quickstart. Replace owners, statements and citations with your own policy.
+# Each rule names a passing and a failing fixture plan; tests check both.
+
+[[rule]]
+id = "R-EXP-01"
+owner = "FPA"
+statement = "A claim may not rest on an expired evidence card."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "BLOCK"
+check = "not_expired"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/expired-fail.csv"]
+
+[[rule]]
+id = "R-EVID-01"
+owner = "FPA"
+statement = "A load-bearing claim needs a live LAB or FIELD card of its task class."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "BLOCK"
+check = "grade_supports"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/evidence-fail.csv"]
+
+[[rule]]
+id = "R-DBL-01"
+owner = "FPA"
+statement = "One saving may be claimed once: at most one claim per cell and quarter."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "BLOCK"
+check = "single_claim"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/double-fail.csv"]
+
+[[rule]]
+id = "R-SUM-01"
+owner = "FPA"
+statement = "A BU's cells and claims must add up to its BU total row."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "BLOCK"
+check = "conserves"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/totals-fail.csv"]
+
+[[rule]]
+id = "R-CELL-01"
+owner = "FPA"
+statement = "No claim on a cell of fewer than 10 people."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "BLOCK"
+check = "cell_size_at_least"
+params = { min_cell = 10 }
+fixtures = ["fixtures/pass.csv", "fixtures/cell-fail.csv"]
+
+[[rule]]
+id = "R-DEM-01"
+owner = "FPA"
+statement = "An FTE or backfill claim whose demand basis is PRIOR is flagged."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "FLAG"
+check = "demand_basis_graded"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/demand-fail.csv"]
+
+[[rule]]
+id = "R-SIG-01"
+owner = "IAUDIT"
+statement = "Every supporting card a claim cites is signed by whoever vouches for it."
+citation = "Example AI-savings policy (replace with yours)"
+severity = "FLAG"  # a first-run setting; BLOCK is the production setting (kit-and-audit, B1)
+check = "card_signed"
+params = {}
+fixtures = ["fixtures/pass.csv", "fixtures/evidence-fail.csv"]

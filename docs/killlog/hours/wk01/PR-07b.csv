@@ -1,0 +1,5 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261019-opus-14,2026-10-19,1,opus,bot-attended,M1,W1-21,4,Y,PR-07b,T4-T7 drafted section by section; T5 procedure slot left for G (16:00-16:04 UTC)
+H-20261019-opus-17,2026-10-19,1,opus,bot-attended,M1,W1-25,2,Y,PR-07b,section-b dispositions and Jeff's calls applied to T4-T7 (16:35-16:37 UTC)
+H-20261019-opus-18,2026-10-19,1,opus,bot-attended,M1,W1-21,1,Y,PR-07b,H-4 batch-2 list built: 29 values (16:37-16:38 UTC)
+H-20261020-opus-21,2026-10-20,1,opus,bot-attended,M1,W1-25,2,Y,PR-07b,b3 F-b81: T7 quits n_min = 1500 expected quits (PROPOSAL) (15:41-15:43 UTC)

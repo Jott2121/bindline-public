@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261102-jeff-02,2026-11-02,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-67,yes record the CPU and binary hash in the pins (about 22:52 UTC)
+H-20261102-opus-02,2026-11-02,3,opus,bot-attended,M7,W1-40,14,Y,PR-67,#95 #96 merged; formal smoke K10 pass; receipt and host pins (22:49-23:03 UTC)

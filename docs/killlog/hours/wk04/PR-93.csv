@@ -1,0 +1,2 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261108-opus-10,2026-11-08,4,opus,bot-attended,M4,W1-40,6,Y,PR-93,t1_stats.py and dev export T1 files with tests (18:53-18:59 UTC)

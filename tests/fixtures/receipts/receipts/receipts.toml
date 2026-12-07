@@ -1,0 +1,2 @@
+# Fixture scope for tests/tools/test_receipts_check.py: this folder stands in for a repository root.
+public_paths = ["traced.md"]

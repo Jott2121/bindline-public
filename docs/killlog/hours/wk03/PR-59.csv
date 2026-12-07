@@ -1,0 +1,5 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261101-opus-03,2026-11-01,3,opus,bot-attended,M8,W1-40,4,Y,PR-59,Fable sign-off records #79-#81; gate minors PR #82 (00:20-00:24 UTC)
+H-20261101-opus-04,2026-11-01,3,opus,bot-attended,M8,W1-40,6,Y,PR-59,Fable m1-m3 on #82 fixed; re-sign recorded (00:25-00:31 UTC)
+H-20261101-fable-03,2026-11-01,3,fable,unattended-agent,M8,W1-40,5,N,PR-59,#82 r1: sign-off with minors (00:24-00:29 UTC)
+H-20261101-fable-04,2026-11-01,3,fable,unattended-agent,M8,W1-40,2,N,PR-59,#82 r2: sign-off (00:32-00:34 UTC)

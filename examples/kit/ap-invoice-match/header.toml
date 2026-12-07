@@ -1,0 +1,18 @@
+card_id = "C-0101"
+title = "SYNTHETIC EXAMPLE: invoice matching, vendor agent, October pilot"
+task_class = "ap.invoice-match"
+owner_role = "AP-OPS"
+grade = "FIELD"
+org_scope = "SHARED-SVC/invoices"
+measured_at = "2026-11-02T00:00:00Z"
+expires_at = "2027-04-30T00:00:00Z"
+expiry_events = ["performer_version_change", "protocol_change"]
+is_synthetic = true
+notes = "SYNTHETIC kit example: invented figures, not a measurement."
+
+[performer]
+model_family = "example-vendor"
+model = "invoice-agent"
+kind = "hosted"
+version = "invoice-agent@1.4.0@2026-10-01"
+version_status = "known"

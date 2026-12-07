@@ -1,0 +1,7 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-12,2026-10-29,2,opus,bot-attended,M7,W1-40,3,Y,PR-37,opened #58 and #59; system prompt and user-message renderer (22:53-22:56 UTC)
+H-20261029-opus-19,2026-10-29,2,opus,bot-attended,M7,W1-40,2,Y,PR-37,Y models: picked and pinned two Q4_K_M files; download started (23:19-23:21 UTC)
+H-20261029-opus-22,2026-10-29,2,opus,bot-attended,M7,W1-40,21,Y,PR-37,benchmarks; dry runs; Qwen thinking hit time-out; #56 minors (23:25-23:46 UTC)
+H-20261030-opus-02,2026-10-30,2,opus,bot-attended,M7,W1-40,1,Y,PR-37,system prompt: no source reading; fences at line start (00:03-00:04 UTC)
+H-20261031-fable-01,2026-10-31,2,fable,unattended-agent,M7,W1-40,5,N,PR-37,review of #59 at 7f347c7: blocked on B-1; resumed after limit (18:42-18:47 UTC)
+H-20261031-opus-02,2026-10-31,2,opus,bot-attended,M7,W1-40,3,Y,PR-37,#59 B-1: prompt names the source-reading ban; m-1 to m-5 (18:47-18:50 UTC)

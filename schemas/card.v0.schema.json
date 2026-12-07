@@ -1,0 +1,510 @@
+{
+  "$defs": {
+    "Estimate": {
+      "additionalProperties": false,
+      "description": "A rate in [0, 1] with its interval.",
+      "properties": {
+        "ci_high": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Ci High",
+          "type": "number"
+        },
+        "ci_low": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Ci Low",
+          "type": "number"
+        },
+        "ci_method": {
+          "enum": [
+            "wilson",
+            "bootstrap-percentile"
+          ],
+          "title": "Ci Method",
+          "type": "string"
+        },
+        "estimate": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Estimate",
+          "type": "number"
+        },
+        "n": {
+          "minimum": 1,
+          "title": "N",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "estimate",
+        "ci_low",
+        "ci_high",
+        "n",
+        "ci_method"
+      ],
+      "title": "Estimate",
+      "type": "object"
+    },
+    "Metrics": {
+      "additionalProperties": false,
+      "properties": {
+        "n_eff": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "N Eff"
+        },
+        "rework_rate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Estimate"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "rho": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": -1,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rho"
+        },
+        "shape": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "propertyNames": {
+                "enum": [
+                  "relative_review_rounds",
+                  "relative_acceptance",
+                  "latency_scaling"
+                ]
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shape"
+        },
+        "success_at_80": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Estimate"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "success_at_95": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Estimate"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "verify_minutes_median": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verify Minutes Median"
+        },
+        "verify_minutes_p90": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verify Minutes P90"
+        }
+      },
+      "title": "Metrics",
+      "type": "object"
+    },
+    "Performer": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "hosted",
+            "local",
+            "population"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "model": {
+          "pattern": "^[A-Za-z0-9._:/-]{1,80}$",
+          "title": "Model",
+          "type": "string"
+        },
+        "model_family": {
+          "pattern": "^[a-z0-9][a-z0-9.-]{1,40}$",
+          "title": "Model Family",
+          "type": "string"
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Version"
+        },
+        "version_status": {
+          "enum": [
+            "known",
+            "unknown"
+          ],
+          "title": "Version Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "model_family",
+        "model",
+        "kind",
+        "version",
+        "version_status"
+      ],
+      "title": "Performer",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset_pin": {
+          "anyOf": [
+            {
+              "pattern": "^hf:[\\w.-]+/[\\w.-]+@[0-9a-f]{40}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dataset Pin"
+        },
+        "harness_commit": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{40}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Harness Commit"
+        },
+        "org_scope": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Org Scope"
+        },
+        "receipt_hash": {
+          "anyOf": [
+            {
+              "pattern": "^sha256:[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Receipt Hash"
+        },
+        "sampling_protocol_hash": {
+          "anyOf": [
+            {
+              "pattern": "^sha256:[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sampling Protocol Hash"
+        },
+        "source_ref": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Ref"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Signature": {
+      "additionalProperties": false,
+      "description": "Who vouches for a card (`docs/gate/kit-and-audit.md`, B1): the organization's own staff\nidentifier, an owner role, and when. An attestation the organization stands behind; bindline\nrecords it, it does not authenticate the signer.",
+      "properties": {
+        "role": {
+          "anyOf": [
+            {
+              "enum": [
+                "FPA",
+                "HR-WFP",
+                "BU-OPS",
+                "PLATFORM",
+                "FINOPS",
+                "LEGAL",
+                "IAUDIT",
+                "LAB-HARNESS"
+              ],
+              "type": "string"
+            },
+            {
+              "pattern": "^[A-Z][A-Z0-9-]{1,19}$",
+              "type": "string"
+            }
+          ],
+          "title": "Role"
+        },
+        "signed_at": {
+          "format": "date-time",
+          "title": "Signed At",
+          "type": "string"
+        },
+        "signer": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._@+-]{0,79}$",
+          "title": "Signer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "signer",
+        "role",
+        "signed_at"
+      ],
+      "title": "Signature",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Agent Capacity Card, schema v0 (Draft 2020-12), generated from src/bindline/cards/model.py by tools/gen_schema.py; do not edit by hand. Field-level rules V-01 to V-05 are in this schema. The cross-field rules are validator-only and are checked by `bindline cards validate`, not here: V-05b zero microseconds; V-06 expires_at after measured_at; V-07 horizon by grade; V-08 provenance by grade; V-09 FIELD-OSS carries shape only; V-10 LAB success_at_80 with n >= 30, ordered intervals, p90 >= median; V-11 version null exactly when unknown; V-11b hosted and population version forms (ADR-0009); V-12 sampling protocol by task class; V-13 no self-supersession; V-15 a deployment task class is never FIELD-OSS; V-16 signed_by is not before measured_at and names a known owner role; V-17 a card that is not synthetic carries no placeholder receipt_hash, sampling_protocol_hash or harness_commit. A task_class that matches the pattern but is not one of the five frozen classes is valid only when the rules folder's task_classes.toml declares it (V-03, A-0006 Change 7), and the same holds for an owner_role outside the eight in vocab/owner_role.yaml.",
+  "properties": {
+    "card_id": {
+      "pattern": "^C-\\d{4}$",
+      "title": "Card Id",
+      "type": "string"
+    },
+    "expires_at": {
+      "format": "date-time",
+      "title": "Expires At",
+      "type": "string"
+    },
+    "expiry_events": {
+      "default": [],
+      "items": {
+        "enum": [
+          "performer_version_change",
+          "dataset_superseded",
+          "protocol_change"
+        ],
+        "type": "string"
+      },
+      "title": "Expiry Events",
+      "type": "array"
+    },
+    "grade": {
+      "enum": [
+        "PRIOR",
+        "FIELD-OSS",
+        "LAB",
+        "FIELD"
+      ],
+      "title": "Grade",
+      "type": "string"
+    },
+    "is_synthetic": {
+      "title": "Is Synthetic",
+      "type": "boolean"
+    },
+    "measured_at": {
+      "format": "date-time",
+      "title": "Measured At",
+      "type": "string"
+    },
+    "metrics": {
+      "$ref": "#/$defs/Metrics",
+      "default": {
+        "n_eff": null,
+        "rework_rate": null,
+        "rho": null,
+        "shape": null,
+        "success_at_80": null,
+        "success_at_95": null,
+        "verify_minutes_median": null,
+        "verify_minutes_p90": null
+      }
+    },
+    "notes": {
+      "default": "",
+      "maxLength": 500,
+      "title": "Notes",
+      "type": "string"
+    },
+    "owner_role": {
+      "anyOf": [
+        {
+          "enum": [
+            "FPA",
+            "HR-WFP",
+            "BU-OPS",
+            "PLATFORM",
+            "FINOPS",
+            "LEGAL",
+            "IAUDIT",
+            "LAB-HARNESS"
+          ],
+          "type": "string"
+        },
+        {
+          "pattern": "^[A-Z][A-Z0-9-]{1,19}$",
+          "type": "string"
+        }
+      ],
+      "title": "Owner Role"
+    },
+    "performer": {
+      "$ref": "#/$defs/Performer"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "schema_version": {
+      "const": "card/v0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "signed_by": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Signature"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "supersedes": {
+      "anyOf": [
+        {
+          "pattern": "^C-\\d{4}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supersedes"
+    },
+    "task_class": {
+      "anyOf": [
+        {
+          "enum": [
+            "recon.faulted",
+            "testgen.mutant",
+            "oss.pr-review",
+            "ticket.triage",
+            "doc.drafting"
+          ],
+          "type": "string"
+        },
+        {
+          "pattern": "^[a-z][a-z0-9-]{0,39}(\\.[a-z][a-z0-9-]{0,39}){1,3}$",
+          "type": "string"
+        }
+      ],
+      "title": "Task Class"
+    },
+    "title": {
+      "maxLength": 120,
+      "minLength": 3,
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "card_id",
+    "title",
+    "task_class",
+    "owner_role",
+    "grade",
+    "performer",
+    "measured_at",
+    "expires_at",
+    "provenance",
+    "is_synthetic"
+  ],
+  "title": "Card",
+  "type": "object"
+}

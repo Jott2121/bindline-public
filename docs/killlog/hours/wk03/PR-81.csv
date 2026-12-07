@@ -1,0 +1,7 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261102-jeff-41,2026-11-02,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-81,"""Amend it"": T2 CLI sampling check (22:21 UTC)"
+H-20261102-engineer-41,2026-11-02,3,engineer,bot-attended,M7,W1-40,7,Y,PR-81,A-0004 and ADR drafted; checks green; once with opus-01 (about 22:21-22:28 UTC)
+H-20261103-engineer-41,2026-11-03,3,engineer,bot-attended,M7,W1-40,5,Y,PR-81,A-0004 IDs renumbered after main moved (about 13:00-13:05 UTC)
+H-20261105-engineer-41,2026-11-05,3,engineer,bot-attended,M7,W1-40,12,Y,PR-81,A-0004 rebased on main and renumbered; tests green (about 12:58-13:10 UTC)
+H-20261106-jeff-43,2026-11-06,3,jeff,jeff-approval,M7,W1-40,1,Y,PR-81,"""When 94 is on main, open the A-0004 amendment PR"" (16:22 UTC)"
+H-20261106-engineer-42,2026-11-06,3,engineer,bot-attended,M7,W1-40,11,Y,PR-81,A-0004 onto main; PR opened; count once with opus-05 (16:50-17:05 UTC)

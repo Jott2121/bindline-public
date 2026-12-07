@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261102-opus-07,2026-11-02,3,opus,bot-attended,M8,W1-40,3,Y,PR-69,#97 merged; 5b branch rebased on main by merge (23:56-23:59 UTC)
+H-20261103-opus-01,2026-11-03,3,opus,bot-attended,M8,W1-40,6,Y,PR-69,step 5b: frontier stub; G-04 G-08 and G-06 G-04 half; tests (00:00-00:06 UTC)

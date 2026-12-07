@@ -1,0 +1,72 @@
+{
+  "k10_pass": true,
+  "records": [
+    {
+      "model": "gemma-4-e4b-it-q4_k_m",
+      "item_id": "recon.faulted:dev:000",
+      "family": "recon.faulted",
+      "sha256": "5ba01dfb39f19fa3b5c659d3af1c4975a617388a71885ac8a630758e79421fd8",
+      "call": "answer",
+      "answer": "FAULT: duplicate R5211",
+      "prompt_tokens": 1728,
+      "completion_tokens": 9,
+      "seconds": 25.5,
+      "attempts": 1,
+      "outcome": "correct",
+      "scorable": true
+    },
+    {
+      "model": "gemma-4-e4b-it-q4_k_m",
+      "item_id": "testgen.mutant:dev:000",
+      "family": "testgen.mutant",
+      "sha256": "581d45dfa1d8fe793d63248f1b639184326c3cd8c273e125ba7d6c75d0d1ca00",
+      "call": "answer",
+      "answer": "```python\nfrom subject import reckon\n\ndef test_reckon_simple_vowel_heavy():\n    # Test case where vowels * 3 >= others should be true\n    assert reckon(\"aeiou\") == 5\n\ndef test_reckon_simple_consonant_heavy():\n    # Test case where vowels * 3 < others should be true\n    assert reckon(\"rhythm\") == -6\n\ndef test_reckon_boundary_case_vowel_heavy():\n    # Test case where vowels * 3 == others\n    # Vowels: 3 (a, e, i), Others: 3 (x, y, z) -> 3*3 >= 3 is True\n    assert reckon(\"aexiyz\") == 3\n\ndef test_reckon_boundary_case_consonant_heavy():\n    # Test case where vowels * 3 < others\n    # Vowels: 2 (a, e), Others: 5 (x, y, z, b, c) -> 2*3 >= 5 is False (6 >= 5 is True, wait)\n    # Let's find a case where it's False.\n    # V=2, O=4. 2*3 = 6. 6 >= 4 is True.\n    # V=1, O=3. 1*3 = 3. 3 >= 3 is True.\n    # V=1, O=4. 1*3 = 3. 3 >= 4 is False.\n    assert reckon(\"axbyc\") == -4\n```",
+      "prompt_tokens": 731,
+      "completion_tokens": 353,
+      "seconds": 58.3,
+      "attempts": 1,
+      "outcome": "wrong",
+      "scorable": true
+    },
+    {
+      "model": "qwen3.5-4b-q4_k_m",
+      "item_id": "recon.faulted:dev:000",
+      "family": "recon.faulted",
+      "sha256": "5ba01dfb39f19fa3b5c659d3af1c4975a617388a71885ac8a630758e79421fd8",
+      "call": "answer",
+      "answer": "FAULT: duplicate R5211",
+      "prompt_tokens": 1740,
+      "completion_tokens": 9,
+      "seconds": 25.4,
+      "attempts": 1,
+      "outcome": "correct",
+      "scorable": true
+    },
+    {
+      "model": "qwen3.5-4b-q4_k_m",
+      "item_id": "testgen.mutant:dev:000",
+      "family": "testgen.mutant",
+      "sha256": "581d45dfa1d8fe793d63248f1b639184326c3cd8c273e125ba7d6c75d0d1ca00",
+      "call": "answer",
+      "answer": "```python\nfrom subject import reckon\n\ndef test_case_1():\n    # Case with no vowels, no others\n    assert reckon(\"\") == 0\n\ndef test_case_2():\n    # Case with only vowels\n    assert reckon(\"aei\") == 3\n\ndef test_case_3():\n    # Case with only others\n    assert reckon(\"bcd\") == -3\n\ndef test_case_4():\n    # Case where vowels * 3 >= others\n    assert reckon(\"aei\") == 3\n\ndef test_case_5():\n    # Case where vowels * 3 < others\n    assert reckon(\"bcd\") == -3\n\ndef test_case_6():\n    # Mixed case where vowels * 3 >= others\n    assert reckon(\"aeibcd\") == 3\n\ndef test_case_7():\n    # Mixed case where vowels * 3 < others\n    assert reckon(\"aeibcd\") == -3\n```",
+      "prompt_tokens": 728,
+      "completion_tokens": 203,
+      "seconds": 32.7,
+      "attempts": 1,
+      "outcome": "wrong",
+      "scorable": true
+    }
+  ],
+  "hashes": {
+    "system.txt": "f114c02e1a17adff0353459dec196479415598440ebea6e76e7c3f54633cef7e",
+    "render.py": "c23b9c1be6564333d9dc1881995a706d464402f8dc968b3cc075bdfc3d06ed55",
+    "adjudicate.py": "d0cecc2aee12829715ea92955428e2993a1d2942fa37fb4d8175f5810bee2c9b",
+    "runner.py": "8cce30fa517b13cf552c77be458cf36e56d953a7ac83ad0f62d72863ca0a2ee4",
+    "sandbox.py": "a1f3a9c5ec2be962ce6ba0ad9351a023de1bf15b4301c5fa56e5519892ceaa56",
+    "local.py": "dff46212cffd4c217610278b60d7d4dd90bf20ba9ac05fa1ce07af85ba91b18b",
+    "local-models.json": "2c8ab207b4236d7aed1c39860ccba6ec50590c46987b15df8c2e7bbf477c5ef3",
+    "generator": "41e861c41d633d440e5e24c8c69b44a16bf4bd5ad8bb396ed658171175001980"
+  },
+  "utc": "20261030T002611Z"
+}

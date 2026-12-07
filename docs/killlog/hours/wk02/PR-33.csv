@@ -1,0 +1,9 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261029-opus-07,2026-10-29,2,opus,bot-attended,M7,W1-40,4,Y,PR-33,seven more templates; every site killed in a test-seed probe (22:37-22:41 UTC)
+H-20261029-opus-13,2026-10-29,2,opus,bot-attended,M7,W1-40,1,Y,PR-33,Jeff asked for model hosting options; checked downloads here (22:57-22:58 UTC)
+H-20261029-opus-14,2026-10-29,2,opus,bot-attended,M7,W1-40,2,Y,PR-33,Fable minors on #53: template lint; locals renamed; error type (22:58-23:00 UTC)
+H-20261029-fable-02,2026-10-29,2,fable,unattended-agent,M7,W1-40,6,N,PR-31b,refute-first review of #54 at 18f2192: sign-off and 3 minors (22:37-22:43 UTC)
+H-20261029-fable-03,2026-10-29,2,fable,unattended-agent,M7,W1-40,12,N,PR-32,refute-first review of #53 at 02f4be3: sign-off and 7 minors (22:45-22:57 UTC)
+H-20261029-fable-04,2026-10-29,2,fable,unattended-agent,M7,W1-40,1,N,PR-31b,#54 round 2 stopped after 10 s to fix an hour row first (23:04-23:05 UTC)
+H-20261029-fable-05,2026-10-29,2,fable,unattended-agent,M7,W1-40,5,N,PR-31b,round 2 of #54 at 59b9eb4: sign-off and 3 minors (23:05-23:10 UTC)
+H-20261029-opus-17,2026-10-29,2,opus,bot-attended,M7,W1-40,5,Y,PR-33,CI minutes block on #52 noted; Fable rows; opus-14 fixed (23:06-23:11 UTC)

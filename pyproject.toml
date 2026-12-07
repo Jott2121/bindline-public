@@ -1,0 +1,73 @@
+[project]
+name = "bindline"
+version = "0.1.0"
+description = "A governance gate that blocks unsupported AI-savings claims in workforce plans."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12,<3.13"
+dependencies = ["pydantic>=2,<3"]
+
+[project.scripts]
+bindline = "bindline.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "hypothesis",
+    "ruff",
+    "mypy",
+    "pre-commit",
+    "jsonschema",
+    "zizmor",
+    "huggingface-hub>=2.2.0",
+    "pyarrow>=26.0.0",
+    "numpy>=2.5.4",
+]
+oracle = [
+    "ciw==3.2.7",
+]
+
+[tool.uv]
+required-version = ">=0.13.1"
+default-groups = ["dev", "oracle"]  # Ciw for T3, installed with the dev tools (ADR-0007: not a runtime dependency)
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tools", "tests"]
+[tool.ruff.lint]
+select = ["E","W","F","I","B","UP","N","S","C4","SIM","PTH","RUF","PL","DTZ","T20","TID","ERA","BLE","ARG","RET","PT","FBT"]
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "PLR2004"]
+"tools/**" = ["T20"]
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+enable_error_code = ["ignore-without-code", "redundant-expr", "truthy-bool", "possibly-undefined"]
+plugins = ["pydantic.mypy"]
+files = ["src", "tools", "tests"]
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers --strict-config --cov=bindline --cov=tools --cov-branch"
+xfail_strict = true
+filterwarnings = ["error"]
+
+[[tool.mypy.overrides]]
+module = ["pyarrow", "pyarrow.*", "jsonschema", "jsonschema.*", "ciw", "ciw.*"]
+ignore_missing_imports = true

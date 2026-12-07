@@ -1,0 +1,7 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261021-jeff-06,2026-10-21,1,jeff,jeff-approval,M1,W1-29,1,Y,PR-19,"""file a second amendment. no hard dates on this project"" 14:00Z; ADR-0016"
+H-20261021-jeff-07,2026-10-21,1,jeff,jeff-approval,M1,W1-29,1,Y,PR-18,"""Y A-23 Y A-17"" 14:03Z; A-17 also grants #27 a 21-line cap exception"
+H-20261021-elon-06,2026-10-21,1,elon,bot-attended,M1,W1-29,2,Y,PR-18,#33 squash-merged as 41eb4c7 on Y A-23 (14:05 UTC)
+H-20261021-elon-07,2026-10-21,1,elon,bot-attended,M3,W1-38,4,Y,PR-14,#27: merged main into the branch; squash-merged as b09b9a9 on Y A-17 (14:10 UTC)
+H-20261021-opus-21,2026-10-21,1,opus,bot-attended,M1,W1-29,10,Y,PR-19,"A-0002 draft, manifest line 12, ADR-0016, Mac sheet (14:10-14:20 UTC)"
+H-20261021-opus-22,2026-10-21,1,opus,bot-attended,M1,W1-29,12,Y,PR-19,"Fable r1 B1, B2, minors on A-0002; manifest line 12; sheet (14:30-14:42 UTC)"

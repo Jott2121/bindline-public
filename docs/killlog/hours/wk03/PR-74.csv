@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261103-opus-17,2026-11-03,3,opus,bot-attended,M5,W1-40,4,Y,PR-74,frontier draft: steady-state model (15:52-15:56 UTC)
+H-20261103-opus-18,2026-11-03,3,opus,bot-attended,M5,W1-40,9,Y,PR-74,#102 merged; frontier fixed point; spikes; validated; tests (16:36-16:45 UTC)
+H-20261103-opus-19,2026-11-03,3,opus,bot-attended,M5,W1-40,5,Y,PR-74,Fable B1 on #103: exact spike P90 checks; minors (16:54-16:59 UTC)

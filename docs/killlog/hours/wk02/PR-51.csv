@@ -1,0 +1,3 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261031-opus-27,2026-10-31,2,opus,bot-attended,M8,W1-40,3,Y,PR-51,gate step 3c: checks G-01 G-02 G-03 G-05 G-07 G-09; GC tests (22:37-22:40 UTC)
+H-20261031-opus-29,2026-10-31,2,opus,bot-attended,M8,W1-40,9,Y,PR-51,Fable B-1 on #74: G-09 claim types; minors m-1 m-2 m-4 to m-7 (22:42-22:51 UTC)

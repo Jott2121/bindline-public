@@ -1,0 +1,4 @@
+entry_id,date,week,who,mode,item,step,minutes,charged,pr,note
+H-20261027-jeff-01,2026-10-27,2,jeff,jeff-approval,M7,W1-40,1,Y,PR-25b,"""Y T2 design"" and ""Y A-36"" in one message 14:34Z: count once"
+H-20261027-opus-01,2026-10-27,2,opus,bot-attended,M7,W1-40,4,Y,PR-25b,count once with #51 opus-02: 4 of 8 min; T2 design doc (14:35-14:43 UTC)
+H-20261027-opus-03,2026-10-27,2,opus,bot-attended,M7,W1-40,2,Y,PR-25b,count once with #51 opus-04: 2 of 3 min; Fable fixes on #50 (15:22-15:25 UTC)
